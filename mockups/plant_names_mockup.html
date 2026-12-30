@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ReGenesis — Plant Names</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; background: #e8e8e8; padding: 40px 36px 60px 196px; color: #1a1a1a; font-size: 12px; }
+  h1 { font-size: 15px; font-weight: 600; }
+  .subtitle { font-size: 11px; color: #666; margin: 4px 0 24px; max-width: 820px; line-height: 1.5; }
+  .row { display: flex; gap: 24px; align-items: flex-start; flex-wrap: wrap; }
+  .panel { background: #f5f5f5; border: 1px solid #c0c0c0; border-radius: 6px; box-shadow: 0 2px 8px rgba(0,0,0,.12); overflow: hidden; }
+  .list { width: 400px; } .side { width: 390px; }
+  .panel-heading { background: #e8e8e8; border-bottom: 1px solid #ccc; padding: 9px 12px; font-size: 12px; font-weight: 600; }
+  .body { padding: 12px; }
+  label.fl { display: block; font-size: 10.5px; font-weight: 600; color: #555; margin-bottom: 3px; }
+  select, input[type=text] { width: 100%; font: inherit; padding: 4px 7px; border: 1px solid #bbb; border-radius: 3px; background: #fff; }
+  .plant { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 7px 12px; border-top: 1px solid #e2e2e2; background: #fff; cursor: default; }
+  .plant.sel { background: #dcebfb; }
+  .plant i, .chosen i, .chosen .second { display: block; } .plant .second, .chosen .second { color: #666; font-size: 11px; }
+  .plant.none { color: #666; }
+  .mine { font-size: 9px; font-weight: 600; color: #0058b0; border: 1px solid #9cc3ec; border-radius: 3px; padding: 0 4px; margin-left: 5px; font-style: normal; white-space: nowrap; }
+  button { font: inherit; font-size: 11px; border: 1px solid #bbb; border-radius: 3px; background: #fafafa; padding: 3px 10px; cursor: pointer; white-space: nowrap; }
+  button:hover { background: #eee; } button.primary { background: #0066cc; border-color: #0066cc; color: #fff; }
+  .group { margin-bottom: 14px; } .group h3 { font-size: 11px; font-weight: 600; color: #333; margin-bottom: 5px; }
+  .opt { display: flex; align-items: baseline; gap: 6px; padding: 2px 0; } .opt small { color: #666; }
+  .own { display: flex; align-items: center; gap: 6px; padding-top: 3px; } .own input[type=text] { flex: 1; }
+  .buttons { display: flex; justify-content: flex-end; gap: 8px; }
+  .chosen { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 5px 0; border-top: 1px solid #ddd; }
+  .chosen small { color: #666; display: block; }
+  .notes { max-width: 830px; margin-top: 30px; line-height: 1.6; color: #444; font-size: 12.5px; } .notes h2 { font-size: 13px; color: #222; margin-bottom: 6px; } .notes p { margin-bottom: 7px; }
+  .mockup-rail {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 152px;
+    background: #dcdcdc; border-right: 1px solid #c0c0c0;
+    padding: 18px 10px; display: flex; flex-direction: column; gap: 2px;
+    font-size: 10.5px; z-index: 1000; overflow-y: auto;
+  }
+  .mockup-rail .rail-title { font-size: 9px; font-weight:700; color:#888; text-transform:uppercase; letter-spacing:0.5px; margin: 0 0 8px 8px; }
+  .mockup-rail a { color:#333; text-decoration:none; padding:6px 8px; border-radius:4px; line-height:1.3; display:block; }
+  .mockup-rail a:hover { background:#c8c8c8; }
+  .mockup-rail a.current { background:#0066cc; color:#fff; font-weight:600; }
+</style>
+</head>
+<body>
+<nav class="mockup-rail">
+  <div class="rail-title">Mockups</div>
+  <a href="index.html" target="_blank">⌂ Gallery</a>
+  <a href="main_window_frame_f1.html" target="_blank">Main Window — F1</a>
+  <a href="main_window_frame_f2.html" target="_blank">Main Window — F2</a>
+  <a href="bloom_viewer_f2.html" target="_blank">Bloom Viewer MVP</a>
+  <a href="bloom_shapes_detail.html" target="_blank">Bloom Shapes</a>
+  <a href="packing_algorithms_test.html" target="_blank">Packing Algorithms</a>
+  <a href="hex_packing_explorer.html" target="_blank">Hex Phase Explorer</a>
+  <a href="polygon_packing_demo.html" target="_blank">Polygon Packing Demo</a>
+  <a href="properties_project_node.html" target="_blank">Properties: Project</a>
+  <a href="context_menus_mockup.html" target="_blank">Context Menus</a>
+  <a href="plant_names_mockup.html" target="_blank" class="current">Plant Names</a>
+</nav>
+<h1>ReGenesis — Plant Names</h1>
+<p class="subtitle">Working mockup. Click <b>Choose Name…</b> (in the app: right-click a plant) to pick the name you know a plant by. Then try finding it by any of its names, such as "swamp milkweed" or "Solidago rigida."</p>
+
+<div class="row">
+  <div class="panel list">
+    <div class="panel-heading">Plant Selector</div>
+    <div class="body"><input type="text" id="find" placeholder="Find plant..." aria-label="Find plant"></div>
+    <div id="plants"></div>
+  </div>
+  <div class="side">
+    <div class="panel" id="dialog" style="margin-bottom:20px"></div>
+    <div class="panel">
+      <div class="panel-heading">Settings: Plant Names</div>
+      <div class="body">
+        <div class="group"><label class="fl" for="fmt">Plant Name Display</label>
+          <select id="fmt"><option value="s">Scientific</option><option value="c">Common</option><option value="sc" selected>Scientific/Common</option><option value="cs">Common/Scientific</option></select></div>
+        <div class="group"><label class="fl" for="std">Scientific Names</label>
+          <select id="std"><option value="sci">Familiar (used by nurseries)</option><option value="acc">Official (WCVP)</option></select></div>
+        <h3 style="font-size:11px;margin-bottom:5px">Names I chose</h3>
+        <div id="chosen"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="notes">
+  <h2>How it works</h2>
+  <p><b>Your choice wins.</b> A name you choose for a plant overrides the general settings, for that plant only. Plants you never touch follow the general settings.</p>
+  <p><b>It applies everywhere:</b> Plant Selector, Bloom Viewer, messages and exported lists, in all your projects. Exports also include the official name.</p>
+  <p><b>Every name still finds the plant,</b> in the Find field and in macros, whichever name is shown. Older scientific names must be typed in full, so "aster" doesn't find goldenrods that were once called <i>Aster</i>.</p>
+  <p><b>Choices are yours.</b> They are saved on your computer by plant ID, not in the project, so someone else opening your project sees the names they prefer.</p>
+</div>
+
+<script>
+const PLANTS = [{"id": "RG-00046", "sci": "Asclepias incarnata", "acc": "Asclepias incarnata", "syn": ["Acerates incarnata", "Asclepias albiflora", "Asclepias verecunda"], "com": ["Rose Milkweed", "Swamp Milkweed", "Swamp Silkweed"]}, {"id": "RG-00059", "sci": "Baptisia alba", "acc": "Baptisia alba", "syn": ["Baptisia albescens", "Baptisia albiflora", "Baptisia psammophila", "Crotalaria alba", "Eaplosia longifolia", "Podalyria alba", "Sophora alba"], "com": ["White Wild Indigo", "White False Indigo", "Prairie False Indigo", "Large-leaf Wild Indigo"]}, {"id": "RG-00171", "sci": "Coreopsis palmata", "acc": "Anacis palmata", "syn": ["Calliopsis palmata", "Coreopsis pauciflora", "Coreopsis praecox", "Gyrophyllum palmatum"], "com": ["Prairie Coreopsis", "Stiff Tickseed", "Finger Coreopsis"]}, {"id": "RG-00332", "sci": "Monarda fistulosa", "acc": "Monarda fistulosa", "syn": ["Monarda affinis", "Monarda albiflora", "Monarda barbata", "Monarda coerulea", "Monarda commutata", "Monarda cristata", "Monarda dubia", "Monarda hybrida", "Monarda involucrata", "Monarda lilacina", "Monarda longifolia", "Monarda oblongata", "Monarda purpurascens", "Monarda purpurea", "Monarda scabra", "Monarda undulata", "Monarda urticifolia", "Monarda varians", "Monarda violacea", "Monarda virginalis", "Pycnanthemum monardella"], "com": ["Wild Bergamot", "Horsemint", "Bee Balm", "Mint-leaf Bee-balm"]}, {"id": "RG-00348", "sci": "Onosmodium bejariense", "acc": "Lithospermum occidentale", "syn": ["Onosmodium occidentale"], "com": ["Marbleseed", "False Gromwell", "Soft-hair Marbleseed", "Western Marbleseed"]}, {"id": "RG-00347", "sci": "Oligoneuron rigidum", "acc": "Solidago rigida subsp. rigida", "syn": ["Solidago grandiflora", "Solidago rigida"], "com": ["Stiff Goldenrod"]}, {"id": "RG-00423", "sci": "Rumex orbiculatus", "acc": "Rumex orbiculatus", "syn": ["Rumex claytonii", "Rumex britannica"], "com": ["Great Water Dock"]}, {"id": "RG-00431", "sci": "Schizachyrium scoparium", "acc": "Schizachyrium scoparium", "syn": ["Andropogon flexilis", "Andropogon halei", "Andropogon maderensis", "Andropogon neomexicanus", "Andropogon praematurus", "Andropogon preamaturus", "Andropogon purpurascens", "Andropogon scoparius", "Pollinia scoparia", "Schizachyrium acuminatum", "Schizachyrium neomexicanum", "Schizachyrium praematurum", "Schizachyrium villosissimum", "Sorghum scoparium"], "com": ["Little Bluestem"]}];
+const mine = {};                    // plant id -> { sci, com }
+let editing = 'RG-00046', draft = null, showAll = false;
+const $ = id => document.getElementById(id);
+const esc = s => s.replace(/[&<>"]/g, c => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]));
+const plain = s => s.toLowerCase().replace(/['’]s\b/g, '').replace(/[^a-z\s-]/g, '');
+const words = s => plain(s).split(/[\s-]+/).filter(Boolean);
+const byId = id => PLANTS.find(p => p.id === id);
+const general = p => ({ sci: p[$('std').value], com: p.com[0] });
+const shown = p => ({ ...general(p), ...mine[p.id] });
+
+function label(p) {
+  const n = shown(p), f = $('fmt').value, s = '<i>' + esc(n.sci) + '</i>', c = esc(n.com);
+  const tag = mine[p.id] ? '<span class="mine">MY NAME</span>' : '';
+  if (f === 's') return s + tag;
+  if (f === 'c') return '<span>' + c + '</span>' + tag;
+  return f === 'sc' ? s + '<span class="second">' + c + tag + '</span>'
+                    : '<span>' + c + tag + '</span><i class="second">' + esc(n.sci) + '</i>';
+}
+function matches(p, q) {
+  const n = shown(p);
+  // older scientific names count only when typed in full
+  if (p.syn.some(s => words(s).join(' ') === words(q).join(' '))) return true;
+  return [p.sci, p.acc, n.sci, n.com, ...p.com].some(name => {
+    const w = words(name); return words(q).every(t => w.some(x => x.startsWith(t)));
+  });
+}
+function render() {
+  const list = PLANTS.filter(p => matches(p, $('find').value));
+  $('plants').innerHTML = list.map(p => '<div class="plant' + (p.id === editing ? ' sel' : '') + '"><div>' + label(p) +
+    '</div><button data-edit="' + p.id + '">Choose Name…</button></div>').join('') || '<div class="plant none">No plant has that name.</div>';
+  const ids = Object.keys(mine);
+  $('chosen').innerHTML = ids.length ? ids.map(id => '<div class="chosen"><div>' + label(byId(id)) + '</div><button data-reset="' + id +
+    '">Reset</button></div>').join('') : '<div style="color:#666">None yet.</div>';
+}
+function options(kind, names, notes) {
+  const cur = draft[kind], known = names.includes(cur);
+  return names.map(n => '<label class="opt"><input type="radio" name="' + kind + '" value="' + esc(n) + '"' + (n === cur ? ' checked' : '') + '> <span>' +
+    (kind === 'sci' ? '<i>' + esc(n) + '</i>' : esc(n)) + ' <small>' + (notes[n] || '') + '</small></span></label>').join('') +
+    (kind === 'com' ? '<div class="own"><input type="radio" name="com" value="" aria-label="Use my own name"' + (known ? '' : ' checked') +
+      '><input type="text" id="own" placeholder="My own name" aria-label="My own name" value="' + (known ? '' : esc(cur)) + '"></div>' : '');
+}
+function dialog() {
+  const p = byId(editing), notes = {};
+  notes[p.sci] = 'familiar'; notes[p.acc] = p.acc === p.sci ? 'familiar and official' : 'official';
+  let sci = [...new Set([p.sci, p.acc, ...p.syn])];
+  const hidden = sci.length - 4;
+  if (!showAll && hidden > 0) sci = [...new Set([...sci.slice(0, 4), draft.sci])];
+  $('dialog').innerHTML = '<div class="panel-heading">Choose Name: ' + esc(p.com[0]) + '</div><div class="body">' +
+    '<div class="group"><h3>Common name</h3>' + options('com', p.com, {}) + '</div>' +
+    '<div class="group"><h3>Scientific name</h3>' + options('sci', sci, notes) +
+    (!showAll && hidden > 0 ? '<button id="more" style="margin-top:4px">Show ' + hidden + ' older names</button>' : '') + '</div>' +
+    '<div class="buttons"><button id="reset">Use General Settings</button><button class="primary" id="save">Save</button></div></div>';
+}
+function edit(id) { editing = id; draft = { ...shown(byId(id)) }; showAll = false; dialog(); render(); }
+function save() {
+  const p = byId(editing), g = general(p), pick = {};
+  draft.com = draft.com.trim() || g.com;
+  if (draft.sci !== g.sci) pick.sci = draft.sci;
+  if (draft.com !== g.com) pick.com = draft.com;
+  if (Object.keys(pick).length) mine[editing] = pick; else delete mine[editing];
+  dialog(); render();
+}
+document.addEventListener('click', e => {
+  const t = e.target;
+  if (t.dataset.edit) edit(t.dataset.edit);
+  else if (t.dataset.reset) { delete mine[t.dataset.reset]; edit(editing); }
+  else if (t.id === 'more') { showAll = true; dialog(); }
+  else if (t.id === 'reset') { delete mine[editing]; edit(editing); }
+  else if (t.id === 'save') save();
+});
+$('dialog').addEventListener('input', e => {
+  if (e.target.id === 'own') { draft.com = e.target.value; document.querySelector('input[name=com][value=""]').checked = true; }
+  else if (e.target.name === 'com') draft.com = e.target.value || $('own').value;
+  else if (e.target.name === 'sci') draft.sci = e.target.value;
+});
+$('find').addEventListener('input', render);
+$('fmt').addEventListener('change', render);
+$('std').addEventListener('change', () => edit(editing));
+edit(editing);
+</script>
+</body>
+</html>

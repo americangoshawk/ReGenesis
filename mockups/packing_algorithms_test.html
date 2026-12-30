@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReGenesis – Packing Algorithm Comparison</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    background: #e8e8e8;
+    padding: 40px 36px 60px 196px;
+    color: #1a1a1a;
+  }
+  h1 { font-size: 15px; font-weight: 600; margin-bottom: 3px; letter-spacing: -0.2px; }
+  .subtitle { font-size: 11px; color: #888; margin-bottom: 10px; max-width: 1100px; line-height: 1.5; }
+  .subtitle code { background: #ddd; padding: 1px 4px; border-radius: 3px; font-size: 10.5px; }
+
+  .setup {
+    background: #f5f5f5; border: 1px solid #c8c8c8; border-radius: 6px;
+    padding: 10px 14px; margin: 16px 0 26px; font-size: 11.5px; color: #444; max-width: 1100px;
+    display: flex; gap: 24px; flex-wrap: wrap;
+  }
+  .setup .stat { display: flex; flex-direction: column; }
+  .setup .stat .k { font-size: 9px; font-weight: 700; color: #999; text-transform: uppercase; letter-spacing: 0.4px; }
+  .setup .stat .v { font-size: 12.5px; color: #222; font-weight: 600; }
+  .legend { display:flex; gap:16px; align-items:center; margin-left:auto; }
+  .legend .li { display:flex; align-items:center; gap:5px; font-size:10.5px; color:#444; }
+  .legend .sw { width:11px; height:11px; border-radius:50%; }
+
+  .row { display: flex; gap: 16px; flex-wrap: wrap; margin-bottom: 30px; }
+  .panel {
+    background: #f5f5f5; border: 1px solid #c8c8c8; border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden; width: 300px;
+  }
+  .panel.featured { border: 2px solid #1f7a1f; }
+  .panel-heading { background: #e8e8e8; border-bottom: 1px solid #c8c8c8; padding: 8px 10px; font-size: 11.5px; font-weight: 700; color: #333; }
+  .panel.featured .panel-heading { background: #e3f3e3; }
+  .panel-heading .sub { display:block; font-size: 9px; font-weight: 500; color:#888; margin-top:2px; }
+  .canvas-wrap { background: #fff; }
+  .stats-table { width: 100%; border-collapse: collapse; font-size: 10px; }
+  .stats-table th, .stats-table td { padding: 4px 8px; text-align: right; border-bottom: 1px solid #eee; }
+  .stats-table th:first-child, .stats-table td:first-child { text-align: left; }
+  .stats-table th { color: #999; font-weight: 700; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.3px; background:#fafafa; }
+  .stats-table tr.total td { font-weight: 700; color: #222; border-top: 2px solid #ddd; }
+  .stats-table .sw-cell { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:5px; vertical-align:middle; }
+
+  .caption { max-width: 1100px; margin-top: 8px; }
+  .caption h2 { font-size: 12px; font-weight: 700; color:#444; text-transform:uppercase; letter-spacing:0.5px; margin: 18px 0 8px; }
+  .caption h2:first-child { margin-top: 0; }
+  .caption p { font-size: 11.5px; color:#444; line-height: 1.55; margin-bottom: 6px; }
+  .caption b { color:#222; }
+  .caption code { background:#ddd; padding:1px 4px; border-radius:3px; font-size:11px; }
+  .finding { background:#fff; border-left: 3px solid #0066cc; padding: 8px 12px; margin-bottom: 8px; font-size: 11.5px; line-height:1.5; }
+  .finding.warn { border-left-color: #a86a00; }
+  .finding.good { border-left-color: #1f7a1f; }
+
+  .mockup-rail {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 152px;
+    background: #dcdcdc; border-right: 1px solid #c0c0c0;
+    padding: 18px 10px; display: flex; flex-direction: column; gap: 2px;
+    font-size: 10.5px; z-index: 1000; overflow-y: auto;
+  }
+  .mockup-rail .rail-title { font-size: 9px; font-weight:700; color:#888; text-transform:uppercase; letter-spacing:0.5px; margin: 0 0 8px 8px; }
+  .mockup-rail a { color:#333; text-decoration:none; padding:6px 8px; border-radius:4px; line-height:1.3; display:block; }
+  .mockup-rail a:hover { background:#c8c8c8; }
+  .mockup-rail a.current { background:#0066cc; color:#fff; font-weight:600; }
+</style>
+</head>
+<body>
+
+<nav class="mockup-rail">
+  <div class="rail-title">Mockups</div>
+  <a href="index.html" target="_blank">⌂ Gallery</a>
+  <a href="main_window_frame_f1.html" target="_blank">Main Window — F1</a>
+  <a href="main_window_frame_f2.html" target="_blank">Main Window — F2</a>
+  <a href="bloom_viewer_f2.html" target="_blank">Bloom Viewer MVP</a>
+  <a href="bloom_shapes_detail.html" target="_blank">Bloom Shapes</a>
+  <a href="packing_algorithms_test.html" target="_blank" class="current">Packing Algorithms</a>
+  <a href="hex_packing_explorer.html" target="_blank">Hex Phase Explorer</a>
+  <a href="polygon_packing_demo.html" target="_blank">Polygon Packing Demo</a>
+  <a href="properties_project_node.html" target="_blank">Properties: Project</a>
+  <a href="context_menus_mockup.html" target="_blank">Context Menus</a>
+  <a href="plant_names_mockup.html" target="_blank">Plant Names</a>
+</nav>
+
+<h1>ReGenesis — Circle Packing Algorithm Comparison</h1>
+<div class="subtitle">
+  Feeds Stage 6 "Final Count Calculation" and Open Item #14 (density/packing). Real computed results (Python, not hand-drawn) for four candidate approaches on the same test case, to decide how plant quantity per species should be calculated from design area + spread + weight.
+</div>
+
+<div class="setup">
+  <div class="stat"><span class="k">Design area</span><span class="v">100 sq ft (10' × 10')</span></div>
+  <div class="stat"><span class="k">Groups</span><span class="v">0.8 / 1.1 / 1.2 ft diameter</span></div>
+  <div class="stat"><span class="k">Weighting</span><span class="v">Equal (1x each)</span></div>
+  <div class="legend">
+    <div class="li"><span class="sw" style="background:#5a9bd4"></span>0.8 ft</div>
+    <div class="li"><span class="sw" style="background:#e0954a"></span>1.1 ft</div>
+    <div class="li"><span class="sw" style="background:#9b6bc9"></span>1.2 ft</div>
+  </div>
+</div>
+
+<div class="row" id="panelRow"></div>
+
+<div class="caption">
+  <h2>Findings — for later algorithm selection</h2>
+
+  <div class="finding warn"><b>Approaches 1 and 2 both produce spatially segregated results, not an intermixed planting.</b> Approach 1 explicitly zones the bed into per-species strips; Approach 2's greedy largest-first de facto clusters the same way. Both are structurally equivalent to a designer manually dividing the bed into thirds and planting one species each — not what a real mixed pollinator planting should look like, even though Approach 1's numbers were the most "balanced" of the original three.</div>
+
+  <div class="finding warn"><b>Approach 2 (greedy largest-first, shared pool) breaks weight semantics outright</b> — 1.2ft plants consumed 76.9% of the area and zero 1.1ft plants fit. Ruled out regardless of the segregation issue.</div>
+
+  <div class="finding"><b>Only a shared-pool random approach actually intermixes species</b> — which is the real requirement, not just balanced numbers in isolation. Approach 3's original run undershot badly (22.6% / 14.3% / 12.4% share, 49.3% total efficiency) because it gave up on harder-to-place (larger) circles too early — a tuning problem, not a fundamental flaw in random placement.</div>
+
+  <div class="finding good"><b>Approach 3b — same shared-pool random algorithm, with 10% boundary overlap allowed and ~40x more patience before giving up on a group — fixes it substantially:</b> share moved to 27.6% / 20.0% / 19.2% (vs. 33/33/33 target), total efficiency rose from 49.3% to 66.8% (on par with Approach 1's 68.7%), and total circle count rose from 71 to 93 (higher than Approach 1's 92) — while still genuinely intermixing all three species throughout the same shared area.</div>
+
+  <div class="finding"><b>Revised recommendation:</b> Approach 3b's structure — shared-pool weighted-random placement, prioritizing whichever species is furthest below its target area share, with a small allowed overlap tolerance and a realistic (not premature) patience budget — is the better fit for Stage 6 than the original Approach 1 recommendation. It keeps species properly intermixed (the actual design goal) while achieving comparable balance and efficiency. The ~10% overlap tolerance itself is also a reasonable real-world modeling choice: mature plant spreads touching or slightly overlapping is normal in an actual planting, not a defect to eliminate at all costs.</div>
+
+  <div class="finding"><b>Still open:</b> which spread value sizes a plant's circle (min/max/midpoint), fallback for the ~34% of plants missing spread data, and whether the overlap tolerance and patience budget used here (10%, ~150k attempts for this test size) should scale with design area/plant count for larger real designs rather than being fixed constants.</div>
+</div>
+
+<script>
+const DATA = {"W": 10.0, "H": 10.0, "groups": [["d08", 0.8], ["d11", 1.1], ["d12", 1.2]], "a1": {"d08": [[0.4, 0.4], [1.2000000000000002, 0.4], [2.0, 0.4], [2.8, 0.4], [0.8, 1.092820323027551], [1.6, 1.092820323027551], [2.4000000000000004, 1.092820323027551], [0.4, 1.785640646055102], [1.2000000000000002, 1.785640646055102], [2.0, 1.785640646055102], [2.8, 1.785640646055102], [0.8, 2.478460969082653], [1.6, 2.478460969082653], [2.4000000000000004, 2.478460969082653], [0.4, 3.171281292110204], [1.2000000000000002, 3.171281292110204], [2.0, 3.171281292110204], [2.8, 3.171281292110204], [0.8, 3.8641016151377547], [1.6, 3.8641016151377547], [2.4000000000000004, 3.8641016151377547], [0.4, 4.556921938165305], [1.2000000000000002, 4.556921938165305], [2.0, 4.556921938165305], [2.8, 4.556921938165305], [0.8, 5.249742261192856], [1.6, 5.249742261192856], [2.4000000000000004, 5.249742261192856], [0.4, 5.942562584220407], [1.2000000000000002, 5.942562584220407], [2.0, 5.942562584220407], [2.8, 5.942562584220407], [0.8, 6.6353829072479575], [1.6, 6.6353829072479575], [2.4000000000000004, 6.6353829072479575], [0.4, 7.328203230275508], [1.2000000000000002, 7.328203230275508], [2.0, 7.328203230275508], [2.8, 7.328203230275508], [0.8, 8.02102355330306], [1.6, 8.02102355330306], [2.4000000000000004, 8.02102355330306], [0.4, 8.71384387633061], [1.2000000000000002, 8.71384387633061], [2.0, 8.71384387633061], [2.8, 8.71384387633061], [0.8, 9.406664199358161], [1.6, 9.406664199358161], [2.4000000000000004, 9.406664199358161]], "d11": [[3.8833333333333337, 0.55], [4.983333333333334, 0.55], [6.083333333333334, 0.55], [4.433333333333334, 1.5026279441628825], [5.533333333333333, 1.5026279441628825], [3.8833333333333337, 2.455255888325765], [4.983333333333334, 2.455255888325765], [6.083333333333334, 2.455255888325765], [4.433333333333334, 3.407883832488648], [5.533333333333333, 3.407883832488648], [3.8833333333333337, 4.3605117766515304], [4.983333333333334, 4.3605117766515304], [6.083333333333334, 4.3605117766515304], [4.433333333333334, 5.313139720814413], [5.533333333333333, 5.313139720814413], [3.8833333333333337, 6.265767664977296], [4.983333333333334, 6.265767664977296], [6.083333333333334, 6.265767664977296], [4.433333333333334, 7.218395609140178], [5.533333333333333, 7.218395609140178], [3.8833333333333337, 8.17102355330306], [4.983333333333334, 8.17102355330306], [6.083333333333334, 8.17102355330306], [4.433333333333334, 9.123651497465943], [5.533333333333333, 9.123651497465943]], "d12": [[7.266666666666667, 0.6], [8.466666666666667, 0.6], [7.866666666666666, 1.6392304845413261], [9.066666666666666, 1.6392304845413261], [7.266666666666667, 2.6784609690826526], [8.466666666666667, 2.6784609690826526], [7.866666666666666, 3.7176914536239787], [9.066666666666666, 3.7176914536239787], [7.266666666666667, 4.756921938165305], [8.466666666666667, 4.756921938165305], [7.866666666666666, 5.796152422706631], [9.066666666666666, 5.796152422706631], [7.266666666666667, 6.835382907247957], [8.466666666666667, 6.835382907247957], [7.866666666666666, 7.874613391789283], [9.066666666666666, 7.874613391789283], [7.266666666666667, 8.91384387633061], [8.466666666666667, 8.91384387633061]]}, "a2": {"d12": [[0.6, 0.6], [1.800000000000001, 0.6], [3.0000000000000018, 0.6], [4.199999999999998, 0.6], [5.399999999999973, 0.6], [6.599999999999947, 0.6], [7.799999999999922, 0.6], [8.999999999999897, 0.6], [1.2000000000000004, 1.6400000000000008], [2.4000000000000012, 1.6400000000000008], [3.6000000000000023, 1.6400000000000008], [4.799999999999986, 1.6400000000000008], [5.99999999999996, 1.6400000000000008], [7.1999999999999345, 1.6400000000000008], [8.39999999999991, 1.6400000000000008], [9.399999999999888, 2.320000000000001], [0.6, 2.6800000000000015], [1.800000000000001, 2.6800000000000015], [3.0000000000000018, 2.6800000000000015], [4.199999999999998, 2.6800000000000015], [5.399999999999973, 2.6800000000000015], [6.599999999999947, 2.6800000000000015], [7.799999999999922, 2.6800000000000015], [8.799999999999901, 3.360000000000002], [1.2000000000000004, 3.7200000000000024], [2.4000000000000012, 3.7200000000000024], [3.6000000000000023, 3.7200000000000024], [4.799999999999986, 3.7200000000000024], [5.99999999999996, 3.7200000000000024], [7.1999999999999345, 3.7200000000000024], [8.199999999999914, 4.399999999999994], [9.399999999999888, 4.399999999999994], [0.6, 4.7599999999999865], [1.800000000000001, 4.7599999999999865], [3.0000000000000018, 4.7599999999999865], [4.199999999999998, 4.7599999999999865], [5.399999999999973, 4.7599999999999865], [6.599999999999947, 4.7599999999999865], [7.599999999999926, 5.439999999999972], [8.799999999999901, 5.439999999999972], [1.2000000000000004, 5.799999999999964], [2.4000000000000012, 5.799999999999964], [3.6000000000000023, 5.799999999999964], [4.799999999999986, 5.799999999999964], [5.99999999999996, 5.799999999999964], [6.999999999999939, 6.47999999999995], [8.199999999999914, 6.47999999999995], [9.399999999999888, 6.47999999999995], [0.6, 6.839999999999942], [1.800000000000001, 6.839999999999942], [3.0000000000000018, 6.839999999999942], [4.199999999999998, 6.839999999999942], [5.399999999999973, 6.839999999999942], [6.3999999999999515, 7.519999999999928], [7.599999999999926, 7.519999999999928], [8.799999999999901, 7.519999999999928], [1.2000000000000004, 7.87999999999992], [2.4000000000000012, 7.87999999999992], [3.6000000000000023, 7.87999999999992], [4.799999999999986, 7.87999999999992], [5.799999999999964, 8.559999999999906], [6.999999999999939, 8.559999999999906], [8.199999999999914, 8.559999999999906], [9.399999999999888, 8.559999999999906], [0.6, 8.919999999999899], [1.800000000000001, 8.919999999999899], [3.0000000000000018, 8.919999999999899], [4.199999999999998, 8.919999999999899]], "d11": [], "d08": [[5.119999999999979, 9.31999999999989], [6.3999999999999515, 9.35999999999989], [7.599999999999926, 9.35999999999989], [8.799999999999901, 9.35999999999989], [9.599999999999884, 9.539999999999885]]}, "a3": {"d08": [[3.3792614364650935, 1.7878124001054174], [0.9335901079273026, 5.0684087453426665], [4.305576540111129, 8.00703954698275], [6.1723856461314215, 9.118922270604452], [8.297909823247851, 3.0644054342514213], [2.0626826953002246, 5.750721505694689], [3.2901539674664817, 5.787169144270276], [5.231807835065354, 8.451264959275546], [1.798257718876644, 4.898460524377412], [0.7607067648364265, 6.5475858801164355], [4.761704704260729, 6.510200290367005], [3.949281270509739, 6.551604986134531], [8.445521294037183, 7.740432715008407], [3.528493600537559, 0.8836955557904558], [4.687103024271391, 4.851278839029679], [3.5522497118356164, 2.8357634037980564], [5.397186318115452, 0.6487909210839504], [5.25860685663242, 9.40221143301455], [5.299850056934487, 7.567305000311229], [4.092758724382853, 9.110532459477016], [2.716880264562175, 3.0952932045660138], [4.12321892010294, 3.5974800574281343], [0.4098340174932896, 3.910964780835756], [2.1701452809988537, 1.234573474580011], [5.22481747478673, 5.76259696009499], [6.1155716011273755, 2.7053464764329505], [5.521209408301081, 4.920947635794704], [0.4550903252262422, 5.728287089225853], [2.7693609999691007, 0.612262423173514], [4.113861810924264, 5.678248252753481], [9.560376957829806, 7.798366402211848], [1.6312328880468305, 0.518456022608186], [4.444590447899369, 1.0215324554255163], [2.606060372254398, 6.375746231675163], [7.650089967668667, 7.979171249735631], [0.5925157154691053, 2.5231773898344123], [6.98543111002922, 9.50526368557302], [5.8383976169422, 6.436266257156097], [1.508929843603057, 9.234302200581434], [2.555653821603698, 1.9410143013154832], [1.0305675047806155, 7.306268516755529], [9.599633270884976, 5.56208694189929], [6.894017930938237, 2.010920890593296], [6.950947320509609, 8.637482430918254], [4.404951921962642, 2.4980770341802114]], "d11": [[6.343316810054697, 1.1946829513411306], [1.1717132698141084, 1.357345818760399], [9.238670439776987, 0.9645858574980308], [6.605559761317894, 4.355571520457685], [7.042063076009035, 3.11264610752266], [8.025713246561617, 8.957661746460643], [9.032571537173348, 6.695393548510202], [1.4530328754011088, 3.786128306107681], [7.926812865281887, 1.9868036336852402], [2.036674107355593, 7.420247384778077], [6.361504581284979, 7.666829329161974], [7.838389249041253, 4.3963805134813025], [9.2390359700477, 2.8655045860652804], [8.31927368590268, 5.491103080219977], [7.674043622990749, 0.8655839500127319]], "d12": [[5.315761637898865, 3.818062468830753], [1.6894572581168812, 2.5645028885417283], [3.3146400520970225, 7.781911960256276], [7.590539437397922, 6.751151016820227], [6.7185992232082015, 5.830454918524162], [3.050105367722295, 4.254609351462948], [0.8244078026620821, 8.294124920889614], [5.248665076370698, 1.890102342311998], [9.017332671803773, 4.535603564347166], [2.5323729110568935, 8.982036334487079], [9.207506483461838, 8.839038200392705]]}, "a3b": {"d08": [[4.3769151166786004, 5.561052703693122], [0.555754299274867, 7.037701867888236], [2.600476247074289, 0.5412550970335678], [3.030442893547136, 4.680065487301616], [2.617779139611645, 2.744364041052864], [4.720833704530018, 3.9645823201072634], [1.4521913052767559, 5.862440832857029], [4.62492440952004, 1.7350410260756215], [6.524013719973831, 4.756085363413008], [6.072647207970463, 1.3171025812812474], [2.5062057617571103, 3.552075159547752], [4.444310429914714, 7.883064965715184], [5.556425871614718, 1.9744121815695173], [3.2161177376614285, 6.089103506277005], [4.31450811924272, 8.875735228736346], [5.233241244170185, 6.673967459076988], [1.0342911008752547, 2.7909749600372766], [7.674337467637451, 7.654448375855862], [6.315134687263202, 6.672450284513562], [7.440510804293612, 5.3288764737350505], [7.40656663861637, 6.777332388980262], [0.46635769716642494, 8.654766044956588], [3.5063818931458197, 6.96796683385249], [9.220276303551357, 2.439005266208426], [5.258931632715411, 3.1654044930614673], [3.8338136492987647, 9.58849243047723], [1.7209150643215172, 1.1175005378396623], [2.624449680006156, 1.7520008176163784], [5.842475981628777, 5.273652882605596], [7.7594690024174815, 2.8276800731825853], [3.5114563083982384, 7.961870802510499], [1.68926701299254, 3.1662852250176536], [5.0762677079122795, 5.76720228287321], [8.273858900834604, 0.7204514722239614], [6.129011054247902, 8.810135688252053], [3.766218199642637, 1.9324054572048759], [0.6506682411306177, 6.260032126547711], [9.503851728396995, 4.813914655516799], [8.218889533975243, 4.145457052688458], [4.362014871871323, 0.8109954298109605], [8.407919969234637, 7.593802662879753], [4.132296827389767, 4.862251110624829], [8.5097409767624, 2.5645835601148264], [9.552234481227481, 0.46417649081243634], [6.322486214373104, 0.47360498699630454], [7.359365914360669, 8.349789924703375], [1.9454253935950265, 8.45185727367712], [0.4522217450290428, 9.509179854098758], [4.9358973551044265, 2.4503415357056966], [2.2265523127058406, 9.583746576355562], [3.3838214548867973, 5.338606150073054], [1.2271792731552087, 6.722952047679068], [6.0122882252845615, 9.546440519138894], [5.74259963211479, 6.1266938567879174], [0.42037869727748395, 4.537177859221675]], "d11": [[3.7692307450185396, 4.031075977623004], [5.817123423272834, 3.8162911715242913], [3.4321281157225565, 1.069305350527924], [2.628410711565813, 7.6545514158190056], [1.160545874003718, 7.749637187728422], [7.049382694032217, 1.633497563221291], [0.8518446407215715, 1.6555715372125892], [8.566472321934983, 5.135898727032543], [3.9437972644764105, 2.9667828511496], [8.094304992455628, 1.5937650951661695], [5.122878742035834, 4.789577888763292], [5.259327084189961, 9.096102746538692], [9.326037960714974, 7.976557991328576], [0.6056785641584578, 3.6942793283128736], [0.7689988458820143, 5.329851761668089], [9.35801009106107, 9.440226308182151], [7.244169225900678, 0.6124887585773306], [4.278502856449326, 6.4951263147420235], [1.7629399345898338, 2.1022246002311125], [9.441346435897577, 5.844719591120085], [0.8200593088050578, 0.645246390870381]], "d12": [[9.152610687615436, 1.3949480643664898], [8.28948355653878, 8.863184206529526], [6.744028750798252, 7.611185019821736], [9.26977357720467, 6.893517325164292], [2.7962980302396625, 8.77231555520991], [8.975735263336055, 3.481655058816979], [7.284915753332168, 4.153390058169123], [5.381580757600134, 0.6209180677553255], [1.363336882442491, 9.266090789837712], [5.552072027890258, 7.682901366186756], [1.7101969180395402, 4.3182445473327515], [7.050773831913949, 9.257848235470062], [6.525536928060996, 2.656257431411447], [2.1285026329375087, 6.670576198682485], [8.267353820178764, 6.14947737562385], [2.2248659463443463, 5.367709264595908], [6.672734811136459, 5.842554106834943]]}};
+const SCALE = 44; // px per ft
+const COLORS = { d08: '#5a9bd4', d11: '#e0954a', d12: '#9b6bc9' };
+const LABELS = { d08: '0.8 ft', d11: '1.1 ft', d12: '1.2 ft' };
+
+const PANELS = [
+  { key: 'a1', title: 'Approach 1 — Budget-first strips', sub: 'Segregated zones, hex-packed', featured: false },
+  { key: 'a2', title: 'Approach 2 — Greedy largest-first', sub: 'Shared pool, no budget — ruled out', featured: false },
+  { key: 'a3', title: 'Approach 3 — Weighted random (orig)', sub: 'Shared pool, 0% overlap, low patience', featured: false },
+  { key: 'a3b', title: 'Approach 3b — Weighted random (tuned)', sub: '10% overlap, high patience', featured: true },
+];
+
+const row = document.getElementById('panelRow');
+const NS = 'http://www.w3.org/2000/svg';
+
+PANELS.forEach(p => {
+  const panel = document.createElement('div');
+  panel.className = 'panel' + (p.featured ? ' featured' : '');
+
+  const heading = document.createElement('div');
+  heading.className = 'panel-heading';
+  heading.innerHTML = `${p.title}<span class="sub">${p.sub}</span>`;
+  panel.appendChild(heading);
+
+  const canvasWrap = document.createElement('div');
+  canvasWrap.className = 'canvas-wrap';
+  const svg = document.createElementNS(NS, 'svg');
+  const size = DATA.W * SCALE;
+  svg.setAttribute('viewBox', `0 0 ${size} ${size}`);
+  svg.setAttribute('width', '100%');
+  svg.setAttribute('height', size);
+  svg.style.display = 'block';
+
+  const bg = document.createElementNS(NS, 'rect');
+  bg.setAttribute('x', 0); bg.setAttribute('y', 0);
+  bg.setAttribute('width', size); bg.setAttribute('height', size);
+  bg.setAttribute('fill', '#fbfbfa'); bg.setAttribute('stroke', '#0D47A1'); bg.setAttribute('stroke-width', 2);
+  svg.appendChild(bg);
+
+  const res = DATA[p.key];
+  let totalArea = 0, totalN = 0;
+  const rows = [];
+  for (const [name, d] of DATA.groups) {
+    const pts = res[name] || [];
+    const r = d/2;
+    const circleArea = Math.PI * r * r;
+    pts.forEach(([x, y]) => {
+      const c = document.createElementNS(NS, 'circle');
+      c.setAttribute('cx', x*SCALE); c.setAttribute('cy', y*SCALE); c.setAttribute('r', r*SCALE);
+      c.setAttribute('fill', COLORS[name]); c.setAttribute('fill-opacity', 0.7);
+      c.setAttribute('stroke', COLORS[name]); c.setAttribute('stroke-width', 1);
+      svg.appendChild(c);
+    });
+    const area = pts.length * circleArea;
+    totalArea += area; totalN += pts.length;
+    rows.push({ name, d, n: pts.length, area, share: area/(DATA.W*DATA.H)*100 });
+  }
+  canvasWrap.appendChild(svg);
+  panel.appendChild(canvasWrap);
+
+  const table = document.createElement('table');
+  table.className = 'stats-table';
+  table.innerHTML = `<tr><th>Group</th><th>Count</th><th>Sqft</th><th>Share</th></tr>` +
+    rows.map(r => `<tr><td><span class="sw-cell" style="background:${COLORS[r.name]}"></span>${LABELS[r.name]}</td><td>${r.n}</td><td>${r.area.toFixed(1)}</td><td>${r.share.toFixed(1)}%</td></tr>`).join('') +
+    `<tr class="total"><td>Total</td><td>${totalN}</td><td>${totalArea.toFixed(1)}</td><td>${(totalArea/(DATA.W*DATA.H)*100).toFixed(1)}%</td></tr>`;
+  panel.appendChild(table);
+
+  row.appendChild(panel);
+});
+</script>
+
+</body>
+</html>

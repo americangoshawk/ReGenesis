@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.coverage
+
+# Made by packaging
+build/
+dist/
+!databases/build/
+
+# Editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Plant data is not kept here, only the scripts that build it. This prevents adding it by accident.
+databases/*
+!databases/build/
+databases/build/*
+!databases/build/*.py
+!databases/build/jurisdictions/
+databases/build/jurisdictions/*
+!databases/build/jurisdictions/*.py
+*.rgp

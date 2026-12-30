@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReGenesis – Mockup Gallery</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    background: #e8e8e8;
+    padding: 40px 36px 60px;
+    color: #1a1a1a;
+  }
+  h1 { font-size: 17px; font-weight: 600; margin-bottom: 4px; letter-spacing: -0.2px; }
+  .subtitle { font-size: 11.5px; color: #888; margin-bottom: 30px; max-width: 640px; line-height: 1.5; }
+  .subtitle code { background: #ddd; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 16px; max-width: 920px; }
+  a.card {
+    display: block;
+    background: #f5f5f5;
+    border: 1px solid #c8c8c8;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    padding: 16px 18px;
+    text-decoration: none;
+    color: #1a1a1a;
+    transition: box-shadow 0.15s, transform 0.15s;
+  }
+  a.card:hover { box-shadow: 0 4px 16px rgba(0,0,0,0.16); transform: translateY(-1px); }
+  .card-title { font-size: 13px; font-weight: 700; margin-bottom: 5px; display: flex; align-items: center; gap: 6px; }
+  .card-desc { font-size: 11.5px; color: #666; line-height: 1.5; margin-bottom: 10px; }
+  .card-file { font-size: 9.5px; color: #999; font-family: "SF Mono", Menlo, monospace; }
+  .badge {
+    font-size: 8.5px; font-weight: 700; padding: 1px 6px; border-radius: 3px;
+    text-transform: uppercase; letter-spacing: 0.3px;
+  }
+  .badge.static { background: #dedede; color: #666; }
+  .badge.interactive { background: #cfe6ff; color: #0057a8; }
+
+  .section-label { font-size: 10px; font-weight: 700; color: #999; text-transform: uppercase; letter-spacing: 0.6px; margin: 26px 0 10px; }
+  .section-label:first-of-type { margin-top: 0; }
+
+  .footer-note { max-width: 640px; margin-top: 34px; font-size: 11px; color: #888; line-height: 1.6; }
+</style>
+</head>
+<body>
+
+<h1>ReGenesis — HTML Mockup Gallery</h1>
+<div class="subtitle">
+  Jump-off point for every UI mockup in this repo. Bookmark this page's <code>file://</code> URL in your
+  browser — it'll be updated in place as new mockups are added, no need to browse the folder by hand.
+</div>
+
+<div class="section-label">Overview</div>
+<div class="grid">
+  <a class="card" target="_blank" href="main_window_frame_f1.html">
+    <div class="card-title">Main Window — F1 (Design Editor) <span class="badge static">Static</span></div>
+    <div class="card-desc">Full 3×2 panel grid: Project Tree/Properties, Plant Macro Language/Plant Selector, Design Editor/Console — all reflecting one selected node. Console Panel shows its Console tab.</div>
+    <div class="card-file">main_window_frame_f1.html</div>
+  </a>
+  <a class="card" target="_blank" href="main_window_frame_f2.html">
+    <div class="card-title">Main Window — F2 (Bloom Viewer) <span class="badge static">Static</span></div>
+    <div class="card-desc">Same grid and selection as the F1 version, but Canvas is in Bloom Viewer mode (static July snapshot) and the Console Panel shows its Log tab instead.</div>
+    <div class="card-file">main_window_frame_f2.html</div>
+  </a>
+</div>
+
+<div class="section-label">Canvas</div>
+<div class="grid">
+  <a class="card" target="_blank" href="bloom_viewer_f2.html">
+    <div class="card-title">Bloom Viewer (F2) — MVP <span class="badge interactive">Interactive</span></div>
+    <div class="card-desc">Month-by-month bloom animation using real species, bloom months and colors from the plant database, placed by the packing algorithm. Zoom to switch between dots and bloom shapes.</div>
+    <div class="card-file">bloom_viewer_f2.html</div>
+  </a>
+  <a class="card" target="_blank" href="bloom_shapes_detail.html">
+    <div class="card-title">Bloom Shape Vocabulary — Detail Mode <span class="badge static">Static</span></div>
+    <div class="card-desc">All 24 bloom shapes, one per bloom_form_base / variant combination, each shown with a real species. Includes a size test and a sample Design drawn with the same shapes (Open Items 13 and 15).</div>
+    <div class="card-file">bloom_shapes_detail.html</div>
+  </a>
+</div>
+
+<div class="section-label">Plant Quantity Math</div>
+<div class="grid">
+  <a class="card" target="_blank" href="packing_algorithms_test.html">
+    <div class="card-title">Circle Packing Algorithm Comparison <span class="badge interactive">Data-driven</span></div>
+    <div class="card-desc">Real computed (not hand-drawn) results for 4 candidate approaches — feeds Stage 6 "Final Count Calculation" and Open Item #14 (density/packing). Only a shared-pool weighted-random approach actually intermixes species rather than segregating them into zones; tuned version (10% overlap, higher patience) matches the "balanced" zoned approach on numbers while staying properly mixed.</div>
+    <div class="card-file">packing_algorithms_test.html</div>
+  </a>
+  <a class="card" target="_blank" href="hex_packing_explorer.html">
+    <div class="card-title">Hex Packing Phase Explorer <span class="badge interactive">Interactive</span></div>
+    <div class="card-desc">Single-species, same-size circles in a rectangular box — explore how lattice phase/alignment (not just box shape) affects how many circles survive boundary truncation. Sliders for box size, circle diameter, and phase; a "scan best phase" search; live coverage vs. the 90.69% theoretical hex-packing ceiling.</div>
+    <div class="card-file">hex_packing_explorer.html</div>
+  </a>
+  <a class="card" target="_blank" href="polygon_packing_demo.html">
+    <div class="card-title">Polygon Packing Demo <span class="badge interactive">Interactive</span></div>
+    <div class="card-desc">The end-to-end workflow in one tool: draw/edit a design polygon (F1 rules — drag vertices, click edges to add, drag interior to move), define species with weight/count modes, set spacing for the design or per species, then Pack — runs the Stage 6 algorithm (count plants placed first, repeated layouts, nudging) and shows target vs. placed per species, or an error if the count plants cannot fit.</div>
+    <div class="card-file">polygon_packing_demo.html</div>
+  </a>
+</div>
+
+<div class="section-label">Panels</div>
+<div class="grid">
+  <a class="card" target="_blank" href="properties_project_node.html">
+    <div class="card-title">Properties Panel: Project Node <span class="badge static">Static</span></div>
+    <div class="card-desc">Properties and Info tabs for a selected Project node, side by side.</div>
+    <div class="card-file">properties_project_node.html</div>
+  </a>
+  <a class="card" target="_blank" href="context_menus_mockup.html">
+    <div class="card-title">Context Menus <span class="badge static">Static</span></div>
+    <div class="card-desc">Right-click menus for project, region and design nodes and the empty tree area, with the December 2026 changes marked and explained.</div>
+    <div class="card-file">context_menus_mockup.html</div>
+  </a>
+  <a class="card" target="_blank" href="plant_names_mockup.html">
+    <div class="card-title">Plant Names <span class="badge interactive">Interactive</span></div>
+    <div class="card-desc">Choose the name you know a plant by, and find plants by any of their names. Includes the related settings.</div>
+    <div class="card-file">plant_names_mockup.html</div>
+  </a>
+</div>
+
+<div class="footer-note">
+  These are visual/interaction references only — not pixel-perfect, and not a substitute for <code>SPEC.md</code>,
+  which remains the source of truth for exact behavior. Style conventions are documented in SPEC.md's
+  "HTML Mockup Style Guide" appendix.
+</div>
+
+</body>
+</html>

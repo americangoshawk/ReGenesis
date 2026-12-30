@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReGenesis – Hex Packing Phase Explorer</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    background: #e8e8e8;
+    padding: 40px 36px 60px 196px;
+    color: #1a1a1a;
+  }
+  h1 { font-size: 15px; font-weight: 600; margin-bottom: 3px; letter-spacing: -0.2px; }
+  .subtitle { font-size: 11px; color: #888; margin-bottom: 20px; max-width: 1000px; line-height: 1.5; }
+  .subtitle code { background: #ddd; padding: 1px 4px; border-radius: 3px; font-size: 10.5px; }
+
+  .layout { display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; }
+
+  .panel {
+    background: #f5f5f5; border: 1px solid #c8c8c8; border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden;
+  }
+  .panel-heading { background: #e8e8e8; border-bottom: 1px solid #c8c8c8; padding: 8px 12px; font-size: 12px; font-weight: 700; color: #333; }
+
+  .canvas-panel { width: 560px; }
+  .canvas-wrap { background: #fff; }
+
+  .controls-panel { width: 340px; }
+  .controls-body { padding: 12px 14px; }
+  .field-row { display: flex; gap: 8px; margin-bottom: 10px; }
+  .field-row > div { flex: 1; }
+  .fl { font-size: 9.5px; font-weight: 700; color: #666; text-transform: uppercase; letter-spacing: 0.3px; margin-bottom: 3px; display:block; }
+  .field-row input[type=number] { width: 100%; font-size: 12px; border: 1px solid #bbb; border-radius: 4px; padding: 4px 6px; }
+  .slider-row { margin-bottom: 10px; }
+  .slider-row input[type=range] { width: 100%; }
+  .slider-row .valline { display:flex; justify-content:space-between; font-size:10px; color:#777; }
+
+  .btn-row { display: flex; gap: 6px; flex-wrap: wrap; margin: 10px 0; }
+  .btn {
+    font-size: 10.5px; padding: 5px 9px; border: 1px solid #bbb; border-radius: 4px;
+    background: linear-gradient(to bottom, #fafafa, #f0f0f0); color: #333; cursor: default;
+  }
+  .btn.primary { background: #0066cc; color: #fff; border-color: #0057b0; }
+  .btn.small { font-size: 9.5px; padding: 3px 7px; }
+
+  .preset-label { font-size: 9.5px; font-weight: 700; color: #999; text-transform: uppercase; letter-spacing: 0.4px; margin: 12px 0 6px; }
+
+  .readout { background: #fff; border: 1px solid #ddd; border-radius: 5px; padding: 10px 12px; margin-top: 12px; }
+  .readout .row { display: flex; justify-content: space-between; padding: 3px 0; font-size: 11.5px; border-bottom: 1px solid #f0f0f0; }
+  .readout .row:last-child { border-bottom: none; }
+  .readout .row .k { color: #777; }
+  .readout .row .v { font-weight: 700; color: #222; }
+  .readout .row .v.good { color: #1f7a1f; }
+
+  .trials-panel { width: 100%; margin-top: 20px; }
+  .trials-table { width: 100%; border-collapse: collapse; font-size: 11px; }
+  .trials-table th, .trials-table td { padding: 6px 10px; text-align: right; border-bottom: 1px solid #eee; }
+  .trials-table th:first-child, .trials-table td:first-child { text-align: left; }
+  .trials-table th { color: #999; font-weight: 700; font-size: 9px; text-transform: uppercase; letter-spacing: 0.3px; background: #fafafa; }
+  .trials-table .load-btn { font-size: 9px; padding: 2px 7px; }
+
+  .caption { max-width: 1000px; margin-top: 22px; }
+  .caption h2 { font-size: 12px; font-weight: 700; color:#444; text-transform:uppercase; letter-spacing:0.5px; margin: 16px 0 8px; }
+  .caption h2:first-child { margin-top: 0; }
+  .caption p { font-size: 11.5px; color:#444; line-height: 1.55; margin-bottom: 6px; }
+  .caption b { color:#222; }
+  .caption code { background:#ddd; padding:1px 4px; border-radius:3px; font-size:11px; }
+
+  .mockup-rail {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 152px;
+    background: #dcdcdc; border-right: 1px solid #c0c0c0;
+    padding: 18px 10px; display: flex; flex-direction: column; gap: 2px;
+    font-size: 10.5px; z-index: 1000; overflow-y: auto;
+  }
+  .mockup-rail .rail-title { font-size: 9px; font-weight:700; color:#888; text-transform:uppercase; letter-spacing:0.5px; margin: 0 0 8px 8px; }
+  .mockup-rail a { color:#333; text-decoration:none; padding:6px 8px; border-radius:4px; line-height:1.3; display:block; }
+  .mockup-rail a:hover { background:#c8c8c8; }
+  .mockup-rail a.current { background:#0066cc; color:#fff; font-weight:600; }
+</style>
+</head>
+<body>
+
+<nav class="mockup-rail">
+  <div class="rail-title">Mockups</div>
+  <a href="index.html" target="_blank">⌂ Gallery</a>
+  <a href="main_window_frame_f1.html" target="_blank">Main Window — F1</a>
+  <a href="main_window_frame_f2.html" target="_blank">Main Window — F2</a>
+  <a href="bloom_viewer_f2.html" target="_blank">Bloom Viewer MVP</a>
+  <a href="bloom_shapes_detail.html" target="_blank">Bloom Shapes</a>
+  <a href="packing_algorithms_test.html" target="_blank">Packing Algorithms</a>
+  <a href="hex_packing_explorer.html" target="_blank" class="current">Hex Phase Explorer</a>
+  <a href="polygon_packing_demo.html" target="_blank">Polygon Packing Demo</a>
+  <a href="properties_project_node.html" target="_blank">Properties: Project</a>
+  <a href="context_menus_mockup.html" target="_blank">Context Menus</a>
+  <a href="plant_names_mockup.html" target="_blank">Plant Names</a>
+</nav>
+
+<h1>ReGenesis — Hex Packing Phase Explorer</h1>
+<div class="subtitle">
+  Same-size circles, hex lattice, truncating any circle not entirely inside a rectangular box — exploring how much the lattice's <b>phase/alignment</b> (not just the box shape) affects how many circles survive. Feeds the Stage 6 placement-algorithm work. Green = fully inside (kept). Faint red = touches the boundary (discarded).
+</div>
+
+<div class="layout">
+  <div class="panel canvas-panel">
+    <div class="panel-heading">Canvas</div>
+    <div class="canvas-wrap">
+      <svg id="svg" viewBox="0 0 560 560" style="width:100%; display:block;"></svg>
+    </div>
+  </div>
+
+  <div class="panel controls-panel">
+    <div class="panel-heading">Controls</div>
+    <div class="controls-body">
+      <div class="field-row">
+        <div><span class="fl">Box size L (ft)</span><input type="number" id="inL" value="10" step="0.1" min="2" max="20"></div>
+        <div><span class="fl">Circle diameter d (ft)</span><input type="number" id="inD" value="1" step="0.1" min="0.2" max="5"></div>
+      </div>
+
+      <div class="slider-row">
+        <span class="fl">Phase offset X</span>
+        <input type="range" id="sliderOx" min="0" max="1" step="0.002" value="0.5">
+        <div class="valline"><span>0</span><span id="oxVal">0.500</span><span>d</span></div>
+      </div>
+      <div class="slider-row">
+        <span class="fl">Phase offset Y</span>
+        <input type="range" id="sliderOy" min="0" max="1" step="0.002" value="0.5">
+        <div class="valline"><span>0</span><span id="oyVal">0.500</span><span>row spacing</span></div>
+      </div>
+
+      <div class="btn-row">
+        <div class="btn" id="btnFlush">Flush Corner</div>
+        <div class="btn" id="btnCenter">Box Center</div>
+        <div class="btn" id="btnHalf">Half-Offset</div>
+        <div class="btn primary" id="btnScan">Scan Best Phase</div>
+      </div>
+
+      <div class="preset-label">Preset box sizes (d = 1 ft)</div>
+      <div class="btn-row" id="presetRow"></div>
+
+      <div class="readout" id="readout"></div>
+    </div>
+  </div>
+
+  <div class="panel trials-panel">
+    <div class="panel-heading">Logged Trials</div>
+    <table class="trials-table" id="trialsTable">
+      <thead><tr><th>L</th><th>d</th><th>ox</th><th>oy</th><th>Kept</th><th>Coverage</th><th>Note</th><th></th></tr></thead>
+      <tbody id="trialsBody"></tbody>
+    </table>
+  </div>
+</div>
+
+<div class="caption">
+  <h2>Findings so far</h2>
+  <p><b>Phase matters a lot, in general.</b> Across box sizes tested (L/d ranging ~7 to ~12), best-vs-worst phase swung coverage by roughly 10–16 percentage points — smaller boxes (relatively fewer circles fit) show a bigger swing, since boundary effects are a larger share of the total area.</p>
+  <p><b>Exact "resonance" spikes exist, but aren't a general rule for every integer L/d.</b> For L=10, d=1, the phase (0.5, 0.5) hits a knife-edge exact alignment — flush against all four edges simultaneously — giving 105 circles (82.5% coverage) vs. ~99 typical, and a fine 241×241 grid search actually missed this exact point entirely (reported 104 as "best"). But checking the same (0.5, 0.5) phase for other integer-ratio boxes (L=7, L=12) did <b>not</b> beat a generic fine search there — so the effect is real but size-specific, not a blanket "integer ratio always wins" rule.</p>
+  <p><b>Practical takeaway for the real placement algorithm:</b> don't assume a fixed flush-corner starting phase. A phase search (even a moderate grid, plus explicitly checking "nice" rational candidates like the box's own half-integer points) captures most of the available benefit, independent of whether a given design's dimensions happen to be an exact multiple of the plant spacing.</p>
+  <p><b>Not yet explored:</b> how this generalizes to non-rectangular boundaries (the L-shaped region case), and how it interacts with the mixed-species placement problem from the earlier packing-algorithm mockup — this tool is deliberately single-species/rectangular-box only, to isolate the phase question cleanly.</p>
+</div>
+
+<script>
+const NS = 'http://www.w3.org/2000/svg';
+const svg = document.getElementById('svg');
+const inL = document.getElementById('inL');
+const inD = document.getElementById('inD');
+const sliderOx = document.getElementById('sliderOx');
+const sliderOy = document.getElementById('sliderOy');
+const oxVal = document.getElementById('oxVal');
+const oyVal = document.getElementById('oyVal');
+const readout = document.getElementById('readout');
+const trialsBody = document.getElementById('trialsBody');
+
+function dy_of(d) { return d * Math.sqrt(3) / 2; }
+
+// generate all lattice circles within margin of box, classify kept (fully inside) vs discarded (crosses boundary) vs irrelevant (fully outside, skipped)
+function latticeCircles(L, d, ox, oy) {
+  const r = d/2;
+  const dy = dy_of(d);
+  const kept = [], discarded = [];
+  const jmin = Math.floor((0-oy)/dy) - 2;
+  const jmax = Math.ceil((L-oy)/dy) + 2;
+  for (let j = jmin; j <= jmax; j++) {
+    const y = oy + j*dy;
+    if (y < -r*1.5 || y > L + r*1.5) continue;
+    const rowShift = (Math.abs(j % 2) ) * (d/2);
+    const imin = Math.floor((0-ox-rowShift)/d) - 2;
+    const imax = Math.ceil((L-ox-rowShift)/d) + 2;
+    for (let i = imin; i <= imax; i++) {
+      const x = ox + rowShift + i*d;
+      if (x < -r*1.5 || x > L + r*1.5) continue;
+      const fullyIn = (x >= r - 1e-9 && x <= L-r+1e-9 && y >= r-1e-9 && y <= L-r+1e-9);
+      const entry = { x, y, r };
+      if (fullyIn) kept.push(entry);
+      else if (x > -r && x < L+r && y > -r && y < L+r) discarded.push(entry); // touches box region at all
+    }
+  }
+  return { kept, discarded };
+}
+
+function render() {
+  const L = parseFloat(inL.value);
+  const d = parseFloat(inD.value);
+  const dy = dy_of(d);
+  sliderOx.max = d;
+  sliderOy.max = dy;
+  const ox = parseFloat(sliderOx.value) * d;
+  const oy = parseFloat(sliderOy.value) * dy;
+  oxVal.textContent = ox.toFixed(3);
+  oyVal.textContent = oy.toFixed(3);
+
+  const { kept, discarded } = latticeCircles(L, d, ox, oy);
+
+  const pad = 30;
+  const scale = (560 - 2*pad) / L;
+  svg.setAttribute('viewBox', `0 0 560 560`);
+  svg.innerHTML = '';
+
+  const g = document.createElementNS(NS, 'g');
+  g.setAttribute('transform', `translate(${pad}, ${560-pad}) scale(${scale}, ${-scale})`);
+  svg.appendChild(g);
+
+  const box = document.createElementNS(NS, 'rect');
+  box.setAttribute('x', 0); box.setAttribute('y', 0);
+  box.setAttribute('width', L); box.setAttribute('height', L);
+  box.setAttribute('fill', '#fbfbfa'); box.setAttribute('stroke', '#0D47A1');
+  box.setAttribute('stroke-width', 2/scale);
+  g.appendChild(box);
+
+  discarded.forEach(c => {
+    const el = document.createElementNS(NS, 'circle');
+    el.setAttribute('cx', c.x); el.setAttribute('cy', c.y); el.setAttribute('r', c.r);
+    el.setAttribute('fill', '#cc3300'); el.setAttribute('fill-opacity', 0.12);
+    el.setAttribute('stroke', '#cc3300'); el.setAttribute('stroke-opacity', 0.4);
+    el.setAttribute('stroke-width', 1/scale); el.setAttribute('stroke-dasharray', `${3/scale},${2/scale}`);
+    g.appendChild(el);
+  });
+  kept.forEach(c => {
+    const el = document.createElementNS(NS, 'circle');
+    el.setAttribute('cx', c.x); el.setAttribute('cy', c.y); el.setAttribute('r', c.r);
+    el.setAttribute('fill', '#2E7D32'); el.setAttribute('fill-opacity', 0.55);
+    el.setAttribute('stroke', '#1f5722'); el.setAttribute('stroke-width', 1/scale);
+    g.appendChild(el);
+  });
+
+  const circleArea = Math.PI*(d/2)*(d/2);
+  const boxArea = L*L;
+  const coverage = kept.length*circleArea/boxArea*100;
+  const theoreticalMax = 90.69;
+  readout.innerHTML = `
+    <div class="row"><span class="k">Circles kept</span><span class="v">${kept.length}</span></div>
+    <div class="row"><span class="k">Circles discarded (crossed boundary)</span><span class="v">${discarded.length}</span></div>
+    <div class="row"><span class="k">Area covered</span><span class="v">${(kept.length*circleArea).toFixed(2)} / ${boxArea.toFixed(1)} sqft</span></div>
+    <div class="row"><span class="k">Coverage</span><span class="v good">${coverage.toFixed(1)}%</span></div>
+    <div class="row"><span class="k">vs. theoretical hex max (90.69%)</span><span class="v">${(coverage/theoreticalMax*100).toFixed(1)}% of ceiling</span></div>
+  `;
+  return { kept: kept.length, coverage, ox, oy, L, d };
+}
+
+function logTrial(note) {
+  const r = render();
+  const tr = document.createElement('tr');
+  tr.innerHTML = `<td>${r.L}</td><td>${r.d}</td><td>${r.ox.toFixed(3)}</td><td>${r.oy.toFixed(3)}</td><td>${r.kept}</td><td>${r.coverage.toFixed(1)}%</td><td>${note}</td><td><span class="btn small load-btn">Reload</span></td>`;
+  trialsBody.insertBefore(tr, trialsBody.firstChild);
+  tr.querySelector('.load-btn').addEventListener('click', () => {
+    inL.value = r.L; inD.value = r.d;
+    sliderOx.max = r.d; sliderOy.max = dy_of(r.d);
+    sliderOx.value = r.ox / r.d; sliderOy.value = r.oy / dy_of(r.d);
+    render();
+  });
+}
+
+[inL, inD, sliderOx, sliderOy].forEach(el => el.addEventListener('input', render));
+
+document.getElementById('btnFlush').addEventListener('click', () => {
+  const d = parseFloat(inD.value);
+  sliderOx.value = 0.5; sliderOy.value = 0.5;
+  render();
+});
+document.getElementById('btnCenter').addEventListener('click', () => {
+  const L = parseFloat(inL.value), d = parseFloat(inD.value), dy = dy_of(d);
+  const ox = (L/2) % d, oy = (L/2) % dy;
+  sliderOx.value = ox/d; sliderOy.value = oy/dy;
+  render();
+});
+document.getElementById('btnHalf').addEventListener('click', () => {
+  sliderOx.value = 1.0; sliderOy.value = 0.5;
+  render();
+});
+document.getElementById('btnScan').addEventListener('click', () => {
+  const L = parseFloat(inL.value), d = parseFloat(inD.value), dy = dy_of(d);
+  let best = -1, bestOxOy = [0.5, 0.5];
+  const N = 80;
+  for (let a = 0; a < N; a++) {
+    for (let b = 0; b < N; b++) {
+      const ox = (a/N) * d, oy = (b/N) * dy;
+      const { kept } = latticeCircles(L, d, ox, oy);
+      if (kept.length > best) { best = kept.length; bestOxOy = [ox/d, oy/dy]; }
+    }
+  }
+  // also explicitly check the exact commensurate candidate (0.5, 0.5) since grid can miss it
+  const { kept: keptRes } = latticeCircles(L, d, 0.5*d, 0.5*dy);
+  if (keptRes.length > best) { best = keptRes.length; bestOxOy = [0.5, 0.5]; }
+  sliderOx.value = bestOxOy[0]; sliderOy.value = bestOxOy[1];
+  render();
+  logTrial('scanned best');
+});
+
+// presets
+const presets = [10, 10.5, 10.3, 9.7, 7, 7.5, 12];
+const presetRow = document.getElementById('presetRow');
+presets.forEach(L => {
+  const b = document.createElement('div');
+  b.className = 'btn small';
+  b.textContent = `L=${L}`;
+  b.addEventListener('click', () => { inL.value = L; inD.value = 1; render(); });
+  presetRow.appendChild(b);
+});
+
+render();
+</script>
+
+</body>
+</html>

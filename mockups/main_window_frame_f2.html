@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReGenesis – Main Window Frame (F2)</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    background: #e8e8e8;
+    padding: 40px 36px 60px 196px;
+    color: #1a1a1a;
+  }
+  h1 { font-size: 15px; font-weight: 600; margin-bottom: 3px; letter-spacing: -0.2px; }
+  .subtitle { font-size: 11px; color: #888; margin-bottom: 28px; }
+
+  /* ---- macOS-style app window chrome ---- */
+  .app-window {
+    width: 1280px;
+    max-width: 100%;
+    background: #ececec;
+    border-radius: 10px;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.30), 0 0 0 0.5px rgba(0,0,0,0.15);
+    overflow: hidden;
+  }
+  .title-bar {
+    height: 38px;
+    background: linear-gradient(to bottom, #f2f2f2, #e2e2e2);
+    border-bottom: 1px solid #c8c8c8;
+    display: flex;
+    align-items: center;
+    padding: 0 12px;
+    position: relative;
+  }
+  .traffic-lights { display: flex; gap: 8px; }
+  .dot { width: 12px; height: 12px; border-radius: 50%; }
+  .dot.red { background: #ff5f57; }
+  .dot.yellow { background: #febc2e; }
+  .dot.green { background: #28c840; }
+  .title-bar .win-title {
+    position: absolute;
+    left: 0; right: 0;
+    text-align: center;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: #444;
+    pointer-events: none;
+  }
+
+  .menu-strip {
+    height: 26px;
+    background: #f7f7f7;
+    border-bottom: 1px solid #d5d5d5;
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    gap: 18px;
+    font-size: 12px;
+    color: #333;
+  }
+  .menu-strip .menu-item { padding: 2px 2px; }
+  .menu-strip .menu-note {
+    margin-left: auto;
+    font-size: 10.5px;
+    color: #999;
+    font-style: italic;
+  }
+
+  /* ---- 3-column x 2-row panel grid ---- */
+  .grid {
+    display: flex;
+    height: 760px;
+    background: #d8d8d8;
+  }
+  .col {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+  }
+  .col1 { width: 236px; }
+  .col2 { width: 360px; }
+  .col3 { flex: 1; }
+
+  .vsplit {
+    width: 6px;
+    background: #d8d8d8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+  }
+  .vsplit::after {
+    content: "";
+    width: 2px;
+    height: 40px;
+    background: #b8b8b8;
+    border-radius: 1px;
+  }
+  .hsplit {
+    height: 6px;
+    background: #d8d8d8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .hsplit::after {
+    content: "";
+    height: 2px;
+    width: 40px;
+    background: #b8b8b8;
+    border-radius: 1px;
+  }
+
+  .panel {
+    background: #f5f5f5;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    min-height: 0;
+  }
+  .row-top { flex: 1.2; }
+  .row-bottom { flex: 1; }
+  .col3 .row-top { flex: 1.7; }
+  .col3 .row-bottom { flex: 1; }
+  .col2 .row-top { flex: 1; }
+  .col2 .row-bottom { flex: 1.3; }
+
+  .panel-heading {
+    background: #e8e8e8;
+    border-bottom: 1px solid #c8c8c8;
+    padding: 7px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+  }
+  .panel-heading .badge {
+    font-size: 9.5px;
+    font-weight: 500;
+    color: #888;
+    background: #dedede;
+    border-radius: 3px;
+    padding: 1px 5px;
+  }
+  .panel-body {
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* ---- tab bar (shared) ---- */
+  .tab-bar { display: flex; background: #dedede; border-bottom: 1px solid #c0c0c0; flex-shrink: 0; }
+  .tab-bar .tab { flex: 1; text-align: center; padding: 5px 0; font-size: 10.5px; font-weight: 500; color: #777; }
+  .tab-bar .tab.active { color: #0066cc; border-bottom: 2px solid #0066cc; background: #f5f5f5; font-weight: 600; }
+
+  /* ---- Project Tree ---- */
+  .tree { padding: 8px 6px; font-size: 11.5px; }
+  .tree-row { display: flex; align-items: center; gap: 5px; padding: 3px 6px; border-radius: 4px; color: #333; white-space: nowrap; }
+  .tree-row.selected { background: #0066cc; color: #fff; }
+  .tree-row .caret { width: 10px; font-size: 9px; color: #999; }
+  .tree-row.selected .caret { color: #cfe2ff; }
+  .tree-row .icon { font-size: 12px; }
+  .tree-row.project { font-weight: 700; }
+  .indent1 { padding-left: 22px; }
+  .indent2 { padding-left: 40px; }
+
+  /* ---- Properties panel ---- */
+  .props-body { padding: 10px 12px 14px; font-size: 11px; }
+  .props-heading { font-size: 11px; font-weight: 700; color: #333; margin-bottom: 8px; }
+  .fg { margin-bottom: 8px; }
+  .fl { font-size: 9.5px; font-weight: 600; color: #555; margin-bottom: 3px; text-transform: uppercase; letter-spacing: 0.3px; }
+  .field { font-size: 11px; border: 1px solid #bbb; border-radius: 3px; padding: 3px 6px; background: #fff; display: flex; justify-content: space-between; align-items: center; color: #333; }
+  .field.ro { background: #efefef; color: #777; border-color: #d0d0d0; }
+  .row2 { display: flex; gap: 6px; }
+  .row2 > div { flex: 1; }
+  .nomatch-head { padding: 6px 10px 3px; font-size: 10px; font-weight: 600; color: #666; border-top: 1px solid #ccc; }
+  .inh-row { display: flex; justify-content: space-between; gap: 4px; white-space: nowrap; }
+  .inh { font-weight: 400; color: #666; font-size: 9px; }
+  .field.inherited { color: #8a8a8a; background: #f4f4f4; }
+  .toggle-row { display: flex; align-items: center; gap: 6px; font-size: 10.5px; color: #444; margin-bottom: 9px; }
+  .toggle { width: 26px; height: 14px; border-radius: 7px; background: #0066cc; position: relative; flex-shrink: 0; }
+  .toggle::after { content:""; position:absolute; top:2px; left:14px; width:10px; height:10px; border-radius:50%; background:#fff; }
+
+  /* ---- Macro language editor ---- */
+  .toolbar { display: flex; align-items: center; gap: 3px; padding: 4px 8px; background: #ececec; border-bottom: 1px solid #d5d5d5; flex-shrink: 0; flex-wrap: wrap; }
+  .tbtn { font-size: 9.5px; color: #555; background: #fafafa; border: 1px solid #ccc; border-radius: 3px; padding: 2px 6px; }
+  .tbtn.on { background: #cfe6ff; border-color: #7fb8ee; color: #0057a8; }
+  .tbtn.green { background: #dff3df; border-color: #8fcf8f; color: #1f7a1f; margin-left: auto; }
+  .editor { font-family: "SF Mono", Menlo, Consolas, monospace; font-size: 10.5px; line-height: 18px; padding: 8px 0; background: #fff; height: calc(100% - 60px); overflow: hidden; }
+  .eline { display: flex; }
+  .eline .gutter { width: 26px; text-align: right; padding-right: 8px; color: #aaa; user-select: none; }
+  .eline .code { white-space: pre; }
+  .tok-comment { color: #2e7d32; font-style: italic; }
+  .tok-exclude { color: #a80000; font-weight: 600; }
+  .tok-include { color: #0057d8; font-weight: 600; }
+  .tok-weight { color: #007a7a; font-weight: 600; }
+  .tok-count { color: #7a1fa0; font-weight: 600; }
+  .tok-plant { color: #8a5a2b; }
+  .tok-qual { color: #036666; }
+  .status-bar { display: flex; justify-content: space-between; padding: 4px 10px; background: #ececec; border-top: 1px solid #d5d5d5; font-size: 9.5px; color: #666; flex-shrink: 0; }
+  .status-bar .ok { color: #1f7a1f; font-weight: 600; }
+  .status-dot { width: 7px; height: 7px; border-radius: 50%; background: #2e7d32; display: inline-block; margin-left: 4px; }
+
+  /* ---- Plant selector ---- */
+  .mode-indicator { background: #e3f3e3; border: 1px solid #b9dcb9; border-radius: 4px; padding: 2px 8px; font-size: 9px; color: #256125; line-height: 1.3; margin-left: auto; }
+  .toolbar-row2 { display:flex; align-items:center; gap:6px; padding: 4px 8px; background:#f0f0f0; border-bottom:1px solid #d5d5d5; }
+  .find-field { flex:1; font-size: 10px; border:1px solid #bbb; border-radius: 3px; padding:2px 6px; color:#999; background:#fff; }
+  .colhead { display:flex; padding: 4px 10px; background:#eaeaea; border-bottom:1px solid #d0d0d0; font-size: 9.5px; font-weight:700; color:#555; }
+  .colhead .c-name { flex: 1; }
+  .colhead .c-bloom { width: 92px; text-align:center; }
+  .colhead .c-qty { width: 34px; text-align:right; }
+  .colhead .sorted { color:#0066cc; border-bottom: 2px solid #0066cc; padding-bottom: 2px; }
+  .plist { font-size: 10.5px; }
+  .prow { display:flex; align-items:center; padding: 4px 10px; border-bottom: 1px solid #ececec; }
+  .prow .p-name { flex:1; }
+  .prow .p-name .sci { font-style: italic; color:#222; }
+  .prow .p-name .common { color:#777; font-size: 9.5px; display:block; }
+  .prow .bloom-boxes { width: 92px; display:flex; gap:2px; justify-content:center; }
+  .bb { width: 12px; height: 9px; border-radius: 1px; background:#ddd; }
+  .prow .p-qty { width: 34px; text-align:right; font-weight:600; color:#333; }
+  .prow.disabled { opacity: 0.5; }
+  .prow.disabled .p-name .sci, .prow.disabled .p-name .common { color:#999; }
+  .prow.disabled .bb { opacity: 0.45; filter: grayscale(60%); }
+  .prow.disabled .p-qty::after { content: "–"; }
+  .prow.disabled .p-qty { color: transparent; position:relative; }
+  .prow.disabled .p-qty::after { position:absolute; right:0; color:#999; }
+
+  /* ---- Canvas ---- */
+  .canvas-toolbar { display:flex; gap:4px; padding:4px 8px; background:#ececec; border-bottom:1px solid #d5d5d5; align-items:center; }
+  .canvas-area { position:relative; width:100%; height: calc(100% - 33px); background:
+    linear-gradient(#e2e2e2 1px, transparent 1px) 0 0/40px 40px,
+    linear-gradient(90deg, #e2e2e2 1px, transparent 1px) 0 0/40px 40px,
+    #fbfbfa;
+  }
+
+  /* ---- Info panel ---- */
+  .info-tabs { display:flex; background:#ececec; border-bottom:1px solid #d5d5d5; padding: 0 6px; }
+  .info-tabs .itab { padding: 5px 10px; font-size: 10.5px; color:#666; }
+  .info-tabs .itab.active { color:#0066cc; font-weight:600; border-bottom:2px solid #0066cc; }
+  .console { font-family:"SF Mono", Menlo, Consolas, monospace; font-size: 10px; padding: 8px 10px; line-height: 17px; background:#fff; }
+  .c-info { color:#555; }
+  .c-warn { color:#a86a00; }
+  .console-prompt { color:#0066cc; font-weight:700; }
+  .console-cmd { color:#222; }
+  .console-result { color:#888; padding-left: 14px; margin-bottom: 4px; }
+  .console-input-row { margin-top: 4px; }
+  .console-caret { display:inline-block; width:6px; height:11px; background:#333; vertical-align:middle; margin-left:2px; }
+  .c-ts { color:#aaa; }
+
+  .caption {
+    max-width: 1280px;
+    margin-top: 22px;
+  }
+  .caption h2 { font-size: 12px; font-weight: 700; color:#444; text-transform:uppercase; letter-spacing:0.5px; margin-bottom: 8px; }
+  .caption p { font-size: 11.5px; color:#444; line-height: 1.55; margin-bottom: 6px; }
+  .caption b { color:#222; }
+
+  .mockup-rail {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 152px;
+    background: #dcdcdc; border-right: 1px solid #c0c0c0;
+    padding: 18px 10px; display: flex; flex-direction: column; gap: 2px;
+    font-size: 10.5px; z-index: 1000; overflow-y: auto;
+  }
+  .mockup-rail .rail-title { font-size: 9px; font-weight:700; color:#888; text-transform:uppercase; letter-spacing:0.5px; margin: 0 0 8px 8px; }
+  .mockup-rail a { color:#333; text-decoration:none; padding:6px 8px; border-radius:4px; line-height:1.3; display:block; }
+  .mockup-rail a:hover { background:#c8c8c8; }
+  .mockup-rail a.current { background:#0066cc; color:#fff; font-weight:600; }
+</style>
+</head>
+<body>
+<nav class="mockup-rail">
+  <div class="rail-title">Mockups</div>
+  <a href="index.html" target="_blank">⌂ Gallery</a>
+  <a href="main_window_frame_f1.html" target="_blank">Main Window — F1</a>
+  <a href="main_window_frame_f2.html" target="_blank" class="current">Main Window — F2</a>
+  <a href="bloom_viewer_f2.html" target="_blank">Bloom Viewer MVP</a>
+  <a href="bloom_shapes_detail.html" target="_blank">Bloom Shapes</a>
+  <a href="packing_algorithms_test.html" target="_blank">Packing Algorithms</a>
+  <a href="hex_packing_explorer.html" target="_blank">Hex Phase Explorer</a>
+  <a href="polygon_packing_demo.html" target="_blank">Polygon Packing Demo</a>
+  <a href="properties_project_node.html" target="_blank">Properties: Project</a>
+  <a href="context_menus_mockup.html" target="_blank">Context Menus</a>
+  <a href="plant_names_mockup.html" target="_blank">Plant Names</a>
+</nav>
+
+<h1>ReGenesis — Main Window Frame (F2 — Bloom Viewer)</h1>
+<div class="subtitle">Same panel grid and same selected node as the F1 version, but the Canvas is in Bloom Viewer (F2) mode (static July snapshot — see the dedicated <a href="bloom_viewer_f2.html" target="_blank">Bloom Viewer MVP</a> mockup for the animated version), and the Console Panel shows its Log tab instead of Console, since there's no polygon editing happening in this mode. See also the <a href="main_window_frame_f1.html" target="_blank">F1 — Design Editor</a> version.</div>
+
+<div class="app-window">
+  <div class="title-bar">
+    <div class="traffic-lights">
+      <div class="dot red"></div><div class="dot yellow"></div><div class="dot green"></div>
+    </div>
+    <div class="win-title">ReGenesis — Smith Residence.rgp</div>
+  </div>
+  <div class="menu-strip">
+    <span class="menu-item">ReGenesis</span>
+    <span class="menu-item">File</span>
+    <span class="menu-item">Project</span>
+    <span class="menu-item">Edit</span>
+    <span class="menu-item">View</span>
+    <span class="menu-item">Window</span>
+    <span class="menu-item">Help</span>
+    <span class="menu-note">macOS: rendered in the system menu bar, shown here for reference only</span>
+  </div>
+
+  <div class="grid">
+
+    <!-- COLUMN 1: Project Tree / Properties -->
+    <div class="col col1">
+      <div class="panel row-top">
+        <div class="panel-heading">Projects</div>
+        <div class="panel-body">
+          <div class="tree">
+            <div class="tree-row project"><span class="caret">▾</span><span class="icon">📁</span>Smith Residence</div>
+            <div class="tree-row indent1"><span class="caret">▾</span><span class="icon">🗂</span>Back Yard</div>
+            <div class="tree-row indent2"><span class="caret"></span><span class="icon">🌱</span>Shady Corner</div>
+            <div class="tree-row indent2"><span class="caret"></span><span class="icon">🌱</span>West Sunny Garden</div>
+            <div class="tree-row indent1"><span class="caret">▾</span><span class="icon">🗂</span>Front Yard</div>
+            <div class="tree-row indent2 selected"><span class="caret"></span><span class="icon">🌱</span>Mailbox Garden</div>
+            <div class="tree-row indent2"><span class="caret"></span><span class="icon">🌱</span>Foundation Planting</div>
+            <div class="tree-row indent1"><span class="caret"></span><span class="icon">🗂</span>Side Yard</div>
+          </div>
+        </div>
+      </div>
+      <div class="hsplit"></div>
+      <div class="panel row-bottom">
+        <div class="panel-heading">Properties</div>
+        <div class="tab-bar">
+          <div class="tab active">Properties</div>
+          <div class="tab">Info</div>
+        </div>
+        <div class="panel-body">
+          <div class="props-body">
+            <div class="props-heading">Design: Mailbox Garden</div>
+            <div class="row2 fg">
+              <div><div class="fl inh-row"><span>Design Type</span></div><div class="field">plants ▾</div></div>
+              <div><div class="fl inh-row"><span>Soil Type</span><span class="inh">☑ Inherit</span></div><div class="field inherited">loam ▾</div></div>
+            </div>
+            <div class="row2 fg">
+              <div><div class="fl inh-row"><span>Moisture</span><span class="inh">☑ Inherit</span></div><div class="field inherited">Medium ▾</div></div>
+              <div><div class="fl inh-row"><span>Sun</span><span class="inh">☑ Inherit</span></div><div class="field inherited">full sun ▾</div></div>
+            </div>
+            <div class="row2 fg">
+              <div><div class="fl inh-row"><span>Min Ht.</span><span class="inh">☐ Inherit</span></div><div class="field">1'/30cm ▾</div></div>
+              <div><div class="fl inh-row"><span>Max Ht.</span><span class="inh">☐ Inherit</span></div><div class="field">4'/122cm ▾</div></div>
+            </div>
+            <div class="row2 fg">
+              <div><div class="fl inh-row"><span>Spacing</span><span class="inh">☑ Inherit</span></div><div class="field inherited">0.90x ▾</div></div>
+              <div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="vsplit"></div>
+
+    <!-- COLUMN 2: Plant Macro Language / Plant Selector -->
+    <div class="col col2">
+      <div class="panel row-top">
+        <div class="panel-heading">Plant Macro Language <span class="badge">Design</span></div>
+        <div class="toolbar">
+          <span class="tbtn">Undo</span><span class="tbtn">Redo</span>
+          <span class="tbtn">#</span><span class="tbtn">Validate</span>
+          <span class="tbtn">Templates ▾</span>
+          <span class="tbtn green">Export DB</span>
+        </div>
+        <div class="panel-body">
+          <div class="editor">
+            <div class="eline"><span class="gutter">1</span><span class="code tok-comment"># Mailbox Garden — anchor plants</span></div>
+            <div class="eline"><span class="gutter">2</span><span class="code"><span class="tok-exclude">exclude</span> <span class="tok-qual">genus=</span><span class="tok-plant">Solidago</span></span></div>
+            <div class="eline"><span class="gutter">3</span><span class="code"><span class="tok-include">include</span> <span class="tok-plant">Solidago rigida</span></span></div>
+            <div class="eline"><span class="gutter">4</span><span class="code"><span class="tok-weight">weight</span> <span class="tok-plant">little bluestem</span> <b>2.5x</b></span></div>
+            <div class="eline"><span class="gutter">5</span><span class="code"><span class="tok-count">count</span> <span class="tok-plant">Baptisia australis</span> <b>3</b></span></div>
+          </div>
+        </div>
+        <div class="status-bar">
+          <span>Line 5, Col 24</span>
+          <span class="ok">12 plants matched</span>
+          <span>Valid<span class="status-dot"></span></span>
+        </div>
+      </div>
+      <div class="hsplit"></div>
+      <div class="panel row-bottom">
+        <div class="panel-heading">
+          Plant Selector
+        </div>
+        <div class="toolbar">
+          <span class="tbtn">Auto-Enable</span>
+          <span class="tbtn on">Show Enabled</span><span class="tbtn on">Show Disabled</span>
+          <span class="tbtn">Enable All</span><span class="tbtn">Disable All</span>
+          <span class="mode-indicator">Node: Design<br>Mailbox Garden</span>
+        </div>
+        <div class="toolbar-row2">
+          <div class="find-field">🔍 Find plant...</div>
+          <span class="tbtn">Bloom ☑</span><span class="tbtn">Qty ☑</span>
+        </div>
+        <div class="colhead">
+          <div class="c-name sorted">Plant Name ▲</div><div class="c-bloom">Bloom</div><div class="c-qty">Qty</div>
+        </div>
+        <div class="panel-body">
+          <div class="plist">
+            <div class="prow">
+              <div class="p-name"><span class="sci">Baptisia australis</span><span class="common">Blue Wild Indigo</span></div>
+              <div class="bloom-boxes"><div class="bb" style="background:#6a4fa0"></div><div class="bb"></div><div class="bb"></div><div class="bb"></div><div class="bb"></div></div>
+              <div class="p-qty">3</div>
+            </div>
+            <div class="prow">
+              <div class="p-name"><span class="sci">Echinacea purpurea</span><span class="common">Purple Coneflower</span></div>
+              <div class="bloom-boxes"><div class="bb"></div><div class="bb" style="background:#c25a9e"></div><div class="bb" style="background:#c25a9e"></div><div class="bb"></div><div class="bb"></div></div>
+              <div class="p-qty">8</div>
+            </div>
+            <div class="prow">
+              <div class="p-name"><span class="sci">Monarda fistulosa</span><span class="common">Wild Bergamot</span></div>
+              <div class="bloom-boxes"><div class="bb"></div><div class="bb"></div><div class="bb" style="background:#b06bcf"></div><div class="bb" style="background:#b06bcf"></div><div class="bb"></div></div>
+              <div class="p-qty">12</div>
+            </div>
+            <div class="prow">
+              <div class="p-name"><span class="sci">Oligoneuron rigidum</span><span class="common">Stiff Goldenrod</span></div>
+              <div class="bloom-boxes"><div class="bb"></div><div class="bb"></div><div class="bb"></div><div class="bb" style="background:#d8b83a"></div><div class="bb" style="background:#d8b83a"></div></div>
+              <div class="p-qty">6</div>
+            </div>
+            <div class="prow disabled">
+              <div class="p-name"><span class="sci">Rudbeckia hirta</span><span class="common">Black-eyed Susan</span></div>
+              <div class="bloom-boxes"><div class="bb"></div><div class="bb" style="background:#d8b83a"></div><div class="bb" style="background:#d8b83a"></div><div class="bb"></div><div class="bb"></div></div>
+              <div class="p-qty">0</div>
+            </div>
+            <div class="nomatch-head">Chosen, but no longer a match</div>
+            <div class="prow disabled">
+              <div class="p-name"><span class="sci">Phlox divaricata</span><span class="common">Wild Blue Phlox · needs part shade</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="vsplit"></div>
+
+    <!-- COLUMN 3: Canvas / Info -->
+    <div class="col col3">
+      <div class="panel row-top">
+        <div class="panel-heading">Bloom Movie</div>
+        <div class="canvas-toolbar">
+          <span class="tbtn">Edit</span><span class="tbtn on">Movie</span><span class="tbtn on">Flowers</span><span style="width:1px;height:16px;background:#a8a8a8;margin:0 4px"></span>
+          <span class="tbtn on">Grid</span><span class="tbtn on">Origin</span>
+          <span class="tbtn" style="margin-left:auto; color:#999; font-style:italic;">Full transport controls: see Bloom Viewer MVP mockup</span>
+        </div>
+        <div class="canvas-area" style="background:#dcecd8;">
+          <svg viewBox="0 0 620 380" preserveAspectRatio="xMinYMin meet" style="width:100%; height:100%; display:block;">
+            <!-- month badge -->
+            <rect x="270" y="8" width="80" height="24" rx="4" fill="rgba(255,255,255,0.75)"/>
+            <text x="310" y="25" text-anchor="middle" font-family="-apple-system,sans-serif" font-size="16" font-weight="700" fill="#2E7D32">July</text>
+
+            <!-- project boundary (subdued) -->
+            <rect x="40" y="40" width="540" height="300" fill="none" stroke="#0D47A1" stroke-width="3" opacity="0.35"/>
+            <line x1="26" y1="40" x2="54" y2="40" stroke="#cc3300" stroke-width="2" opacity="0.6"/>
+            <line x1="40" y1="26" x2="40" y2="54" stroke="#cc3300" stroke-width="2" opacity="0.6"/>
+
+            <!-- Side Yard region (subdued outline) -->
+            <polygon points="70,65 210,65 225,180 60,180" fill="none" stroke="#2E7D32" stroke-width="2" opacity="0.4"/>
+
+            <!-- Front Yard region: fat L-shape (subdued outline) -->
+            <polygon points="300,65 390,65 390,230 560,230 560,300 300,300" fill="none" stroke="#2E7D32" stroke-width="2" opacity="0.4"/>
+
+            <!-- Foundation Planting design boundary (dashed) -->
+            <polygon points="410,245 540,245 540,290 410,290" fill="none" stroke="#757575" stroke-width="1.5" stroke-dasharray="3,2" opacity="0.5"/>
+
+            <!-- Mailbox Garden design boundary (dashed) -->
+            <polygon points="315,80 375,80 375,195 315,195" fill="none" stroke="#757575" stroke-width="1.5" stroke-dasharray="3,2" opacity="0.5"/>
+
+            <!-- plant instances, colored for July: Baptisia (May-only) dormant, Echinacea + Monarda blooming, Solidago not yet -->
+            <circle cx="330" cy="105" r="7" fill="#8fbf8a" stroke="#4f7a4a" stroke-width="1"/>
+            <circle cx="350" cy="130" r="9" fill="#c25a9e" stroke="#4f7a4a" stroke-width="1"/>
+            <circle cx="335" cy="160" r="9" fill="#c25a9e" stroke="#4f7a4a" stroke-width="1"/>
+            <circle cx="360" cy="170" r="7" fill="#8fbf8a" stroke="#4f7a4a" stroke-width="1"/>
+
+            <circle cx="440" cy="260" r="9" fill="#b06bcf" stroke="#4f7a4a" stroke-width="1"/>
+            <circle cx="470" cy="270" r="9" fill="#b06bcf" stroke="#4f7a4a" stroke-width="1"/>
+            <circle cx="500" cy="260" r="7" fill="#8fbf8a" stroke="#4f7a4a" stroke-width="1"/>
+            <circle cx="480" cy="255" r="7" fill="#8fbf8a" stroke="#4f7a4a" stroke-width="1"/>
+
+            <!-- labels -->
+            <g font-family="-apple-system,BlinkMacSystemFont,sans-serif" font-size="9.5" font-weight="600" fill="#444">
+              <rect x="66" y="50" width="64" height="13" fill="rgba(255,255,255,0.7)"/>
+              <text x="69" y="59" opacity="0.7">Side Yard</text>
+
+              <rect x="310" y="50" width="130" height="13" fill="rgba(255,255,255,0.7)"/>
+              <text x="313" y="59" opacity="0.7">Mailbox Garden</text>
+
+              <rect x="408" y="231" width="124" height="13" fill="rgba(255,255,255,0.7)"/>
+              <text x="411" y="240" opacity="0.7">Foundation Planting</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+      <div class="hsplit"></div>
+      <div class="panel row-bottom">
+        <div class="panel-heading">Console Panel</div>
+        <div class="info-tabs">
+          <div class="itab">Console</div>
+          <div class="itab active">Log (1)</div>
+          <div class="itab">Summary</div>
+        </div>
+        <div class="panel-body">
+          <div class="console">
+            <div><span class="c-ts">[13:10:02]</span> <span class="c-info">Info: Bloom Viewer refreshed — showing July</span></div>
+            <div><span class="c-ts">[13:10:02]</span> <span class="c-info">Info: 2 of 4 plants blooming this month</span></div>
+            <div><span class="c-ts">[13:10:04]</span> <span class="c-warn">Warning: No plants matching 'Nymphaea odorata' in the resolved plant list.</span></div>
+            <div><span class="c-ts">[13:10:04]</span> <span class="c-info">Info: Ready.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<div class="caption">
+  <h2>Notes</h2>
+  <p><b>Splitters:</b> the thin gray dividers between panels (with a small grip mark) are draggable in the real app; column widths and row-height ratios persist across sessions.</p>
+  <p><b>Selection linkage:</b> selecting the "Mailbox Garden" design in the Project Tree still drives the Properties panel, macro commands, and Plant Selector the same way as in F1 — but the Canvas has no notion of an "active/editable" boundary in Bloom Viewer mode, since there's no polygon editing here. Boundaries are shown only as faint spatial context.</p>
+  <p><b>Canvas:</b> unlike the F1 version, boundary lines are subdued/unfilled (context only, not editable), the background is green-tinted to represent foliage, and plants render as circles colored by their <code>bloom_color</code> for the displayed month (green when not currently blooming) — same visual language as the dedicated Bloom Viewer MVP mockup, just static here.</p>
+  <p><b>Not shown:</b> menu bar dropdowns (macOS renders these in the system menu bar, not inside the app window), toolbar tooltips, and the transport controls (play/pause/scrubber/speed) — those are fully built out in the dedicated Bloom Viewer MVP mockup rather than duplicated here.</p>
+</div>
+
+</body>
+</html>

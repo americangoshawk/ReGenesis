@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReGenesis – Polygon Packing Demo</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    background: #e8e8e8;
+    padding: 40px 36px 60px 196px;
+    color: #1a1a1a;
+  }
+  h1 { font-size: 15px; font-weight: 600; margin-bottom: 3px; letter-spacing: -0.2px; }
+  .subtitle { font-size: 11px; color: #888; margin-bottom: 20px; max-width: 1100px; line-height: 1.5; }
+  .subtitle code { background: #ddd; padding: 1px 4px; border-radius: 3px; font-size: 10.5px; }
+
+  .layout { display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap; }
+
+  .panel {
+    background: #f5f5f5; border: 1px solid #c8c8c8; border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08); overflow: hidden;
+  }
+  .panel-heading {
+    background: #e8e8e8; border-bottom: 1px solid #c8c8c8; padding: 8px 12px;
+    font-size: 12px; font-weight: 700; color: #333;
+    display: flex; align-items: center; justify-content: space-between;
+  }
+
+  /* ---- canvas panel ---- */
+  .canvas-panel { width: 720px; }
+  .canvas-toolbar {
+    display: flex; align-items: center; gap: 6px;
+    padding: 5px 8px; background: #ececec; border-bottom: 1px solid #d5d5d5;
+  }
+  .tbtn {
+    font-size: 10.5px; color: #333; background: linear-gradient(to bottom, #fafafa, #f0f0f0);
+    border: 1px solid #bbb; border-radius: 4px; padding: 4px 9px; cursor: default; user-select: none;
+  }
+  .tbtn.disabled { color: #aaa; background: #f2f2f2; border-color: #ddd; }
+  .area-readout { margin-left: auto; font-size: 11px; color: #444; }
+  .area-readout b { color: #0057a8; }
+  .canvas-wrap { background: #fff; }
+  #canvasSvg { display: block; cursor: default; }
+
+  /* ---- species panel ---- */
+  .species-panel { width: 400px; }
+  .species-body { padding: 10px 12px 12px; }
+  .sp-row {
+    background: #fff; border: 1px solid #ddd; border-radius: 6px;
+    padding: 8px 10px; margin-bottom: 8px;
+  }
+  .sp-row .r1 { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; }
+  .sp-swatch { width: 14px; height: 14px; border-radius: 50%; flex-shrink: 0; border: 1px solid rgba(0,0,0,0.25); }
+  .sp-name { flex: 1; font-size: 11.5px; font-style: italic; border: 1px solid #ccc; border-radius: 3px; padding: 3px 6px; min-width: 0; }
+  .sp-del { font-size: 12px; color: #999; padding: 0 5px; cursor: default; user-select: none; }
+  .sp-del:hover { color: #cc3300; }
+  .sp-row .r2 { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+  .lbl { font-size: 8.5px; font-weight: 700; color: #888; text-transform: uppercase; letter-spacing: 0.3px; display: block; margin-bottom: 2px; }
+  .mini { display: flex; flex-direction: column; }
+  .mini input { width: 52px; font-size: 11px; border: 1px solid #ccc; border-radius: 3px; padding: 3px 5px; }
+  .mode-toggle { display: flex; border: 1px solid #bbb; border-radius: 4px; overflow: hidden; }
+  .mode-toggle span { font-size: 10px; padding: 4px 8px; background: #f4f4f4; color: #777; user-select: none; cursor: default; }
+  .mode-toggle span.on { background: #0066cc; color: #fff; font-weight: 600; }
+
+  .add-row { text-align: center; margin: 4px 0 10px; }
+
+  .pack-controls { border-top: 1px solid #ddd; padding-top: 10px; }
+  .slider-row { margin-bottom: 8px; }
+  .slider-row input[type=range] { width: 100%; }
+  .slider-row .valline { display: flex; justify-content: space-between; font-size: 10px; color: #777; }
+  .pack-btn {
+    width: 100%; text-align: center; font-size: 13px; font-weight: 700;
+    background: #0066cc; color: #fff; border: 1px solid #0057b0; border-radius: 5px;
+    padding: 8px 0; cursor: default; user-select: none; margin-bottom: 8px;
+  }
+  .pack-btn:active { transform: translateY(1px); }
+  .pack-status { font-size: 10px; color: #888; text-align: center; min-height: 14px; }
+
+  /* ---- results ---- */
+  .results-table { width: 100%; border-collapse: collapse; font-size: 10.5px; margin-top: 8px; }
+  .results-table th, .results-table td { padding: 4px 6px; text-align: right; border-bottom: 1px solid #eee; }
+  .results-table th:first-child, .results-table td:first-child { text-align: left; }
+  .results-table th { color: #999; font-weight: 700; font-size: 8.5px; text-transform: uppercase; letter-spacing: 0.3px; background: #fafafa; }
+  .results-table td.short { color: #a86a00; font-weight: 700; }
+  .results-table tr.total td { font-weight: 700; border-top: 2px solid #ddd; }
+  .results-table .sw-cell { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }
+
+  .caption { max-width: 1140px; margin-top: 22px; }
+  .caption h2 { font-size: 12px; font-weight: 700; color: #444; text-transform: uppercase; letter-spacing: 0.5px; margin: 16px 0 8px; }
+  .caption h2:first-child { margin-top: 0; }
+  .caption p { font-size: 11.5px; color: #444; line-height: 1.55; margin-bottom: 6px; }
+  .caption b { color: #222; }
+  .caption code { background: #ddd; padding: 1px 4px; border-radius: 3px; font-size: 11px; }
+
+  .mockup-rail {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 152px;
+    background: #dcdcdc; border-right: 1px solid #c0c0c0;
+    padding: 18px 10px; display: flex; flex-direction: column; gap: 2px;
+    font-size: 10.5px; z-index: 1000; overflow-y: auto;
+  }
+  .mockup-rail .rail-title { font-size: 9px; font-weight: 700; color: #888; text-transform: uppercase; letter-spacing: 0.5px; margin: 0 0 8px 8px; }
+  .mockup-rail a { color: #333; text-decoration: none; padding: 6px 8px; border-radius: 4px; line-height: 1.3; display: block; }
+  .mockup-rail a:hover { background: #c8c8c8; }
+  .mockup-rail a.current { background: #0066cc; color: #fff; font-weight: 600; }
+</style>
+</head>
+<body>
+
+<nav class="mockup-rail">
+  <div class="rail-title">Mockups</div>
+  <a href="index.html" target="_blank">⌂ Gallery</a>
+  <a href="main_window_frame_f1.html" target="_blank">Main Window — F1</a>
+  <a href="main_window_frame_f2.html" target="_blank">Main Window — F2</a>
+  <a href="bloom_viewer_f2.html" target="_blank">Bloom Viewer MVP</a>
+  <a href="bloom_shapes_detail.html" target="_blank">Bloom Shapes</a>
+  <a href="packing_algorithms_test.html" target="_blank">Packing Algorithms</a>
+  <a href="hex_packing_explorer.html" target="_blank">Hex Phase Explorer</a>
+  <a href="polygon_packing_demo.html" target="_blank" class="current">Polygon Packing Demo</a>
+  <a href="properties_project_node.html" target="_blank">Properties: Project</a>
+  <a href="context_menus_mockup.html" target="_blank">Context Menus</a>
+  <a href="plant_names_mockup.html" target="_blank">Plant Names</a>
+</nav>
+
+<h1>ReGenesis — Polygon Packing Demo</h1>
+<div class="subtitle">
+  End-to-end workflow prototype: draw/edit a design boundary polygon (Design Editor F1 rules), define species with <code>weight</code> or
+  <code>count</code>, set <code>spacing</code> for the whole design or per species, then <b>Pack</b> to run the Stage 6 algorithm from SPEC.md.
+  Any edit to the polygon or species clears a stale packing.
+</div>
+
+<div class="layout">
+
+  <div class="panel canvas-panel">
+    <div class="panel-heading">Design Editor (F1)</div>
+    <div class="canvas-toolbar">
+      <span class="tbtn disabled" id="btnDelVertex">Delete Vertex</span>
+      <span class="tbtn" id="btnResetPoly">Reset Polygon</span>
+      <span class="area-readout">Area: <b id="areaVal">—</b> sq ft</span>
+    </div>
+    <div class="canvas-wrap">
+      <svg id="canvasSvg" width="720" height="540"></svg>
+    </div>
+  </div>
+
+  <div class="panel species-panel">
+    <div class="panel-heading">Species &amp; Quantity</div>
+    <div class="species-body">
+      <div id="speciesList"></div>
+      <div class="add-row"><span class="tbtn" id="btnAddSpecies">+ Add Species</span></div>
+
+      <div class="pack-controls">
+        <div class="slider-row">
+          <span class="lbl">Design Spacing</span>
+          <input type="range" id="spacingSlider" min="0.5" max="2" step="0.05" value="0.9">
+          <div class="valline"><span>0.5x</span><span id="spacingVal">0.90x</span><span>2.0x</span></div>
+        </div>
+        <div class="pack-btn" id="btnPack">Pack</div>
+        <div class="pack-status" id="packStatus"></div>
+        <div id="packError" role="alert" style="color:#b3261e;font-size:12px;line-height:1.4;margin-top:6px;"></div>
+        <table class="results-table" id="resultsTable" style="display:none;">
+          <thead><tr><th>Species</th><th>Mode</th><th>Spacing</th><th>Target</th><th>Placed</th></tr></thead>
+          <tbody id="resultsBody"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="caption">
+  <h2>Notes</h2>
+  <p><b>Polygon editing (F1 rules):</b> drag a vertex to move it; click a vertex to select it (filled = selected) for the Delete Vertex button (grayed at 3 vertices); click an edge to insert a new vertex there; drag the polygon interior to move the whole shape. Live area via the shoelace formula. Deliberately no grid/snap — freeform is faster for this exploration tool.</p>
+  <p><b>Spacing:</b> multiplies a plant's spread to set how much room it gets. At 1.0x mature circles just touch; at the 0.9x default they overlap slightly. A species' own spacing overrides the design's; leave it blank (auto) to use the design's. Circles are always drawn at mature size.</p>
+  <p><b>Quantity model (Stage 6):</b> 55% of the bed is treated as plantable. <code>count</code> plants reserve their area first, and <code>weight</code> species share the rest by plant count, with at least 1 plant each.</p>
+  <p><b>Placement:</b> each layout places the <code>count</code> plants first, then the <code>weight</code> plants, largest plants first so smaller ones fill the gaps between them. When stuck, every placed plant is nudged slightly to open up space (up to 10 rounds per phase). The best of up to 10 layouts is kept.</p>
+  <p><b>Results:</b> if no layout fits every <code>count</code> plant, an error appears and only the <code>count</code> plants that fit are drawn. A <code>weight</code> species that falls short is shown in amber, as information only.</p>
+</div>
+
+<script>
+const NS = 'http://www.w3.org/2000/svg';
+const SCALE = 28;               // px per ft
+const CW = 720, CH = 540;       // canvas px
+const svg = document.getElementById('canvasSvg');
+
+// ---------------- state ----------------
+let verts = [];                 // [{x,y}] in ft
+let selectedVertex = -1;
+let placed = [];                // [{x,y,r,si}]
+let species = [];
+let nextColor = 0;
+const PALETTE = ['#6a4fa0', '#c25a9e', '#b06bcf', '#d8b83a', '#4a8f5d', '#c96a3a', '#5a9bd4', '#8a6a4a'];
+
+function defaultTriangle() {
+  // upper-left, upper-right, lower-right (spec's default triangle orientation)
+  return [{x: 4, y: 3}, {x: 21, y: 3}, {x: 21, y: 16}];
+}
+
+function defaultSpecies() {
+  return [
+    { name: 'Baptisia australis',  d: 1.2, mode: 'weight', value: 1,  spacing: null, color: PALETTE[0] },
+    { name: 'Echinacea purpurea',  d: 1.1, mode: 'weight', value: 2,  spacing: null, color: PALETTE[1] },
+    { name: 'Monarda fistulosa',   d: 1.0, mode: 'count',  value: 12, spacing: null, color: PALETTE[2] },
+    { name: 'Solidago rigida',     d: 0.9, mode: 'weight', value: 1,  spacing: null, color: PALETTE[3] },
+  ];
+}
+
+// ---------------- geometry ----------------
+function shoelace(vs) {
+  let a = 0;
+  for (let i = 0; i < vs.length; i++) {
+    const j = (i + 1) % vs.length;
+    a += vs[i].x * vs[j].y - vs[j].x * vs[i].y;
+  }
+  return Math.abs(a) / 2;
+}
+function pointInPoly(px, py, vs) {
+  let inside = false;
+  for (let i = 0, j = vs.length - 1; i < vs.length; j = i++) {
+    const xi = vs[i].x, yi = vs[i].y, xj = vs[j].x, yj = vs[j].y;
+    if (((yi > py) !== (yj > py)) && (px < (xj - xi) * (py - yi) / (yj - yi) + xi)) inside = !inside;
+  }
+  return inside;
+}
+function distToSegment(px, py, ax, ay, bx, by) {
+  const dx = bx - ax, dy = by - ay;
+  const len2 = dx*dx + dy*dy;
+  let t = len2 ? ((px - ax) * dx + (py - ay) * dy) / len2 : 0;
+  t = Math.max(0, Math.min(1, t));
+  const cx = ax + t * dx, cy = ay + t * dy;
+  return { dist: Math.hypot(px - cx, py - cy), cx, cy, t };
+}
+function minDistToBoundary(px, py, vs) {
+  let m = Infinity;
+  for (let i = 0; i < vs.length; i++) {
+    const j = (i + 1) % vs.length;
+    m = Math.min(m, distToSegment(px, py, vs[i].x, vs[i].y, vs[j].x, vs[j].y).dist);
+  }
+  return m;
+}
+
+// ---------------- render ----------------
+function render() {
+  svg.innerHTML = '';
+  const g = document.createElementNS(NS, 'g');
+  svg.appendChild(g);
+
+  // background
+  const bg = document.createElementNS(NS, 'rect');
+  bg.setAttribute('x', 0); bg.setAttribute('y', 0);
+  bg.setAttribute('width', CW); bg.setAttribute('height', CH);
+  bg.setAttribute('fill', '#fbfbfa');
+  g.appendChild(bg);
+
+  // placed circles (under boundary line, over fill)
+  const poly = document.createElementNS(NS, 'polygon');
+  poly.setAttribute('points', verts.map(v => `${v.x * SCALE},${v.y * SCALE}`).join(' '));
+  poly.setAttribute('fill', 'rgba(46,125,50,0.10)');
+  poly.setAttribute('stroke', '#757575');
+  poly.setAttribute('stroke-width', 2);
+  g.appendChild(poly);
+
+  placed.forEach(c => {
+    const el = document.createElementNS(NS, 'circle');
+    el.setAttribute('cx', c.x * SCALE); el.setAttribute('cy', c.y * SCALE);
+    el.setAttribute('r', c.r * SCALE);
+    el.setAttribute('fill', species[c.si].color); el.setAttribute('fill-opacity', 0.65);
+    el.setAttribute('stroke', species[c.si].color); el.setAttribute('stroke-width', 1);
+    g.appendChild(el);
+  });
+
+  // vertex handles on top
+  verts.forEach((v, i) => {
+    const h = document.createElementNS(NS, 'circle');
+    h.setAttribute('cx', v.x * SCALE); h.setAttribute('cy', v.y * SCALE);
+    h.setAttribute('r', 5.5);
+    h.setAttribute('fill', i === selectedVertex ? '#333' : '#fff');
+    h.setAttribute('stroke', '#333'); h.setAttribute('stroke-width', 2);
+    g.appendChild(h);
+  });
+
+  document.getElementById('areaVal').textContent = shoelace(verts).toFixed(1);
+  const delBtn = document.getElementById('btnDelVertex');
+  delBtn.classList.toggle('disabled', selectedVertex < 0 || verts.length <= 3);
+}
+
+// ---------------- canvas interaction ----------------
+let dragMode = null;   // 'vertex' | 'poly' | null
+let dragStart = null;  // {x,y} ft
+let dragOrig = null;   // snapshot of verts
+
+function evtFt(e) {
+  const rect = svg.getBoundingClientRect();
+  return { x: (e.clientX - rect.left) / SCALE, y: (e.clientY - rect.top) / SCALE };
+}
+function hitVertex(p) {
+  const tol = 8 / SCALE;
+  for (let i = 0; i < verts.length; i++) {
+    if (Math.hypot(p.x - verts[i].x, p.y - verts[i].y) < tol) return i;
+  }
+  return -1;
+}
+function hitEdge(p) {
+  const tol = 6 / SCALE;
+  for (let i = 0; i < verts.length; i++) {
+    const j = (i + 1) % verts.length;
+    const r = distToSegment(p.x, p.y, verts[i].x, verts[i].y, verts[j].x, verts[j].y);
+    if (r.dist < tol) return { i, cx: r.cx, cy: r.cy };
+  }
+  return null;
+}
+function clearPlacement() {
+  placed = []; hideResults();
+}
+
+svg.addEventListener('mousedown', e => {
+  const p = evtFt(e);
+  const vi = hitVertex(p);
+  if (vi >= 0) {
+    selectedVertex = vi;
+    dragMode = 'vertex';
+    dragStart = p;
+    clearPlacement();
+    render();
+    return;
+  }
+  const edge = hitEdge(p);
+  if (edge) {
+    // insert vertex at click point, selected, ready to drag
+    verts.splice(edge.i + 1, 0, { x: edge.cx, y: edge.cy });
+    selectedVertex = edge.i + 1;
+    dragMode = 'vertex';
+    dragStart = p;
+    clearPlacement();
+    render();
+    return;
+  }
+  if (pointInPoly(p.x, p.y, verts)) {
+    dragMode = 'poly';
+    dragStart = p;
+    dragOrig = verts.map(v => ({ ...v }));
+    clearPlacement();
+    return;
+  }
+  selectedVertex = -1;
+  render();
+});
+svg.addEventListener('mousemove', e => {
+  if (!dragMode) return;
+  const p = evtFt(e);
+  if (dragMode === 'vertex' && selectedVertex >= 0) {
+    verts[selectedVertex] = { x: p.x, y: p.y };
+    render();
+  } else if (dragMode === 'poly') {
+    const dx = p.x - dragStart.x, dy = p.y - dragStart.y;
+    verts = dragOrig.map(v => ({ x: v.x + dx, y: v.y + dy }));
+    render();
+  }
+});
+window.addEventListener('mouseup', () => { dragMode = null; dragOrig = null; });
+
+document.getElementById('btnDelVertex').addEventListener('click', () => {
+  if (selectedVertex >= 0 && verts.length > 3) {
+    verts.splice(selectedVertex, 1);
+    selectedVertex = -1;
+    clearPlacement();
+    render();
+  }
+});
+document.getElementById('btnResetPoly').addEventListener('click', () => {
+  verts = defaultTriangle();
+  selectedVertex = -1;
+  clearPlacement();
+  render();
+});
+
+// ---------------- species panel ----------------
+const listEl = document.getElementById('speciesList');
+
+function buildSpeciesUI() {
+  listEl.innerHTML = '';
+  species.forEach((s, idx) => {
+    const row = document.createElement('div');
+    row.className = 'sp-row';
+
+    const r1 = document.createElement('div');
+    r1.className = 'r1';
+    r1.innerHTML = `<span class="sp-swatch" style="background:${s.color}"></span>`;
+    const nameIn = document.createElement('input');
+    nameIn.className = 'sp-name';
+    nameIn.value = s.name;
+    nameIn.addEventListener('input', () => { s.name = nameIn.value; clearPlacement(); render(); });
+    r1.appendChild(nameIn);
+    const del = document.createElement('span');
+    del.className = 'sp-del';
+    del.textContent = '✕';
+    del.addEventListener('click', () => { species.splice(idx, 1); clearPlacement(); buildSpeciesUI(); render(); });
+    r1.appendChild(del);
+    row.appendChild(r1);
+
+    const r2 = document.createElement('div');
+    r2.className = 'r2';
+
+    const dia = document.createElement('div');
+    dia.className = 'mini';
+    dia.innerHTML = `<span class="lbl">Spread (ft)</span>`;
+    const diaIn = document.createElement('input');
+    diaIn.type = 'number'; diaIn.step = '0.1'; diaIn.min = '0.2'; diaIn.value = s.d;
+    diaIn.addEventListener('input', () => { s.d = parseFloat(diaIn.value) || s.d; clearPlacement(); render(); });
+    dia.appendChild(diaIn);
+    r2.appendChild(dia);
+
+    const modeWrap = document.createElement('div');
+    modeWrap.className = 'mini';
+    modeWrap.innerHTML = `<span class="lbl">Mode</span>`;
+    const toggle = document.createElement('div');
+    toggle.className = 'mode-toggle';
+    const wSpan = document.createElement('span');
+    wSpan.textContent = 'Weight';
+    const cSpan = document.createElement('span');
+    cSpan.textContent = 'Count';
+    function syncToggle() {
+      wSpan.classList.toggle('on', s.mode === 'weight');
+      cSpan.classList.toggle('on', s.mode === 'count');
+    }
+    wSpan.addEventListener('click', () => { s.mode = 'weight'; syncToggle(); clearPlacement(); render(); });
+    cSpan.addEventListener('click', () => { s.mode = 'count'; syncToggle(); clearPlacement(); render(); });
+    syncToggle();
+    toggle.appendChild(wSpan); toggle.appendChild(cSpan);
+    modeWrap.appendChild(toggle);
+    r2.appendChild(modeWrap);
+
+    const val = document.createElement('div');
+    val.className = 'mini';
+    val.innerHTML = `<span class="lbl">Value</span>`;
+    const valIn = document.createElement('input');
+    valIn.type = 'number'; valIn.step = '0.5'; valIn.min = '0'; valIn.value = s.value;
+    valIn.addEventListener('input', () => { s.value = parseFloat(valIn.value) || 0; clearPlacement(); render(); });
+    val.appendChild(valIn);
+    r2.appendChild(val);
+
+    const den = document.createElement('div');
+    den.className = 'mini';
+    den.innerHTML = `<span class="lbl">Spacing ×</span>`;
+    const denIn = document.createElement('input');
+    denIn.type = 'number'; denIn.step = '0.1'; denIn.min = '0.5'; denIn.max = '2.0';
+    denIn.placeholder = 'auto'; denIn.value = s.spacing ?? '';
+    denIn.addEventListener('input', () => {
+      const v = parseFloat(denIn.value);
+      s.spacing = Number.isFinite(v) ? Math.min(2, Math.max(0.5, v)) : null;
+      clearPlacement(); render();
+    });
+    den.appendChild(denIn);
+    r2.appendChild(den);
+
+    row.appendChild(r2);
+    listEl.appendChild(row);
+  });
+}
+
+document.getElementById('btnAddSpecies').addEventListener('click', () => {
+  species.push({
+    name: 'New species', d: 1.0, mode: 'weight', value: 1, spacing: null,
+    color: PALETTE[(species.length + nextColor++) % PALETTE.length],
+  });
+  clearPlacement();
+  buildSpeciesUI();
+  render();
+});
+
+// ---------------- spacing slider ----------------
+const spacingSlider = document.getElementById('spacingSlider');
+const spacingVal = document.getElementById('spacingVal');
+spacingSlider.addEventListener('input', () => {
+  spacingVal.textContent = parseFloat(spacingSlider.value).toFixed(2) + 'x';
+  clearPlacement(); render();
+});
+
+// ---------------- Stage 6 algorithm (SPEC.md "Step-by-Step") ----------------
+const PLANTABLE = 0.55;      // share of the bed used for targets
+const LAYOUTS = 10;          // N
+const NUDGE_ROUNDS = 10;     // M, per placement phase
+const TRIES = 3000;          // consecutive failed tries before a species is stuck
+const NUDGE_PASSES = 20;
+const NUDGE_STEP = 0.4;      // of mature radius
+
+function computeTargets(area, designSpacing) {
+  const st = species.map(s => {
+    const spacing = s.spacing ?? designSpacing;
+    const room = s.d * spacing / 2;           // spaced radius
+    return { s, spacing, room, fp: Math.PI * room * room, isCount: s.mode === 'count', target: 0 };
+  });
+  let left = area * PLANTABLE;
+  st.filter(x => x.isCount).forEach(x => {
+    x.target = Math.max(0, Math.round(x.s.value));
+    left -= x.target * x.fp;
+  });
+  const flex = st.filter(x => !x.isCount && x.s.value > 0);
+  const denom = flex.reduce((sum, x) => sum + x.s.value * x.fp, 0);
+  flex.forEach(x => { x.target = Math.max(1, Math.floor(left / denom * x.s.value)); });
+  return st;
+}
+
+function runLayout(st, vs) {
+  const xs = vs.map(v => v.x), ys = vs.map(v => v.y);
+  const minX = Math.min(...xs), minY = Math.min(...ys);
+  const w = Math.max(...xs) - minX, hgt = Math.max(...ys) - minY;
+  const cell = Math.max(...st.map(x => x.room)) * 2;   // neighbours are always within one cell
+  const grid = new Map(), out = [], counts = st.map(() => 0);
+  const key = (x, y) => Math.floor((x - minX) / cell) * 100003 + Math.floor((y - minY) / cell);
+  const add = c => { c.k = key(c.x, c.y); if (!grid.has(c.k)) grid.set(c.k, []); grid.get(c.k).push(c); };
+  const drop = c => { const a = grid.get(c.k); a.splice(a.indexOf(c), 1); };
+
+  function fits(x, y, room, self) {
+    if (!pointInPoly(x, y, vs) || minDistToBoundary(x, y, vs) < room) return false;
+    for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) {
+      const a = grid.get(key(x, y) + i * 100003 + j);
+      if (a) for (const c of a) {
+        if (c === self) continue;
+        const need = room + c.room, dx = x - c.x, dy = y - c.y;
+        if (dx * dx + dy * dy < need * need) return false;
+      }
+    }
+    return true;
+  }
+  function placeOne(i) {
+    for (let k = 0; k < TRIES; k++) {
+      const x = minX + Math.random() * w, y = minY + Math.random() * hgt;
+      if (fits(x, y, st[i].room, null)) {
+        const c = { x, y, r: st[i].s.d / 2, room: st[i].room, si: i };   // r = mature radius, for drawing
+        out.push(c); add(c); counts[i]++;
+        return true;
+      }
+    }
+    return false;
+  }
+  function fill(isCount) {        // true when every species in this phase met its target
+    const stuck = new Set();
+    for (;;) {
+      // largest spaced plant first; equal sizes: the species with the most left to place
+      let pick = -1;
+      st.forEach((x, i) => {
+        const left = x.target - counts[i];
+        if (x.isCount !== isCount || stuck.has(i) || left <= 0) return;
+        const p = st[pick];
+        if (!p || x.room > p.room + 1e-9 ||
+            (Math.abs(x.room - p.room) < 1e-9 && left > p.target - counts[pick])) pick = i;
+      });
+      if (pick < 0) break;
+      if (!placeOne(pick)) stuck.add(pick);
+    }
+    return stuck.size === 0;
+  }
+  function nudge() {
+    for (let p = 0; p < NUDGE_PASSES; p++) for (const c of out) {
+      const x = c.x + (2 * Math.random() - 1) * NUDGE_STEP * c.r;
+      const y = c.y + (2 * Math.random() - 1) * NUDGE_STEP * c.r;
+      if (fits(x, y, c.room, c)) { drop(c); c.x = x; c.y = y; add(c); }
+    }
+  }
+  function phase(isCount) {
+    let ok = fill(isCount);
+    for (let m = 0; !ok && m < NUDGE_ROUNDS; m++) { nudge(); ok = fill(isCount); }
+    return ok;
+  }
+  const countsOk = phase(true);
+  if (countsOk) phase(false);
+  let unplaced = 0, planted = 0;
+  st.forEach((x, i) => {
+    if (countsOk || x.isCount) unplaced += (x.target - counts[i]) * x.fp;
+    planted += counts[i] * x.fp;
+  });
+  return { out, counts, countsOk, unplaced, planted, met: counts.every((n, i) => n >= st[i].target) };
+}
+
+function better(a, b) {
+  if (!b) return true;
+  if (a.countsOk !== b.countsOk) return a.countsOk;
+  if (Math.abs(a.unplaced - b.unplaced) > 1e-9) return a.unplaced < b.unplaced;
+  return a.planted > b.planted;
+}
+
+function pack() {
+  if (!species.length) return;
+  const area = shoelace(verts);
+  const st = computeTargets(area, parseFloat(spacingSlider.value));
+  const t0 = performance.now();
+  let best = null, layouts = 0;
+  while (layouts < LAYOUTS && !(best && best.met)) {
+    const run = runLayout(st, verts);
+    layouts++;
+    if (better(run, best)) best = run;
+  }
+  placed = best.out;
+  render();
+  showResults(st, area, performance.now() - t0, layouts, best);
+}
+
+function hideResults() {
+  document.getElementById('resultsTable').style.display = 'none';
+  document.getElementById('packStatus').textContent = '';
+  document.getElementById('packError').textContent = '';
+}
+function showResults(st, area, ms, layouts, best) {
+  const body = document.getElementById('resultsBody');
+  body.innerHTML = '';
+  let totTarget = 0, totPlaced = 0;
+  const cell = (tr, text, cls) => {
+    const td = document.createElement('td');
+    td.textContent = text;
+    if (cls) td.className = cls;
+    tr.appendChild(td);
+    return td;
+  };
+  st.forEach((x, i) => {
+    const n = best.counts[i];
+    const skipped = !best.countsOk && !x.isCount;
+    totTarget += x.target; totPlaced += n;
+    const tr = document.createElement('tr');
+    const sw = document.createElement('span');
+    sw.className = 'sw-cell'; sw.style.background = x.s.color;
+    cell(tr, x.s.name).prepend(sw);
+    cell(tr, x.isCount ? 'count ' + x.target : 'wt ' + x.s.value + 'x');
+    cell(tr, x.spacing.toFixed(2) + 'x');
+    cell(tr, x.target);
+    cell(tr, skipped ? '—' : n, !skipped && n < x.target ? 'short' : '');
+    body.appendChild(tr);
+  });
+  const tot = document.createElement('tr');
+  tot.className = 'total';
+  ['Total', '', '', totTarget, totPlaced].forEach(t => cell(tot, t));
+  body.appendChild(tot);
+  document.getElementById('resultsTable').style.display = '';
+  if (!best.countsOk) {
+    const short = st.map((x, i) => ({ x, n: best.counts[i] })).filter(o => o.x.isCount && o.n < o.x.target)
+      .map(o => `${o.x.s.name}, ${o.n} of ${o.x.target} placed`).join('; ');
+    document.getElementById('packError').textContent =
+      `Could not fit all count plants: ${short}. Lower a count, enlarge the bed, reduce spacing, or remove a count species.`;
+  }
+  document.getElementById('packStatus').textContent =
+    `${best.planted.toFixed(1)} of ${area.toFixed(1)} sq ft allotted (${(best.planted / area * 100).toFixed(0)}%) · ${layouts} layout${layouts > 1 ? 's' : ''} · ${ms.toFixed(0)} ms`;
+}
+
+document.getElementById('btnPack').addEventListener('click', pack);
+
+// ---------------- init ----------------
+verts = defaultTriangle();
+species = defaultSpecies();
+buildSpeciesUI();
+render();
+</script>
+
+</body>
+</html>

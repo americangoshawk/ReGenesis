@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReGenesis – Properties Panel: Project Node</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    background: #e8e8e8;
+    padding: 40px 36px 60px 196px;
+    color: #1a1a1a;
+  }
+  h1 { font-size: 15px; font-weight: 600; margin-bottom: 3px; letter-spacing: -0.2px; }
+  .subtitle { font-size: 11px; color: #888; margin-bottom: 28px; }
+
+  .panels-row {
+    display: flex;
+    gap: 28px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .panel-col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .panel-col-label {
+    font-size: 10px;
+    font-weight: 700;
+    color: #999;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 8px;
+    padding-left: 2px;
+  }
+
+  .panel {
+    background: #f5f5f5;
+    border: 1px solid #c8c8c8;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+    width: 268px;
+    overflow: hidden;
+  }
+
+  .panel-heading {
+    background: #e8e8e8;
+    border-bottom: 1px solid #c8c8c8;
+    padding: 7px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+  }
+
+  .tab-bar {
+    display: flex;
+    background: #dedede;
+    border-bottom: 1px solid #c0c0c0;
+  }
+
+  .tab {
+    flex: 1;
+    text-align: center;
+    padding: 6px 0;
+    font-size: 11.5px;
+    font-weight: 500;
+    color: #777;
+    cursor: pointer;
+    border-bottom: 2px solid transparent;
+    user-select: none;
+  }
+
+  .tab.active {
+    color: #0066cc;
+    border-bottom: 2px solid #0066cc;
+    background: #f5f5f5;
+    font-weight: 600;
+  }
+
+  .props-body {
+    padding: 10px 12px 14px;
+  }
+
+  /* field groups */
+  .fg { margin-bottom: 9px; }
+  .fg:last-child { margin-bottom: 0; }
+
+  .fl {
+    font-size: 10.5px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 3px;
+  }
+
+  .fl .new-badge {
+    font-weight: 700;
+    font-size: 8.5px;
+  }
+
+  .sep {
+    height: 1px;
+    background: #d8d8d8;
+    margin: 9px 0;
+  }
+
+  /* inputs */
+  input[type="text"], select {
+    font-family: inherit;
+    font-size: 11.5px;
+    border: 1px solid #bbb;
+    border-radius: 3px;
+    padding: 3px 6px;
+    background: #fff;
+    color: #222;
+    width: 100%;
+  }
+
+  input[type="text"].readonly {
+    background: #efefef;
+    color: #777;
+    border-color: #d0d0d0;
+  }
+
+  .row2 {
+    display: flex;
+    gap: 6px;
+  }
+
+  .row2 > * { flex: 1; }
+
+  .row2 .field-sub {
+    font-size: 9.5px;
+    color: #888;
+    margin-bottom: 2px;
+    font-weight: 500;
+  }
+
+  .radio-row {
+    display: flex;
+    gap: 14px;
+    font-size: 11.5px;
+    color: #333;
+    align-items: center;
+  }
+
+  .radio-row label {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+  }
+
+  .btn-row {
+    display: flex;
+    gap: 6px;
+    margin-top: 5px;
+  }
+
+  .btn {
+    border: 1px solid #bbb;
+    border-radius: 3px;
+    padding: 3px 10px;
+    font-size: 11px;
+    font-family: inherit;
+    background: linear-gradient(to bottom, #fafafa, #f0f0f0);
+    cursor: pointer;
+    color: #333;
+  }
+
+  .checkbox-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 11.5px;
+    color: #333;
+  }
+
+  /* info tab */
+  .info-section-head {
+    font-size: 10px;
+    font-weight: 700;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    margin-top: 10px;
+    margin-bottom: 4px;
+    padding-bottom: 2px;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .info-section-head:first-child { margin-top: 0; }
+
+  .info-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 3px 0;
+    font-size: 11.5px;
+  }
+
+  .info-label { color: #666; }
+  .info-value { font-weight: 500; color: #1a1a1a; }
+
+  /* badge */
+  .new-badge {
+    display: inline-block;
+    background: #0066cc;
+    color: #fff;
+    font-size: 8.5px;
+    font-weight: 700;
+    padding: 1px 5px;
+    border-radius: 3px;
+    margin-left: 5px;
+    vertical-align: middle;
+    letter-spacing: 0.2px;
+  }
+
+  /* notes */
+  .notes {
+    margin-top: 36px;
+    max-width: 760px;
+  }
+
+  .notes h2 {
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: #444;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+
+  .note-item {
+    margin-bottom: 8px;
+    font-size: 12px;
+    line-height: 1.55;
+    color: #444;
+  }
+
+  .note-label { font-weight: 700; color: #222; }
+
+  .mockup-rail {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 152px;
+    background: #dcdcdc; border-right: 1px solid #c0c0c0;
+    padding: 18px 10px; display: flex; flex-direction: column; gap: 2px;
+    font-size: 10.5px; z-index: 1000; overflow-y: auto;
+  }
+  .mockup-rail .rail-title { font-size: 9px; font-weight:700; color:#888; text-transform:uppercase; letter-spacing:0.5px; margin: 0 0 8px 8px; }
+  .mockup-rail a { color:#333; text-decoration:none; padding:6px 8px; border-radius:4px; line-height:1.3; display:block; }
+  .mockup-rail a:hover { background:#c8c8c8; }
+  .mockup-rail a.current { background:#0066cc; color:#fff; font-weight:600; }
+</style>
+</head>
+<body>
+<nav class="mockup-rail">
+  <div class="rail-title">Mockups</div>
+  <a href="index.html" target="_blank">⌂ Gallery</a>
+  <a href="main_window_frame_f1.html" target="_blank">Main Window — F1</a>
+  <a href="main_window_frame_f2.html" target="_blank">Main Window — F2</a>
+  <a href="bloom_viewer_f2.html" target="_blank">Bloom Viewer MVP</a>
+  <a href="bloom_shapes_detail.html" target="_blank">Bloom Shapes</a>
+  <a href="packing_algorithms_test.html" target="_blank">Packing Algorithms</a>
+  <a href="hex_packing_explorer.html" target="_blank">Hex Phase Explorer</a>
+  <a href="polygon_packing_demo.html" target="_blank">Polygon Packing Demo</a>
+  <a href="properties_project_node.html" target="_blank" class="current">Properties: Project</a>
+  <a href="context_menus_mockup.html" target="_blank">Context Menus</a>
+  <a href="plant_names_mockup.html" target="_blank">Plant Names</a>
+</nav>
+
+<h1>Properties Panel — Project Node Selected</h1>
+<p class="subtitle">Properties tab (left) &nbsp;·&nbsp; Info tab (right) &nbsp;·&nbsp; December 2026 revision</p>
+
+<div class="panels-row">
+
+  <!-- PROPERTIES TAB -->
+  <div class="panel-col">
+    <div class="panel-col-label">Properties Tab</div>
+    <div class="panel">
+      <div class="panel-heading">🏠 Project: Smith Residence</div>
+      <div class="tab-bar">
+        <div class="tab">Info</div>
+        <div class="tab active">Properties</div>
+      </div>
+      <div class="props-body">
+
+        <!-- Lat / Long on one row -->
+        <div class="fg">
+          <div class="row2">
+            <div>
+              <div class="field-sub">Latitude</div>
+              <input type="text" value="44.02">
+            </div>
+            <div>
+              <div class="field-sub">Longitude</div>
+              <input type="text" value="-92.47">
+            </div>
+          </div>
+        </div>
+
+        <!-- Home County — NEW -->
+        <div class="fg">
+          <div class="fl">Home County</div>
+          <select>
+            <option selected>Olmsted, MN</option>
+            <option>Dodge, MN</option>
+            <option>Fillmore, MN</option>
+            <option>Goodhue, MN</option>
+            <option>Mower, MN</option>
+            <option>Wabasha, MN</option>
+            <option>Winona, MN</option>
+          </select>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- Length Units -->
+        <div class="fg">
+          <div class="fl">Length Units</div>
+          <div class="radio-row">
+            <label><input type="radio" name="lunits" checked> Feet</label>
+            <label><input type="radio" name="lunits"> Meters</label>
+          </div>
+        </div>
+
+        <!-- Project Size -->
+        <div class="fg">
+          <div class="fl">Project Size</div>
+          <div class="row2">
+            <div>
+              <div class="field-sub">Width</div>
+              <input type="text" value="120">
+            </div>
+            <div>
+              <div class="field-sub">Depth</div>
+              <input type="text" value="80">
+            </div>
+          </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- Locality Units -->
+        <div class="fg">
+          <div class="fl">Locality Units</div>
+          <div class="radio-row">
+            <label><input type="radio" name="locunits" checked> Miles</label>
+            <label><input type="radio" name="locunits"> Km</label>
+          </div>
+        </div>
+
+        <!-- Locality Pref -->
+        <div class="fg">
+          <div class="fl">Locality Pref.</div>
+          <select>
+            <option>Same county</option>
+            <option selected>Adjacent county</option>
+            <option>100 mi. / 160 km</option>
+          </select>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- Defaults inherited by regions and designs -->
+        <div class="fg">
+          <div class="fl">Defaults for this project <span class="new-badge">NEW</span></div>
+          <div class="row2" style="margin-bottom:6px">
+            <div><div class="field-sub">Soil Type</div><select><option>loam</option></select></div>
+            <div><div class="field-sub">Spacing</div><input type="text" value="0.90x"></div>
+          </div>
+          <div class="row2" style="margin-bottom:6px">
+            <div><div class="field-sub">Soil Moisture</div><select><option>Medium</option></select></div>
+            <div><div class="field-sub">Sun</div><select><option>full sun</option></select></div>
+          </div>
+          <div class="row2" style="margin-bottom:6px">
+            <div><div class="field-sub">Min Height</div><select><option>6/15cm</option></select></div>
+            <div><div class="field-sub">Max Height</div><select><option>no limit</option></select></div>
+          </div>
+        </div>
+
+        <div class="sep"></div>
+
+        <!-- Database -->
+        <div class="fg">
+          <div class="fl">Database</div>
+          <div class="checkbox-row" style="margin-bottom:5px">
+            <input type="checkbox" checked>
+            <span>Use default</span>
+          </div>
+          <input type="text" class="readonly" value="MN-Wildflowers-v2" readonly>
+          <div class="btn-row">
+            <button class="btn">Browse…</button>
+            <button class="btn">Details…</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- INFO TAB -->
+  <div class="panel-col">
+    <div class="panel-col-label">Info Tab</div>
+    <div class="panel">
+      <div class="panel-heading">🏠 Project: Smith Residence</div>
+      <div class="tab-bar">
+        <div class="tab">Properties</div>
+        <div class="tab active">Info</div>
+      </div>
+      <div class="props-body">
+        <div class="info-section-head">Structure</div>
+        <div class="info-row"><span class="info-label">Regions</span><span class="info-value">4</span></div>
+        <div class="info-row"><span class="info-label">Designs</span><span class="info-value">7</span></div>
+
+        <div class="info-section-head">Plants</div>
+        <div class="info-row"><span class="info-label">Total species</span><span class="info-value">34</span></div>
+        <div class="info-row"><span class="info-label">Total quantity</span><span class="info-value">482</span></div>
+
+        <div class="info-section-head">Bloom Coverage</div>
+        <div class="info-row"><span class="info-label">Earliest bloom</span><span class="info-value">Apr</span></div>
+        <div class="info-row"><span class="info-label">Latest bloom</span><span class="info-value">Oct</span></div>
+        <div class="info-row"><span class="info-label">Months covered</span><span class="info-value">7 of 7</span></div>
+
+        <div class="info-section-head">Height Range</div>
+        <div class="info-row"><span class="info-label">Shortest</span><span class="info-value">4 in.</span></div>
+        <div class="info-row"><span class="info-label">Tallest</span><span class="info-value">60 in.</span></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="notes">
+  <h2>Change Notes — December 2026</h2>
+  <div class="note-item"><span class="note-label">Defaults for this project (new):</span> Regions and designs directly under the project inherit these values. Changing one here updates every node that inherits it.</div>
+  <div class="note-item"><span class="note-label">Home County:</span> Now chosen from county boundaries instead of the nearest county center. The list shows the county containing the project, then its neighbors. This replaces the March description below.</div>
+  <div class="note-item"><span class="note-label">Locality Pref.:</span> 200 and 300 miles are post-MVP.</div>
+  <h2 style="margin-top:18px">Change Notes — March 2026</h2>
+  <div class="note-item"><span class="note-label">Lat/Long layout:</span> Latitude and Longitude are now displayed on a single row (side by side) rather than stacked. Sub-labels "Latitude" and "Longitude" identify each field.</div>
+  <div class="note-item"><span class="note-label">Home County (new):</span> Dropdown populated with up to 5 nearest counties from the loaded database, sorted by distance from the project lat/long. Nearest county pre-selected. Repopulates automatically 500ms after any lat/long change. If only one county resolves, rendered as a read-only label instead of a dropdown.</div>
+  <div class="note-item"><span class="note-label">Locality Units:</span> Display preference only — controls units shown in reports and distance labels. Does not affect filtering calculations.</div>
+</div>
+
+</body>
+</html>

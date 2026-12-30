@@ -1,0 +1,27 @@
+[project]
+name = "regenesis"
+description = "Design native plantings for wildlife"
+license = "GPL-3.0-only"
+license-files = ["LICENSE", "THIRD-PARTY-LICENSES.txt"]
+requires-python = ">=3.11"
+dynamic = ["version"]
+dependencies = ["PySide6-Essentials>=6.12,<6.13"]
+
+[project.optional-dependencies]
+dev = ["pytest>=9", "pyinstaller>=6.22"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["regenesis", "regenesis.core", "regenesis.ui"]
+
+[tool.setuptools.dynamic]
+version = { attr = "regenesis.__version__" }
+
+[tool.setuptools.package-data]
+regenesis = ["data/*.json", "data/*.png", "data/*.jpg"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

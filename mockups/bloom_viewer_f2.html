@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ReGenesis – Bloom Viewer (F2)</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    background: #e8e8e8;
+    padding: 40px 36px 60px 196px;
+    color: #1a1a1a;
+  }
+  h1 { font-size: 15px; font-weight: 600; margin-bottom: 3px; letter-spacing: -0.2px; }
+  .subtitle { font-size: 11px; color: #888; margin-bottom: 28px; }
+
+  .panel {
+    background: #f5f5f5;
+    border: 1px solid #c8c8c8;
+    border-radius: 6px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.10);
+    width: 760px;
+    max-width: 100%;
+    overflow: hidden;
+  }
+  .panel-heading {
+    background: #e8e8e8;
+    border-bottom: 1px solid #c8c8c8;
+    padding: 7px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #333;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .mode-indicator {
+    background: #e3f3e3; border: 1px solid #b9dcb9; border-radius: 4px;
+    padding: 2px 8px; font-size: 9px; color: #256125; line-height: 1.3;
+  }
+
+  .canvas-toolbar {
+    display: flex; align-items: center; gap: 4px;
+    padding: 5px 8px; background: #ececec; border-bottom: 1px solid #d5d5d5;
+  }
+  .tbtn {
+    font-size: 10px; color: #555; background: #fafafa; border: 1px solid #ccc;
+    border-radius: 3px; padding: 3px 8px; cursor: default;
+  }
+  .tbtn.on { background: #cfe6ff; border-color: #7fb8ee; color: #0057a8; }
+  .toolbar-sep { width: 1px; height: 16px; background: #d0d0d0; margin: 0 4px; }
+
+  /* ---- canvas ---- */
+  .canvas-area {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    background: #dcecd8;
+    overflow: hidden;
+  }
+  .month-badge {
+    position: absolute; top: 12px; left: 50%; transform: translateX(-50%);
+    font-size: 22px; font-weight: 700; color: #2E7D32;
+    background: rgba(255,255,255,0.72); padding: 2px 22px; border-radius: 6px;
+    letter-spacing: 0.5px;
+    transition: opacity 0.15s;
+  }
+  .tbtn[role=button] { cursor: pointer; user-select: none; }
+
+  /* ---- transport controls ---- */
+  .transport {
+    display: flex; align-items: center; gap: 10px;
+    padding: 10px 14px; background: #ececec; border-top: 1px solid #d5d5d5;
+  }
+  .tbutton {
+    width: 30px; height: 26px; display: flex; align-items: center; justify-content: center;
+    background: #fafafa; border: 1px solid #bbb; border-radius: 4px; font-size: 12px;
+    color: #333; user-select: none;
+  }
+  .tbutton.play { width: 40px; background: #0066cc; color: #fff; border-color: #0057b0; font-size: 13px; }
+  .tbutton:active { transform: translateY(1px); }
+  .loop-btn { font-size: 9.5px; color: #555; background: #fafafa; border: 1px solid #bbb; border-radius: 4px; padding: 5px 8px; }
+  .loop-btn.on { background: #dff3df; border-color: #8fcf8f; color: #1f7a1f; }
+  .speed-select { font-size: 9.5px; color: #555; background: #fafafa; border: 1px solid #bbb; border-radius: 4px; padding: 4px 6px; }
+
+  .scrubber { flex: 1; display: flex; align-items: center; position: relative; height: 26px; margin: 0 6px; }
+  .scrubber-track { position: absolute; left: 0; right: 0; top: 50%; height: 2px; background: #c8c8c8; }
+  .scrub-tick {
+    position: relative; flex: 1; text-align: center; font-size: 9.5px; color: #888;
+    display: flex; flex-direction: column; align-items: center; gap: 4px; cursor: default;
+  }
+  .scrub-tick .dot { width: 8px; height: 8px; border-radius: 50%; background: #c8c8c8; border: 2px solid #f5f5f5; z-index: 1; }
+  .scrub-tick.active { color: #0066cc; font-weight: 700; }
+  .scrub-tick.active .dot { background: #0066cc; width: 10px; height: 10px; }
+  .scrub-tick .lbl { order: 2; }
+
+  .speed-label { font-size: 9.5px; color: #888; white-space: nowrap; }
+
+  /* ---- legend ---- */
+  .legend {
+    display: flex; flex-wrap: wrap; gap: 12px 20px;
+    padding: 10px 14px; background: #f5f5f5; border-top: 1px solid #e2e2e2;
+    font-size: 10.5px; color: #444;
+  }
+  .legend-item { display: flex; align-items: center; gap: 6px; }
+  .legend-item .sw { width: 11px; height: 11px; border-radius: 50%; flex-shrink: 0; }
+  .legend-item .win { color: #999; font-size: 9.5px; }
+
+  .caption { max-width: 760px; margin-top: 22px; }
+  .caption h2 { font-size: 12px; font-weight: 700; color:#444; text-transform:uppercase; letter-spacing:0.5px; margin-bottom: 8px; }
+  .caption p { font-size: 11.5px; color:#444; line-height: 1.55; margin-bottom: 6px; }
+  .caption b { color:#222; }
+
+  .mockup-rail {
+    position: fixed; top: 0; left: 0; bottom: 0; width: 152px;
+    background: #dcdcdc; border-right: 1px solid #c0c0c0;
+    padding: 18px 10px; display: flex; flex-direction: column; gap: 2px;
+    font-size: 10.5px; z-index: 1000; overflow-y: auto;
+  }
+  .mockup-rail .rail-title { font-size: 9px; font-weight:700; color:#888; text-transform:uppercase; letter-spacing:0.5px; margin: 0 0 8px 8px; }
+  .mockup-rail a { color:#333; text-decoration:none; padding:6px 8px; border-radius:4px; line-height:1.3; display:block; }
+  .mockup-rail a:hover { background:#c8c8c8; }
+  .mockup-rail a.current { background:#0066cc; color:#fff; font-weight:600; }
+</style>
+</head>
+<body>
+<nav class="mockup-rail">
+  <div class="rail-title">Mockups</div>
+  <a href="index.html" target="_blank">⌂ Gallery</a>
+  <a href="main_window_frame_f1.html" target="_blank">Main Window — F1</a>
+  <a href="main_window_frame_f2.html" target="_blank">Main Window — F2</a>
+  <a href="bloom_viewer_f2.html" target="_blank" class="current">Bloom Viewer MVP</a>
+  <a href="bloom_shapes_detail.html" target="_blank">Bloom Shapes</a>
+  <a href="packing_algorithms_test.html" target="_blank">Packing Algorithms</a>
+  <a href="hex_packing_explorer.html" target="_blank">Hex Phase Explorer</a>
+  <a href="polygon_packing_demo.html" target="_blank">Polygon Packing Demo</a>
+  <a href="properties_project_node.html" target="_blank">Properties: Project</a>
+  <a href="context_menus_mockup.html" target="_blank">Context Menus</a>
+  <a href="plant_names_mockup.html" target="_blank">Plant Names</a>
+</nav>
+
+<h1>ReGenesis — Bloom Viewer (F2)</h1>
+<div class="subtitle">Real species, bloom months and colors from the plant database, placed by the Stage 6 packing algorithm and drawn with the bloom shapes. Zoom in and out to see dots become shapes.</div>
+
+<div class="panel">
+  <div class="panel-heading">
+    Design Editor / Bloom Viewer
+    <div class="mode-indicator">Node: Region<br>Front Yard</div>
+  </div>
+  <div class="canvas-toolbar">
+    <span class="tbtn">Edit</span><span class="tbtn on">Movie</span><span class="tbtn on">Flowers</span><span style="width:1px;height:16px;background:#a8a8a8;margin:0 4px"></span>
+    <div class="toolbar-sep"></div>
+    <span class="tbtn" id="zoomOut" role="button">Zoom −</span><span class="tbtn" id="zoomIn" role="button">Zoom +</span><span class="tbtn" id="zoomFit" role="button">Fit</span>
+    <span class="tbtn" id="repack" role="button">Repack</span>
+    <span id="zoomNote" style="margin-left:auto;font-size:10px;color:#777;"></span>
+  </div>
+
+  <div class="canvas-area" id="canvasArea">
+    <div class="month-badge" id="monthBadge">May</div>
+    <svg id="bloomSvg" style="width:100%; height:100%; display:block; cursor:grab;"></svg>
+  </div>
+
+  <div class="transport">
+    <div class="tbutton" id="btnFirst">⏮</div>
+    <div class="tbutton" id="btnPrev">◀</div>
+    <div class="tbutton play" id="btnPlay">⏸</div>
+    <div class="tbutton" id="btnNext">▶</div>
+    <div class="tbutton" id="btnLast">⏭</div>
+
+    <div class="scrubber" id="scrubber">
+      <div class="scrubber-track"></div>
+    </div>
+
+    <div class="loop-btn on" id="btnLoop">Loop ↻</div>
+    <select class="speed-select" id="speedSelect">
+      <option value="900">900 ms/frame</option>
+      <option value="600" selected>600 ms/frame</option>
+      <option value="300">300 ms/frame</option>
+    </select>
+  </div>
+
+  <div class="legend" id="legend"></div>
+</div>
+
+<div class="caption">
+  <h2>Notes</h2>
+  <p><b>Dots or shapes:</b> a plant is drawn as its bloom shape when its circle is at least 16 px wide on screen, and as a plain dot when smaller. The switch is automatic as you zoom.</p>
+  <p><b>Months:</b> the timeline runs from the first to the last bloom month of all plants in the selected node, so it changes with the plant list but not with zoom.</p>
+  <p><b>Color:</b> each plant shows one main color, mapped from the nine color names in the database to a fixed shade. Grasses without a bloom color use tan.</p>
+  <p><b>Not in bloom:</b> a muted green circle at the plant's mature size.</p>
+  <p><b>Controls:</b> first, previous, play/pause, next, last, a clickable month timeline, Loop (on by default) and speed. It plays on load. Drag to pan, or scroll to zoom.</p>
+</div>
+
+<script>
+// ---------- helpers ----------
+const NS = 'http://www.w3.org/2000/svg';
+const STEM = '#5f8752', LEAF = '#7da36d', GOLD = '#e2b93b', BROWN = '#5a3d22';
+function el(tag, attrs, parent) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e);
+  return e;
+}
+// amt > 0 mixes toward white, amt < 0 toward black
+function shade(hex, amt) {
+  const n = parseInt(hex.slice(1), 16), t = amt > 0 ? 255 : 0, a = Math.abs(amt);
+  return '#' + [n >> 16, n >> 8 & 255, n & 255]
+    .map(v => Math.round(v + (t - v) * a).toString(16).padStart(2, '0')).join('');
+}
+const rad = d => d * Math.PI / 180;
+const f = n => n.toFixed(3);
+// Petals start at the origin and point up; w is half the width.
+const roundPetal = (l, w) =>
+  `M0 0C${f(-w * .3)} ${f(-l * .25)} ${f(-w * 1.15)} ${f(-l * .5)} ${f(-w * .85)} ${f(-l * .82)}` +
+  `C${f(-w * .6)} ${f(-l * 1.05)} ${f(w * .6)} ${f(-l * 1.05)} ${f(w * .85)} ${f(-l * .82)}` +
+  `C${f(w * 1.15)} ${f(-l * .5)} ${f(w * .3)} ${f(-l * .25)} 0 0Z`;
+const pointPetal = (l, w) =>
+  `M0 0C${f(-w * 1.1)} ${f(-l * .3)} ${f(-w * 1.1)} ${f(-l * .65)} 0 ${f(-l)}C${f(w * 1.1)} ${f(-l * .65)} ${f(w * 1.1)} ${f(-l * .3)} 0 0Z`;
+
+function petal(g, d, angle, fill, edge, x = 0, y = 0) {
+  return el('path', { d, fill, stroke: edge, 'stroke-width': .018, 'stroke-linejoin': 'round',
+    transform: `translate(${f(x)} ${f(y)}) rotate(${f(angle)})` }, g);
+}
+function ring(g, n, d, len, color, start = 0) {
+  for (let i = 0; i < n; i++) {
+    const a = start + i * 360 / n;
+    petal(g, d, a, i % 2 ? color : shade(color, .1), shade(color, -.3));
+    el('path', { d: `M0 ${f(-len * .22)}L0 ${f(-len * .72)}`, stroke: shade(color, -.3), 'stroke-width': .014,
+      opacity: .55, fill: 'none', 'stroke-linecap': 'round', transform: `rotate(${f(a)})` }, g);
+  }
+}
+const dot = (g, x, y, r, fill) => el('circle', { cx: f(x), cy: f(y), r: f(r), fill }, g);
+const stroke = (g, d, color, w) =>
+  el('path', { d, stroke: color, 'stroke-width': w, fill: 'none', 'stroke-linecap': 'round' }, g);
+// sunflower-seed spacing: even cover of a disc
+function spiral(n, radius, fn) {
+  for (let i = 0; i < n; i++) {
+    const r = radius * Math.sqrt((i + .5) / n), a = i * 2.39996;
+    fn(Math.cos(a) * r, Math.sin(a) * r, r / radius, a, i);
+  }
+}
+function stamens(g, n, len, anther) {
+  for (let i = 0; i < n; i++) {
+    const a = rad(i * 360 / n + 12), x = Math.sin(a) * len, y = -Math.cos(a) * len;
+    stroke(g, `M0 0L${f(x)} ${f(y)}`, '#f3ecc8', .025);
+    dot(g, x, y, .042, anther);
+  }
+}
+function floret(g, x, y, r, color, n = 5) {
+  for (let i = 0; i < n; i++) petal(g, roundPetal(r, r * .42), i * 360 / n + x * 90, color, shade(color, -.25), x, y);
+  dot(g, x, y, r * .24, shade(color, .6));
+}
+
+// ---------- one drawing function per base form (unit radius, centered on 0,0) ----------
+const DRAW = {
+  composite(g, c, v) {
+    if (v === 'ray') {
+      ring(g, 13, roundPetal(.98, .15), .98, shade(c, -.14), 14);
+      ring(g, 13, roundPetal(.95, .15), .95, c);
+      // yellow and orange daisies get a dark eye; white, pink, blue and purple ones a gold center
+      const [r, , b] = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16));
+      const eye = r - b > 90 ? shade(BROWN, -.3) : '#c98f1e';
+      dot(g, 0, 0, .29, eye);
+      spiral(46, .27, (x, y, t) => dot(g, x, y, .025, shade(eye, t > .75 ? .5 : .25)));
+    } else if (v === 'reflexed') {
+      stroke(g, 'M0 0L0 .98', STEM, .06);
+      [-74, 74, -52, 52, -31, 31, -10, 10].forEach((a, i) => {
+        petal(g, roundPetal(.88 - Math.abs(a) * .0012, .15), 180 + a, i % 4 < 2 ? shade(c, -.1) : c, shade(c, -.32), a * -.0042, -.12);
+      });
+      el('path', { d: 'M-.4 -.1C-.42 -.52 -.2 -.78 0 -.78C.2 -.78 .42 -.52 .4 -.1C.2 .02 -.2 .02 -.4 -.1Z', fill: '#8a4520' }, g);
+      for (let r = 0; r < 6; r++) {
+        const y = -.13 - r * .12, w = .37 * Math.sqrt(1 - Math.pow(r / 6.3, 2)), n = 7 - r;
+        for (let i = 0; i < n; i++) {
+          const x = n > 1 ? -w + 2 * w * i / (n - 1) : 0;
+          stroke(g, `M${f(x)} ${f(y)}L${f(x * 1.13)} ${f(y - .08)}`, i % 2 ? '#e58a34' : '#c9661f', .035);
+        }
+      }
+    } else {
+      for (let i = 0; i < 44; i++) {
+        const a = rad(i * 360 / 44), r = i % 2 ? .94 : .8;
+        stroke(g, `M${f(Math.cos(a) * .35)} ${f(Math.sin(a) * .35)}L${f(Math.cos(a) * r)} ${f(Math.sin(a) * r)}`, i % 2 ? shade(c, -.12) : c, .05);
+      }
+      el('circle', { r: .6, fill: shade(c, -.22) }, g);
+      spiral(85, .74, (x, y, t, a, i) => {
+        stroke(g, `M${f(x)} ${f(y)}L${f(x * 1.14)} ${f(y * 1.14)}`, shade(c, i % 3 ? -.05 : -.25), .06);
+        dot(g, x * 1.14, y * 1.14, .032, shade(c, .5));
+      });
+    }
+  },
+
+  umbel(g, c, v) {
+    if (v === 'round') {
+      // globe of slender tube florets: wild bergamot, onions, milkweeds
+      const tube = (a, r0, r1, col, w) => {
+        const b = a + .16;
+        stroke(g, `M${f(Math.cos(a) * r0)} ${f(Math.sin(a) * r0)}Q${f(Math.cos(a) * r1 * .75)} ${f(Math.sin(a) * r1 * .75)} ${f(Math.cos(b) * r1)} ${f(Math.sin(b) * r1)}`, col, w);
+        dot(g, Math.cos(b) * r1, Math.sin(b) * r1, w * .62, shade(col, .35));
+      };
+      for (let i = 0; i < 30; i++) tube(rad(i * 12), .3, i % 2 ? .95 : .84, shade(c, i % 2 ? -.18 : -.06), .06);
+      for (let i = 0; i < 22; i++) tube(rad(i * 360 / 22 + 5), .15, i % 2 ? .68 : .58, i % 2 ? c : shade(c, .12), .065);
+      for (let i = 0; i < 12; i++) tube(rad(i * 30), .04, i % 2 ? .38 : .28, shade(c, i % 2 ? .22 : .08), .065);
+      dot(g, 0, 0, .1, shade(c, -.3));
+      return;
+    }
+    const tight = v === 'tight';
+    const spots = [];
+    if (tight) spiral(19, .8, (x, y) => spots.push([x, y]));
+    else for (let i = 0; i < 7; i++) {
+      const a = rad(i * 360 / 7 - 90), r = i % 2 ? .78 : .66;
+      spots.push([Math.cos(a) * r, Math.sin(a) * r]);
+    }
+    spots.forEach(([x, y]) => stroke(g, `M0 0Q${f(x * .5 + y * .08)} ${f(y * .5 - x * .08)} ${f(x)} ${f(y)}`, STEM, .032));
+    spots.forEach(([x, y], k) => {
+      const R = tight ? .155 : .17;
+      for (let i = 0; i < 7; i++) {
+        const a = rad(i * 60 + k * 17), r = i < 6 ? R * .74 : 0;
+        const fx = x + Math.cos(a) * r, fy = y + Math.sin(a) * r;
+        dot(g, fx, fy, R * .42, shade(c, i % 2 ? -.14 : .04));
+        dot(g, fx, fy, R * .15, shade(c, .6));
+      }
+    });
+    if (!tight) dot(g, 0, 0, .05, STEM);
+  },
+
+  spike(g, c, v) {
+    stroke(g, 'M0 .98L0 -.8', STEM, .055);
+    const leaf = (y, s) => petal(g, pointPetal(.42, .06), s * 62, LEAF, STEM, 0, y);
+    leaf(.88, 1); leaf(.8, -1);
+    if (v === 'dense') {
+      for (let r = 0; r < 15; r++) {
+        const t = r / 14, y = .6 - t * 1.5, w = .3 * (1 - t * .72);
+        for (let i = 0; i < 9; i++) {
+          const x = -1 + i / 4, jag = i % 2 ? 1 : .8;
+          stroke(g, `M0 ${f(y)}L${f(x * w * jag)} ${f(y - .05 - (1 - Math.abs(x)) * .05)}`, shade(c, (i + r) % 3 ? 0 : -.2), .042);
+          if ((i + r) % 2) dot(g, x * w * jag, y - .05 - (1 - Math.abs(x)) * .05, .022, shade(c, .5));
+        }
+      }
+    } else if (v === 'bilateral') {
+      for (let i = 0; i < 9; i++) {
+        const t = i / 8, y = .55 - t * 1.25, s = i % 2 ? 1 : -1, k = 1 - t * .55;
+        const u = el('g', { transform: `translate(0 ${f(y)}) scale(${f(s * k)} ${f(k)}) rotate(-8)` }, g);
+        el('path', { d: 'M0 .02C.1 -.07 .2 -.09 .27 -.08L.27 .05C.18 .07 .1 .07 0 .05Z', fill: shade(c, -.2) }, u);
+        el('path', { d: 'M.24 -.08C.3 -.25 .44 -.25 .47 -.18C.4 -.16 .35 -.1 .33 -.03Z', fill: c, stroke: shade(c, -.3), 'stroke-width': .014 }, u);
+        el('path', { d: 'M.24 .04C.3 -.03 .38 -.03 .45 .02C.56 .05 .58 .13 .5 .15C.53 .24 .43 .28 .38 .21C.31 .25 .24 .18 .27 .13Z', fill: shade(c, .14), stroke: shade(c, -.3), 'stroke-width': .014 }, u);
+        dot(u, .33, .06, .025, '#fff7d8');
+      }
+      [-.82, -.9].forEach((y, i) => dot(g, i ? 0 : .04, y, .05 - i * .012, shade(c, -.15)));
+    } else {
+      const at = [[-.2, .56], [.2, .38], [-.19, .18], [.18, -.01], [-.16, -.2], [.14, -.37]];
+      at.forEach(([x, y]) => stroke(g, `M0 ${f(y + .1)}L${f(x)} ${f(y)}`, STEM, .035));
+      at.forEach(([x, y], i) => floret(g, x, y, .25 - i * .02, i % 2 ? c : shade(c, .08)));
+      [[-.07, -.55], [.06, -.66], [-.04, -.77], [0, -.88]].forEach(([x, y], i) => dot(g, x, y, .07 - i * .011, shade(c, -.1)));
+    }
+  },
+
+  panicle(g, c, v) {
+    const flat = v === 'flat';
+    stroke(g, `M0 .98L0 ${flat ? .15 : -.75}`, STEM, .055);
+    petal(g, pointPetal(.42, .06), 60, LEAF, STEM, 0, .92);
+    petal(g, pointPetal(.42, .06), -60, LEAF, STEM, 0, .8);
+    if (flat) {
+      const n = 9, tips = [];
+      for (let i = 0; i < n; i++) {
+        const u = -1 + 2 * i / (n - 1), x = u * .78, y = -.42 + u * u * .2;
+        stroke(g, `M0 ${f(.55 - (1 - Math.abs(u)) * .3)}Q${f(x * .7)} ${f(.12)} ${f(x)} ${f(y)}`, STEM, .032);
+        tips.push([x, y]);
+      }
+      tips.forEach(([x, y], k) => spiral(12, .17, (dx, dy, t, a, i) => {
+        dot(g, x + dx, y + dy * .75, .05, shade(c, [(-.16), 0, .14][(i + k) % 3]));
+        if (i % 3 === 0) dot(g, x + dx, y + dy * .75, .016, shade(c, .6));
+      }));
+    } else {
+      for (let i = 0; i < 11; i++) {
+        const t = i / 10, y = .42 - t * 1.1, s = i % 2 ? 1 : -1, len = .78 * (1 - t * .78);
+        const bx = s * len, by = y - .02 + len * .1, qx = s * len * .55, qy = y - .3 * (1 - t * .4);
+        stroke(g, `M0 ${f(y)}Q${f(qx)} ${f(qy)} ${f(bx)} ${f(by)}`, STEM, .026);
+        const n = Math.round(4 + len * 9);
+        for (let k = 1; k <= n; k++) {
+          const p = .18 + .82 * k / n, q = 1 - p;
+          const x = 2 * q * p * qx + p * p * bx, yy = q * q * y + 2 * q * p * qy + p * p * by;
+          dot(g, x, yy - .035, .052 * (1.1 - p * .35), shade(c, k % 2 ? .06 : -.14));
+          dot(g, x + .015 * s, yy + .02, .036, shade(c, .22));
+        }
+      }
+      for (let k = 0; k < 6; k++) dot(g, k % 2 ? .03 : -.03, -.6 - k * .06, .045 - k * .004, shade(c, k % 2 ? .1 : -.1));
+    }
+  },
+
+  solitary(g, c, v) {
+    if (v === 'cup') {
+      // nodding side view of a bell: harebell, columbine
+      stroke(g, 'M.1 .98C.32 .2 .36 -.75 0 -.86L0 -.6', STEM, .055);
+      [-1, 1].forEach(s => petal(g, pointPetal(.3, .06), s * 115, LEAF, STEM, 0, -.58));
+      el('path', { d: 'M0 -.64C-.4 -.62 -.42 -.2 -.5 .08C-.56 .26 -.66 .36 -.76 .42C-.5 .5 -.4 .4 -.28 .34C-.2 .5 -.1 .58 0 .62C.1 .58 .2 .5 .28 .34C.4 .4 .5 .5 .76 .42C.66 .36 .56 .26 .5 .08C.42 -.2 .4 -.62 0 -.64Z', fill: c, stroke: shade(c, -.3), 'stroke-width': .022, 'stroke-linejoin': 'round' }, g);
+      el('path', { d: 'M-.14 -.58C-.32 -.45 -.32 -.1 -.38 .12C-.27 .06 -.2 -.3 -.14 -.58Z', fill: shade(c, .4), opacity: .7 }, g);
+      ['M-.28 .34C-.24 .1 -.2 -.3 -.1 -.55', 'M.28 .34C.24 .1 .2 -.3 .1 -.55'].forEach(d => stroke(g, d, shade(c, -.25), .02));
+      stroke(g, 'M0 .5L0 .76', '#f3ecc8', .04); dot(g, 0, .78, .05, GOLD);
+    } else if (v === 'tubular') {
+      // looking into a trumpet: flared lobes, dark throat
+      ring(g, 5, roundPetal(.95, .4), .95, c);
+      el('circle', { r: .42, fill: shade(c, -.12) }, g);
+      el('circle', { r: .33, fill: shade(c, -.35) }, g);
+      el('circle', { r: .22, fill: shade(c, -.6) }, g);
+      for (let i = 0; i < 10; i++) stroke(g, 'M0 -.24L0 -.41', shade(c, .45), .02).setAttribute('transform', `rotate(${i * 36})`);
+      dot(g, 0, 0, .06, '#f3ecc8');
+    } else if (v === 'irregular') {
+      // violet: two upper, two side, one broad lower petal with nectar guides
+      const edge = shade(c, -.32);
+      petal(g, roundPetal(.88, .33), -27, shade(c, -.1), edge);
+      petal(g, roundPetal(.88, .33), 27, shade(c, -.1), edge);
+      petal(g, roundPetal(.86, .29), -103, c, edge);
+      petal(g, roundPetal(.86, .29), 103, c, edge);
+      petal(g, roundPetal(.95, .42), 180, shade(c, .1), edge);
+      dot(g, 0, .07, .17, '#fbf7ea');
+      [-22, -11, 0, 11, 22].forEach(a => stroke(g, `M0 .16L0 ${f(.58 - Math.abs(a) * .006)}`, shade(c, -.55), .02).setAttribute('transform', `rotate(${a})`));
+      dot(g, 0, -.02, .065, GOLD);
+    } else {
+      const cfg = {
+        rounded_3: [3, roundPetal(.97, .47), .97], rounded_4: [4, roundPetal(.95, .43), .95],
+        rounded_5: [5, roundPetal(.95, .37), .95], pointed_5: [5, pointPetal(1, .31), 1],
+        pointed_6: [6, pointPetal(1, .26), 1],
+      }[v];
+      if (v === 'rounded_3') for (let i = 0; i < 3; i++) petal(g, pointPetal(1, .2), 60 + i * 120, LEAF, STEM);
+      ring(g, cfg[0], cfg[1], cfg[2], c);
+      if (v === 'pointed_6') {
+        for (let i = 0; i < 6; i++) [[-.05, .32], [.05, .4], [0, .5]].forEach(([x, y]) =>
+          dot(g, 0, 0, .024, shade(c, -.55)).setAttribute('transform', `rotate(${i * 60}) translate(${x} ${-y})`));
+        stamens(g, 6, .38, '#9a4a1c');
+      } else stamens(g, v === 'rounded_3' ? 6 : 10, v === 'rounded_4' ? .25 : .24, GOLD);
+      dot(g, 0, 0, .085, shade(LEAF, .25));
+    }
+  },
+
+  pea(g, c, v) {
+    const flower = (x, y, k, s) => {
+      const u = el('g', { transform: `translate(${f(x)} ${f(y)}) scale(${f(s * k)} ${f(k)})` }, g), e = shade(c, -.34);
+      const p = (d, fill) => el('path', { d, fill, stroke: e, 'stroke-width': .022, 'stroke-linejoin': 'round' }, u);
+      p('M0 .12C-.5 .1 -.82 -.3 -.62 -.66C-.46 -.92 -.12 -.88 0 -.72C.12 -.88 .46 -.92 .62 -.66C.82 -.3 .5 .1 0 .12Z', shade(c, .06));   // banner
+      stroke(u, 'M0 -.66L0 -.12', e, .02);
+      el('path', { d: 'M0 -.02C-.17 -.1 -.17 -.34 0 -.44C.17 -.34 .17 -.1 0 -.02Z', fill: shade(c, .62) }, u);
+      p('M0 -.02C-.16 .5 -.12 .78 0 .86C.12 .78 .16 .5 0 -.02Z', shade(c, .42));                 // keel
+      p('M-.02 -.04C-.42 -.04 -.56 .34 -.36 .62C-.16 .62 -.04 .3 -.02 -.04Z', shade(c, -.13));   // wings
+      p('M.02 -.04C.42 -.04 .56 .34 .36 .62C.16 .62 .04 .3 .02 -.04Z', shade(c, -.13));
+    };
+    if (v === 'standard') return flower(0, .02, 1.05, 1);
+    stroke(g, 'M0 .98L0 -.85', STEM, .055);
+    petal(g, pointPetal(.4, .07), 60, LEAF, STEM, 0, .92);
+    petal(g, pointPetal(.4, .07), -60, LEAF, STEM, 0, .84);
+    for (let i = 0; i < 9; i++) {
+      const t = i / 8;
+      flower((i % 2 ? 1 : -1) * (.23 - t * .13), .5 - t * 1.17, .33 - t * .14, i % 2 ? 1 : -1);
+    }
+    dot(g, 0, -.84, .05, shade(c, -.15)); dot(g, 0, -.92, .035, shade(c, -.15));
+  },
+
+  grass(g, c, v) {
+    const blade = (d, w = .05) => stroke(g, d, LEAF, w);
+    blade('M0 .98Q-.12 .5 -.55 .3'); blade('M0 .98Q.14 .55 .6 .42');
+    if (v === 'feathery') {
+      stroke(g, 'M0 .98L0 -.02', STEM, .05);
+      [[-34, .82], [2, .95], [36, .78]].forEach(([a, len]) => {
+        const u = el('g', { transform: `translate(0 .02) rotate(${a})` }, g);
+        stroke(u, `M0 0L0 ${f(-len)}`, shade(c, -.25), .045);
+        for (let k = 1; k <= 13; k++) {
+          const y = -len * k / 13, s = k % 2 ? 1 : -1;
+          petal(u, pointPetal(.15, .03), s * 24, shade(c, k % 3 ? -.05 : -.2), shade(c, -.3), 0, y + .06);
+          stroke(u, `M0 ${f(y + .05)}L${f(s * .2)} ${f(y - .09)}`, shade(c, .3), .014);
+          stroke(u, `M0 ${f(y + .05)}L${f(-s * .15)} ${f(y - .07)}`, shade(c, .3), .014);
+        }
+      });
+    } else if (v === 'bristled') {
+      [[-26, .72, .8], [24, .78, .8], [0, 1.18, 1]].forEach(([a, len, k]) => {
+        const u = el('g', { transform: `translate(0 .75) rotate(${a})` }, g);
+        stroke(u, `M0 .2L0 ${f(-len)}`, STEM, .042);
+        for (let r = 0; r < 8; r++) for (const s of [-1, 1]) {
+          const y = -len + .26 * k - r * .07 * k, w = Math.sin((r + 1.3) / 9.2 * Math.PI) * .13 * k;
+          stroke(u, `M0 ${f(y)}L${f(s * (w + .13))} ${f(y - .15)}`, shade(c, .15), .014);
+          petal(u, pointPetal(.13 * k + w * .3, .038), s * 48, shade(c, r % 2 ? 0 : -.16), shade(c, -.35), 0, y);
+        }
+      });
+    } else {
+      stroke(g, 'M0 .98C0 .1 -.2 -.75 .3 -.84C.55 -.88 .72 -.7 .8 -.48', STEM, .045);
+      [[-.03, -.42, .3], [.06, -.62, .4], [.2, -.8, .5], [.38, -.85, .55], [.55, -.81, .5], [.69, -.69, .42], [.8, -.48, .3]].forEach(([x, y, l], i) => {
+        stroke(g, `M${x} ${y}Q${f(x + .05)} ${f(y + l * .3)} ${f(x + .02)} ${f(y + l * .55)}`, STEM, .018);
+        for (let k = 0; k < 3; k++) petal(g, pointPetal(.21, .045), 180 + [14, -14, 0][k], shade(c, [-.14, -.05, .1][k]), shade(c, -.35), x + .02, y + l * .5 + k * .035);
+      });
+    }
+  },
+};
+// shapes drawn slightly oversize, scaled back into the unit circle
+const FIT = { 'composite/reflexed': .93, 'grass/feathery': .96, 'spike/dense': .98 };
+function drawBloom(parent, form, variant, cx, cy, size, color) {
+  const k = size * (FIT[form + '/' + variant] || 1);
+  const g = el('g', { transform: `translate(${cx} ${cy}) scale(${k})` }, parent);
+  if (form !== 'none') DRAW[form](g, color, variant);
+  return g;
+}
+
+
+// ---------- geometry and Stage 6 packing (same code as polygon_packing_demo.html) ----------
+let species = [];
+function shoelace(vs) {
+  let a = 0;
+  for (let i = 0; i < vs.length; i++) {
+    const j = (i + 1) % vs.length;
+    a += vs[i].x * vs[j].y - vs[j].x * vs[i].y;
+  }
+  return Math.abs(a) / 2;
+}
+function pointInPoly(px, py, vs) {
+  let inside = false;
+  for (let i = 0, j = vs.length - 1; i < vs.length; j = i++) {
+    const xi = vs[i].x, yi = vs[i].y, xj = vs[j].x, yj = vs[j].y;
+    if (((yi > py) !== (yj > py)) && (px < (xj - xi) * (py - yi) / (yj - yi) + xi)) inside = !inside;
+  }
+  return inside;
+}
+function distToSegment(px, py, ax, ay, bx, by) {
+  const dx = bx - ax, dy = by - ay;
+  const len2 = dx*dx + dy*dy;
+  let t = len2 ? ((px - ax) * dx + (py - ay) * dy) / len2 : 0;
+  t = Math.max(0, Math.min(1, t));
+  const cx = ax + t * dx, cy = ay + t * dy;
+  return { dist: Math.hypot(px - cx, py - cy), cx, cy, t };
+}
+function minDistToBoundary(px, py, vs) {
+  let m = Infinity;
+  for (let i = 0; i < vs.length; i++) {
+    const j = (i + 1) % vs.length;
+    m = Math.min(m, distToSegment(px, py, vs[i].x, vs[i].y, vs[j].x, vs[j].y).dist);
+  }
+  return m;
+}
+
+const PLANTABLE = 0.55;      // share of the bed used for targets
+const LAYOUTS = 10;          // N
+const NUDGE_ROUNDS = 10;     // M, per placement phase
+const TRIES = 3000;          // consecutive failed tries before a species is stuck
+const NUDGE_PASSES = 20;
+const NUDGE_STEP = 0.4;      // of mature radius
+
+function computeTargets(area, designSpacing) {
+  const st = species.map(s => {
+    const spacing = s.spacing ?? designSpacing;
+    const room = s.d * spacing / 2;           // spaced radius
+    return { s, spacing, room, fp: Math.PI * room * room, isCount: s.mode === 'count', target: 0 };
+  });
+  let left = area * PLANTABLE;
+  st.filter(x => x.isCount).forEach(x => {
+    x.target = Math.max(0, Math.round(x.s.value));
+    left -= x.target * x.fp;
+  });
+  const flex = st.filter(x => !x.isCount && x.s.value > 0);
+  const denom = flex.reduce((sum, x) => sum + x.s.value * x.fp, 0);
+  flex.forEach(x => { x.target = Math.max(1, Math.floor(left / denom * x.s.value)); });
+  return st;
+}
+
+function runLayout(st, vs) {
+  const xs = vs.map(v => v.x), ys = vs.map(v => v.y);
+  const minX = Math.min(...xs), minY = Math.min(...ys);
+  const w = Math.max(...xs) - minX, hgt = Math.max(...ys) - minY;
+  const cell = Math.max(...st.map(x => x.room)) * 2;   // neighbours are always within one cell
+  const grid = new Map(), out = [], counts = st.map(() => 0);
+  const key = (x, y) => Math.floor((x - minX) / cell) * 100003 + Math.floor((y - minY) / cell);
+  const add = c => { c.k = key(c.x, c.y); if (!grid.has(c.k)) grid.set(c.k, []); grid.get(c.k).push(c); };
+  const drop = c => { const a = grid.get(c.k); a.splice(a.indexOf(c), 1); };
+
+  function fits(x, y, room, self) {
+    if (!pointInPoly(x, y, vs) || minDistToBoundary(x, y, vs) < room) return false;
+    for (let i = -1; i <= 1; i++) for (let j = -1; j <= 1; j++) {
+      const a = grid.get(key(x, y) + i * 100003 + j);
+      if (a) for (const c of a) {
+        if (c === self) continue;
+        const need = room + c.room, dx = x - c.x, dy = y - c.y;
+        if (dx * dx + dy * dy < need * need) return false;
+      }
+    }
+    return true;
+  }
+  function placeOne(i) {
+    for (let k = 0; k < TRIES; k++) {
+      const x = minX + Math.random() * w, y = minY + Math.random() * hgt;
+      if (fits(x, y, st[i].room, null)) {
+        const c = { x, y, r: st[i].s.d / 2, room: st[i].room, si: i };   // r = mature radius, for drawing
+        out.push(c); add(c); counts[i]++;
+        return true;
+      }
+    }
+    return false;
+  }
+  function fill(isCount) {        // true when every species in this phase met its target
+    const stuck = new Set();
+    for (;;) {
+      // largest spaced plant first; equal sizes: the species with the most left to place
+      let pick = -1;
+      st.forEach((x, i) => {
+        const left = x.target - counts[i];
+        if (x.isCount !== isCount || stuck.has(i) || left <= 0) return;
+        const p = st[pick];
+        if (!p || x.room > p.room + 1e-9 ||
+            (Math.abs(x.room - p.room) < 1e-9 && left > p.target - counts[pick])) pick = i;
+      });
+      if (pick < 0) break;
+      if (!placeOne(pick)) stuck.add(pick);
+    }
+    return stuck.size === 0;
+  }
+  function nudge() {
+    for (let p = 0; p < NUDGE_PASSES; p++) for (const c of out) {
+      const x = c.x + (2 * Math.random() - 1) * NUDGE_STEP * c.r;
+      const y = c.y + (2 * Math.random() - 1) * NUDGE_STEP * c.r;
+      if (fits(x, y, c.room, c)) { drop(c); c.x = x; c.y = y; add(c); }
+    }
+  }
+  function phase(isCount) {
+    let ok = fill(isCount);
+    for (let m = 0; !ok && m < NUDGE_ROUNDS; m++) { nudge(); ok = fill(isCount); }
+    return ok;
+  }
+  const countsOk = phase(true);
+  if (countsOk) phase(false);
+  let unplaced = 0, planted = 0;
+  st.forEach((x, i) => {
+    if (countsOk || x.isCount) unplaced += (x.target - counts[i]) * x.fp;
+    planted += counts[i] * x.fp;
+  });
+  return { out, counts, countsOk, unplaced, planted, met: counts.every((n, i) => n >= st[i].target) };
+}
+
+function better(a, b) {
+  if (!b) return true;
+  if (a.countsOk !== b.countsOk) return a.countsOk;
+  if (Math.abs(a.unplaced - b.unplaced) > 1e-9) return a.unplaced < b.unplaced;
+  return a.planted > b.planted;
+}
+
+
+// ---------- scene (species data exported from plant_properties.json) ----------
+const DESIGNS = [
+ {
+  "name": "Prairie Bed",
+  "verts": [
+   [
+    3,
+    3
+   ],
+   [
+    27,
+    3
+   ],
+   [
+    31,
+    9
+   ],
+   [
+    29,
+    20
+   ],
+   [
+    17,
+    22
+   ],
+   [
+    12,
+    15
+   ],
+   [
+    3,
+    14
+   ]
+  ],
+  "species": [
+   {
+    "sci": "Anemone patens var. wolfgangiana",
+    "name": "Pasque Flower",
+    "d": 0.83,
+    "mode": "weight",
+    "value": 2,
+    "spacing": null,
+    "form": "solitary",
+    "variant": "rounded_5",
+    "color": "Purple",
+    "start": 3,
+    "end": 4
+   },
+   {
+    "sci": "Zizia aurea",
+    "name": "Golden Alexanders",
+    "d": 1.5,
+    "mode": "weight",
+    "value": 1,
+    "spacing": null,
+    "form": "umbel",
+    "variant": "tight",
+    "color": "Yellow",
+    "start": 3,
+    "end": 5
+   },
+   {
+    "sci": "Baptisia alba",
+    "name": "White Wild Indigo",
+    "d": 2.5,
+    "mode": "count",
+    "value": 4,
+    "spacing": null,
+    "form": "pea",
+    "variant": "standard",
+    "color": "White",
+    "start": 5,
+    "end": 6
+   },
+   {
+    "sci": "Rudbeckia hirta",
+    "name": "Black-Eyed Susan",
+    "d": 0.92,
+    "mode": "weight",
+    "value": 3,
+    "spacing": null,
+    "form": "composite",
+    "variant": "ray",
+    "color": "Yellow",
+    "start": 5,
+    "end": 9
+   },
+   {
+    "sci": "Monarda fistulosa",
+    "name": "Wild Bergamot",
+    "d": 2.5,
+    "mode": "count",
+    "value": 5,
+    "spacing": null,
+    "form": "umbel",
+    "variant": "round",
+    "color": "Purple",
+    "start": 6,
+    "end": 8
+   },
+   {
+    "sci": "Liatris pycnostachya",
+    "name": "Prairie Blazing Star",
+    "d": 1.25,
+    "mode": "weight",
+    "value": 2,
+    "spacing": null,
+    "form": "spike",
+    "variant": "dense",
+    "color": "Purple",
+    "start": 6,
+    "end": 8
+   },
+   {
+    "sci": "Oligoneuron rigidum",
+    "name": "Stiff Goldenrod",
+    "d": 1.5,
+    "mode": "weight",
+    "value": 1,
+    "spacing": null,
+    "form": "panicle",
+    "variant": "flat",
+    "color": "Yellow",
+    "start": 7,
+    "end": 9
+   },
+   {
+    "sci": "Symphyotrichum novae-angliae",
+    "name": "New England Aster",
+    "d": 2.5,
+    "mode": "count",
+    "value": 4,
+    "spacing": null,
+    "form": "composite",
+    "variant": "ray",
+    "color": "Purple",
+    "start": 7,
+    "end": 9
+   },
+   {
+    "sci": "Schizachyrium scoparium",
+    "name": "Little Bluestem",
+    "d": 2.5,
+    "mode": "weight",
+    "value": 1,
+    "spacing": null,
+    "form": "grass",
+    "variant": "feathery",
+    "color": null,
+    "start": 6,
+    "end": 9
+   }
+  ]
+ },
+ {
+  "name": "Mailbox Garden",
+  "verts": [
+   [
+    35,
+    4
+   ],
+   [
+    46,
+    4
+   ],
+   [
+    46,
+    12
+   ],
+   [
+    37,
+    13
+   ]
+  ],
+  "species": [
+   {
+    "sci": "Viola sororia",
+    "name": "Common Blue Violet",
+    "d": 0.58,
+    "mode": "weight",
+    "value": 3,
+    "spacing": null,
+    "form": "solitary",
+    "variant": "irregular",
+    "color": "Purple",
+    "start": 3,
+    "end": 5
+   },
+   {
+    "sci": "Geranium maculatum",
+    "name": "Wild Geranium",
+    "d": 0.92,
+    "mode": "weight",
+    "value": 2,
+    "spacing": null,
+    "form": "solitary",
+    "variant": "rounded_5",
+    "color": "Purple",
+    "start": 3,
+    "end": 6
+   },
+   {
+    "sci": "Asclepias tuberosa",
+    "name": "Butterfly Weed",
+    "d": 2.0,
+    "mode": "count",
+    "value": 4,
+    "spacing": null,
+    "form": "umbel",
+    "variant": "round",
+    "color": "Orange",
+    "start": 5,
+    "end": 7
+   },
+   {
+    "sci": "Lobelia siphilitica",
+    "name": "Great Blue Lobelia",
+    "d": 1.25,
+    "mode": "weight",
+    "value": 1,
+    "spacing": null,
+    "form": "spike",
+    "variant": "bilateral",
+    "color": "Blue",
+    "start": 6,
+    "end": 9
+   },
+   {
+    "sci": "Symphyotrichum oblongifolium",
+    "name": "Aromatic Aster",
+    "d": 1.25,
+    "mode": "weight",
+    "value": 1,
+    "spacing": null,
+    "form": "composite",
+    "variant": "ray",
+    "color": "Purple",
+    "start": 7,
+    "end": 10
+   }
+  ]
+ }
+];
+const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const COLORS = { White: '#f3f0ea', Cream: '#eee0a6', Yellow: '#e8b92f', Orange: '#e8792b', Red: '#b5403a',
+  Pink: '#dc7ba6', Purple: '#8f5cb8', Blue: '#5877cf', Green: '#b4c24a' };
+const GRASS_TAN = '#b8a072', FOLIAGE = '#9cc497', FOLIAGE_EDGE = '#6f9c6a';
+const SHAPE_MIN_PX = 16;
+const FULL = { x: 0, y: 0, w: 50, h: 25 };   // feet
+
+const all = DESIGNS.flatMap(d => d.species);
+all.forEach((s, i) => { s.id = 'bloom' + i; s.hex = COLORS[s.color] || GRASS_TAN; });
+const first = Math.min(...all.map(s => s.start)), last = Math.max(...all.map(s => s.end));
+
+const svg = document.getElementById('bloomSvg');
+let view = { ...FULL }, plants = [];
+
+function packAll() {
+  plants = [];
+  DESIGNS.forEach(d => {
+    species = d.species;
+    const vs = d.verts.map(([x, y]) => ({ x, y })), st = computeTargets(shoelace(vs), 0.9);
+    let best = null;
+    for (let n = 0; n < LAYOUTS && !(best && best.met); n++) {
+      const run = runLayout(st, vs);
+      if (better(run, best)) best = run;
+    }
+    best.out.forEach(c => plants.push({ x: c.x, y: c.y, r: c.r, s: d.species[c.si] }));
+  });
+}
+const pxPerFt = () => {
+  const b = svg.getBoundingClientRect();
+  return Math.min(b.width / view.w, b.height / view.h);
+};
+function drawScene() {
+  const k = pxPerFt(), line = px => px / k;
+  svg.innerHTML = '';
+  svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.w} ${view.h}`);
+  const defs = el('defs', {}, svg);
+  all.forEach(s => drawBloom(defs, s.form, s.variant, 0, 0, 1, s.hex).setAttribute('id', s.id));
+  el('rect', { x: .8, y: .8, width: 48.4, height: 23.4, fill: 'none', stroke: '#0D47A1', 'stroke-width': line(4), opacity: .35 }, svg);
+  el('polygon', { points: '1.8,1.8 47.5,1.8 47.5,14.5 33,14.5 31,23 1.8,23', fill: 'none', stroke: '#2E7D32', 'stroke-width': line(3), opacity: .45 }, svg);
+  DESIGNS.forEach(d => {
+    el('polygon', { points: d.verts.join(' '), fill: 'rgba(46,125,50,.10)', stroke: '#757575', 'stroke-width': line(2) }, svg);
+  });
+  let shapes = 0;
+  plants.forEach(p => {
+    p.leaf = el('circle', { cx: p.x, cy: p.y, r: p.r, fill: FOLIAGE, stroke: FOLIAGE_EDGE, 'stroke-width': line(1) }, svg);
+  });
+  plants.forEach(p => {
+    if (2 * p.r * k >= SHAPE_MIN_PX) {
+      p.bloom = el('use', { href: '#' + p.s.id, transform: `translate(${p.x} ${p.y}) scale(${p.r})` }, svg);
+      shapes++;
+    } else {
+      p.bloom = el('circle', { cx: p.x, cy: p.y, r: p.r, fill: p.s.hex, stroke: shade(p.s.hex, -.35), 'stroke-width': line(1) }, svg);
+    }
+  });
+  document.getElementById('zoomNote').textContent = `${plants.length} plants · ${shapes} as shapes, ${plants.length - shapes} as dots · ${k.toFixed(0)} px/ft`;
+  showMonth();
+}
+
+// ---------- timeline and playback ----------
+const scrubber = document.getElementById('scrubber'), badge = document.getElementById('monthBadge');
+const btnPlay = document.getElementById('btnPlay'), speed = document.getElementById('speedSelect');
+let month = first, looping = true, timer = null;
+const ticks = [];
+for (let m = first; m <= last; m++) {
+  const t = document.createElement('div');
+  t.className = 'scrub-tick';
+  t.innerHTML = `<span class="dot"></span><span class="lbl">${MONTHS[m]}</span>`;
+  t.addEventListener('click', () => { pause(); month = m; showMonth(); });
+  scrubber.appendChild(t);
+  ticks.push(t);
+}
+const blooming = s => month >= s.start && month <= s.end;
+function showMonth() {
+  badge.textContent = MONTHS[month];
+  ticks.forEach((t, i) => t.classList.toggle('active', first + i === month));
+  plants.forEach(p => {
+    const on = blooming(p.s);
+    p.bloom.style.display = on ? '' : 'none';
+    p.leaf.setAttribute('opacity', on ? .45 : .8);
+  });
+  all.forEach(s => { s.item.style.opacity = blooming(s) ? 1 : .4; });
+}
+function step(d) {
+  const n = month + d;
+  if (n > last) { if (looping) month = first; else pause(); }
+  else if (n < first) month = looping ? last : first;
+  else month = n;
+  showMonth();
+}
+function play() {
+  clearInterval(timer);
+  if (!looping && month === last) { month = first; showMonth(); }
+  timer = setInterval(() => step(1), Number(speed.value));
+  btnPlay.textContent = '⏸';
+}
+function pause() { clearInterval(timer); timer = null; btnPlay.textContent = '▶'; }
+const on = (id, fn) => document.getElementById(id).addEventListener('click', fn);
+speed.addEventListener('change', () => { if (timer) play(); });
+btnPlay.addEventListener('click', () => timer ? pause() : play());
+on('btnNext', () => { pause(); step(1); });
+on('btnPrev', () => { pause(); step(-1); });
+on('btnFirst', () => { pause(); month = first; showMonth(); });
+on('btnLast', () => { pause(); month = last; showMonth(); });
+on('btnLoop', e => { looping = !looping; e.currentTarget.classList.toggle('on', looping); });
+
+// ---------- legend ----------
+const legend = document.getElementById('legend');
+all.forEach(s => {
+  const item = document.createElement('div');
+  item.className = 'legend-item';
+  drawBloom(el('svg', { viewBox: '-1 -1 2 2', width: 22, height: 22 }, item), s.form, s.variant, 0, 0, 1, s.hex);
+  item.insertAdjacentHTML('beforeend', `<span>${s.name} <span class="win">${MONTHS[s.start]}–${MONTHS[s.end]}</span></span>`);
+  legend.appendChild(item);
+  s.item = item;
+});
+
+// ---------- zoom and pan ----------
+function zoom(f, cx = view.x + view.w / 2, cy = view.y + view.h / 2) {
+  const w = Math.min(100, Math.max(6, view.w / f)), q = w / view.w;
+  view = { x: cx - (cx - view.x) * q, y: cy - (cy - view.y) * q, w, h: view.h * q };
+  drawScene();
+}
+const toFeet = e => {
+  const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(svg.getScreenCTM().inverse());
+  return [p.x, p.y];
+};
+on('zoomIn', () => zoom(1.5));
+on('zoomOut', () => zoom(1 / 1.5));
+on('zoomFit', () => { view = { ...FULL }; drawScene(); });
+on('repack', () => { packAll(); drawScene(); });
+svg.addEventListener('wheel', e => { e.preventDefault(); zoom(Math.exp(-e.deltaY * .002), ...toFeet(e)); }, { passive: false });
+let grab = null;
+svg.addEventListener('pointerdown', e => { grab = toFeet(e); svg.setPointerCapture(e.pointerId); });
+svg.addEventListener('pointermove', e => {
+  if (!grab) return;
+  const [x, y] = toFeet(e);
+  view.x -= x - grab[0]; view.y -= y - grab[1];
+  svg.setAttribute('viewBox', `${view.x} ${view.y} ${view.w} ${view.h}`);
+});
+svg.addEventListener('pointerup', () => { grab = null; });
+
+packAll();
+drawScene();
+if (matchMedia('(prefers-reduced-motion: reduce)').matches) pause(); else play();
+</script>
+
+</body>
+</html>

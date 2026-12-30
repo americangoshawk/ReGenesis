@@ -1,0 +1,5 @@
+{
+  "exampla_alta": {"plant_id": "SAMPLE-1", "scientific_name": "Exampla alta", "common_names": ["Tall Example"]},
+  "exampla_minor": {"plant_id": "SAMPLE-2", "scientific_name": "Exampla minor", "common_names": ["Little Example", "Dwarf Example"]},
+  "fictaria_rosea": {"plant_id": "SAMPLE-3", "scientific_name": "Fictaria rosea", "common_names": ["Rose Fiction-flower"]}
+}
