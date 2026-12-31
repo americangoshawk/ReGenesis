@@ -83,10 +83,10 @@ posting one.
 ReGenesis was designed by Michael Degerstrom and programmed with the help of Claude, an AI assistant.
 
 ## License
-Copyright (C) 2026 Michael Degerstrom
+ReGenesis is copyright (C) 2026 Michael Degerstrom. You don't need to ask permission to use it: it is free software, and the
+license below says what you may do.
 
-ReGenesis is free software: you can use it, share it and change it under the terms of the GNU General Public License,
-version 3 (`LICENSE`). If you share a changed version, you must share its source code under the same license.
+You can use it, share it and change it under the terms of the GNU General Public License, version 3 (`LICENSE`). If you share a changed version, you must share its source code under the same license.
 It comes with no warranty.
 
 - The packaged app contains software by others, such as Qt and Python: see `THIRD-PARTY-LICENSES.txt`.
