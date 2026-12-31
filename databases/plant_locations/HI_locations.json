@@ -1,0 +1,250 @@
+{
+ "USDA-ACKO": {
+  "scientific_name": "Acacia koa",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00109": {
+  "scientific_name": "Carex echinata",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COSU2": {
+  "scientific_name": "Cordia subcordata",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYPO": {
+  "scientific_name": "Cyperus polystachyos",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DOVI": {
+  "scientific_name": "Dodonaea viscosa",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERSA11": {
+  "scientific_name": "Erythrina sandwicensis",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FRCH": {
+  "scientific_name": "Fragaria chiloensis",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GOTO": {
+  "scientific_name": "Gossypium tomentosum",
+  "native_jurisdictions": [
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HECO10": {
+  "scientific_name": "Heteropogon contortus",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HECU3": {
+  "scientific_name": "Heliotropium curassavicum",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-IPPE": {
+  "scientific_name": "Ipomoea pes-caprae",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JAOVS": {
+  "scientific_name": "Jacquemontia ovalifolia subsp. sandwicensis",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUBU": {
+  "scientific_name": "Juncus bufonius",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LYSA3": {
+  "scientific_name": "Lycium sandwicense",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MEPO5": {
+  "scientific_name": "Metrosideros polymorpha",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-OSAN": {
+  "scientific_name": "Osteomeles anthyllidifolia",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUMA5": {
+  "scientific_name": "Ruppia maritima",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SCSE6": {
+  "scientific_name": "Scaevola sericea",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00434": {
+  "scientific_name": "Schoenoplectus tabernaemontani",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SETO3": {
+  "scientific_name": "Sesbania tomentosa",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SOCH": {
+  "scientific_name": "Sophora chrysophylla",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPVI3": {
+  "scientific_name": "Sporobolus virginicus",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-THPO3": {
+  "scientific_name": "Thespesia populnea",
+  "native_jurisdictions": [
+   "HI_Hawaii",
+   "HI_Honolulu",
+   "HI_Kauai",
+   "HI_Maui"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ }
+}

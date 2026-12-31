@@ -1,0 +1,6880 @@
+{
+ "USDA-ACMIO": {
+  "scientific_name": "Achillea millefolium var. occidentalis",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACNE2": {
+  "scientific_name": "Acer negundo",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cherokee",
+   "IA_Clayton",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lee",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACSA2": {
+  "scientific_name": "Acer saccharinum",
+  "native_jurisdictions": [
+   "IA_Cass",
+   "IA_Cerro Gordo",
+   "IA_Cherokee",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACSA3": {
+  "scientific_name": "Acer saccharum",
+  "native_jurisdictions": [
+   "IA_Cherokee"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACVI": {
+  "scientific_name": "Acalypha virginica",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Montgomery",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ADPE": {
+  "scientific_name": "Adiantum pedatum",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Allamakee",
+   "IA_Appanoose",
+   "IA_Black Hawk",
+   "IA_Boone",
+   "IA_Bremer",
+   "IA_Calhoun",
+   "IA_Cass",
+   "IA_Cedar",
+   "IA_Cerro Gordo",
+   "IA_Clay",
+   "IA_Clayton",
+   "IA_Clinton",
+   "IA_Dallas",
+   "IA_Davis",
+   "IA_Decatur",
+   "IA_Delaware",
+   "IA_Dubuque",
+   "IA_Emmet",
+   "IA_Fayette",
+   "IA_Franklin",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Hancock",
+   "IA_Hardin",
+   "IA_Henry",
+   "IA_Humboldt",
+   "IA_Iowa",
+   "IA_Jackson",
+   "IA_Jasper",
+   "IA_Jefferson",
+   "IA_Johnson",
+   "IA_Jones",
+   "IA_Kossuth",
+   "IA_Lee",
+   "IA_Linn",
+   "IA_Louisa",
+   "IA_Lucas",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Marion",
+   "IA_Mitchell",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_Page",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Story",
+   "IA_Tama",
+   "IA_Taylor",
+   "IA_Van Buren",
+   "IA_Wapello",
+   "IA_Warren",
+   "IA_Washington",
+   "IA_Wayne",
+   "IA_Webster",
+   "IA_Winnebago",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AEGL": {
+  "scientific_name": "Aesculus glabra",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Mills",
+   "IA_Sioux",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00011": {
+  "scientific_name": "Agrimonia gryposepala",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Guthrie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGHY": {
+  "scientific_name": "Agrostis hyemalis",
+  "native_jurisdictions": [
+   "IA_Clay",
+   "IA_Clayton",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Iowa",
+   "IA_Kossuth",
+   "IA_Linn",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Marion",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_Story",
+   "IA_Warren",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGPA6": {
+  "scientific_name": "Agrimonia parviflora",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Decatur"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGPE": {
+  "scientific_name": "Agrostis perennans",
+  "native_jurisdictions": [
+   "IA_Boone",
+   "IA_Cass",
+   "IA_Clay",
+   "IA_Dallas",
+   "IA_Davis",
+   "IA_Decatur",
+   "IA_Guthrie",
+   "IA_Johnson",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Palo Alto",
+   "IA_Ringgold",
+   "IA_Story",
+   "IA_Warren",
+   "IA_Washington",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGSC5": {
+  "scientific_name": "Agrostis scabra",
+  "native_jurisdictions": [
+   "IA_Boone",
+   "IA_Buena Vista",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Hamilton",
+   "IA_Hancock",
+   "IA_Hardin",
+   "IA_Humboldt",
+   "IA_Kossuth",
+   "IA_Lyon",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Pocahontas",
+   "IA_Sac",
+   "IA_Story",
+   "IA_Webster",
+   "IA_Winnebago",
+   "IA_Wright"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00012": {
+  "scientific_name": "Agrimonia striata",
+  "native_jurisdictions": [
+   "IA_Guthrie",
+   "IA_Lyon",
+   "IA_Osceola",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALAE": {
+  "scientific_name": "Alopecurus aequalis",
+  "native_jurisdictions": [
+   "IA_Cass",
+   "IA_Clay",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Hardin",
+   "IA_Lyon",
+   "IA_Palo Alto",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALCA4": {
+  "scientific_name": "Alopecurus carolinianus",
+  "native_jurisdictions": [
+   "IA_Appanoose",
+   "IA_Clarke",
+   "IA_Decatur",
+   "IA_Jasper",
+   "IA_Lyon",
+   "IA_Marion",
+   "IA_Monroe",
+   "IA_Page",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Warren",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00013": {
+  "scientific_name": "Alisma subcordatum",
+  "native_jurisdictions": [
+   "IA_Cass",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Osceola",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Sioux",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AMAR3": {
+  "scientific_name": "Amelanchier arborea",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Mills",
+   "IA_Pottawattamie",
+   "IA_Washington",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00020": {
+  "scientific_name": "Amorpha canescens",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00019": {
+  "scientific_name": "Ammannia coccinea",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Pottawattamie",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AMCO2": {
+  "scientific_name": "Ampelopsis cordata",
+  "native_jurisdictions": [
+   "IA_Fremont"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AMSA": {
+  "scientific_name": "Amelanchier sanguinea",
+  "native_jurisdictions": [
+   "IA_Lyon",
+   "IA_Sioux"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00023": {
+  "scientific_name": "Andropogon gerardii",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Buena Vista",
+   "IA_Calhoun",
+   "IA_Carroll",
+   "IA_Cerro Gordo",
+   "IA_Cherokee",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Franklin",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Hancock",
+   "IA_Hardin",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Iowa",
+   "IA_Jasper",
+   "IA_Kossuth",
+   "IA_Louisa",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Marshall",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Sac",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Winnebago",
+   "IA_Woodbury",
+   "IA_Worth",
+   "IA_Wright"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ANHA": {
+  "scientific_name": "Andropogon hallii",
+  "native_jurisdictions": [
+   "IA_Muscatine"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00030": {
+  "scientific_name": "Antennaria neglecta",
+  "native_jurisdictions": [
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ANVI2": {
+  "scientific_name": "Andropogon virginicus",
+  "native_jurisdictions": [
+   "IA_Jefferson"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-APAM": {
+  "scientific_name": "Apios americana",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Palo Alto",
+   "IA_Ringgold",
+   "IA_Taylor",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00033": {
+  "scientific_name": "Apocynum cannabinum",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Iowa",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARAN7": {
+  "scientific_name": "Argentina anserina",
+  "native_jurisdictions": [
+   "IA_Harrison",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARDR": {
+  "scientific_name": "Arabis drummondii",
+  "native_jurisdictions": [
+   "IA_Fayette",
+   "IA_Johnson"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARFR4": {
+  "scientific_name": "Artemisia frigida",
+  "native_jurisdictions": [
+   "IA_Lyon"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00042": {
+  "scientific_name": "Artemisia ludoviciana",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Benton",
+   "IA_Boone",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Linn",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARNU2": {
+  "scientific_name": "Aralia nudicaulis",
+  "native_jurisdictions": [
+   "IA_Delaware",
+   "IA_Madison",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARPUL": {
+  "scientific_name": "Aristida purpurea var. longiseta",
+  "native_jurisdictions": [
+   "IA_Clay",
+   "IA_Emmet",
+   "IA_Lyon",
+   "IA_O'Brien",
+   "IA_Plymouth",
+   "IA_Sioux",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00038": {
+  "scientific_name": "Arisaema triphyllum",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Story",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ASAG2": {
+  "scientific_name": "Astragalus agrestis",
+  "native_jurisdictions": [
+   "IA_O'Brien",
+   "IA_Osceola"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00054": {
+  "scientific_name": "Astragalus canadensis",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00046": {
+  "scientific_name": "Asclepias incarnata",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Calhoun",
+   "IA_Carroll",
+   "IA_Clayton",
+   "IA_Crawford",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pocahontas",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Scott",
+   "IA_Sioux",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00048": {
+  "scientific_name": "Asclepias speciosa",
+  "native_jurisdictions": [
+   "IA_Clay",
+   "IA_Emmet",
+   "IA_Lyon",
+   "IA_Palo Alto"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ASTR": {
+  "scientific_name": "Asimina triloba",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00051": {
+  "scientific_name": "Asclepias tuberosa",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Taylor",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BARO": {
+  "scientific_name": "Bacopa rotundifolia",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Lyon"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BENI": {
+  "scientific_name": "Betula nigra",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Guthrie",
+   "IA_Ringgold"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00064": {
+  "scientific_name": "Bidens cernua",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Black Hawk",
+   "IA_Buchanan",
+   "IA_Cass",
+   "IA_Cedar",
+   "IA_Cerro Gordo",
+   "IA_Cherokee",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Clinton",
+   "IA_Decatur",
+   "IA_Delaware",
+   "IA_Des Moines",
+   "IA_Dickinson",
+   "IA_Dubuque",
+   "IA_Emmet",
+   "IA_Fayette",
+   "IA_Floyd",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Hardin",
+   "IA_Harrison",
+   "IA_Henry",
+   "IA_Iowa",
+   "IA_Jackson",
+   "IA_Jasper",
+   "IA_Johnson",
+   "IA_Jones",
+   "IA_Keokuk",
+   "IA_Lee",
+   "IA_Linn",
+   "IA_Louisa",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Mahaska",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Scott",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Van Buren",
+   "IA_Warren",
+   "IA_Washington",
+   "IA_Wayne",
+   "IA_Webster",
+   "IA_Winnebago",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00065": {
+  "scientific_name": "Bidens connata",
+  "native_jurisdictions": [
+   "IA_Clinton",
+   "IA_Decatur",
+   "IA_Des Moines",
+   "IA_Dubuque",
+   "IA_Fayette",
+   "IA_Fremont",
+   "IA_Henry",
+   "IA_Iowa",
+   "IA_Jackson",
+   "IA_Johnson",
+   "IA_Jones",
+   "IA_Keokuk",
+   "IA_Linn",
+   "IA_Louisa",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Monroe",
+   "IA_Poweshiek",
+   "IA_Scott",
+   "IA_Story",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00066": {
+  "scientific_name": "Bidens frondosa",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Boone",
+   "IA_Cerro Gordo",
+   "IA_Clay",
+   "IA_Clinton",
+   "IA_Davis",
+   "IA_Dickinson",
+   "IA_Dubuque",
+   "IA_Fayette",
+   "IA_Floyd",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Harrison",
+   "IA_Iowa",
+   "IA_Jackson",
+   "IA_Jasper",
+   "IA_Johnson",
+   "IA_Louisa",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Mahaska",
+   "IA_Marion",
+   "IA_Mills",
+   "IA_Mitchell",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Scott",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Van Buren",
+   "IA_Washington",
+   "IA_Winneshiek",
+   "IA_Woodbury",
+   "IA_Worth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BITR": {
+  "scientific_name": "Bidens tripartita",
+  "native_jurisdictions": [
+   "IA_Appanoose",
+   "IA_Boone",
+   "IA_Carroll",
+   "IA_Cedar",
+   "IA_Chickasaw",
+   "IA_Clay",
+   "IA_Clayton",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fayette",
+   "IA_Floyd",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Hardin",
+   "IA_Harrison",
+   "IA_Henry",
+   "IA_Johnson",
+   "IA_Lyon",
+   "IA_Marshall",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Polk",
+   "IA_Scott",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Van Buren",
+   "IA_Washington",
+   "IA_Wayne",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00073": {
+  "scientific_name": "Boltonia asteroides",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Clay",
+   "IA_Des Moines",
+   "IA_Harrison",
+   "IA_Poweshiek",
+   "IA_Ringgold",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00074": {
+  "scientific_name": "Bouteloua curtipendula",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Allamakee",
+   "IA_Appanoose",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Buena Vista",
+   "IA_Calhoun",
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Decatur",
+   "IA_Delaware",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Johnson",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury",
+   "IA_Wright"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00071": {
+  "scientific_name": "Boehmeria cylindrica",
+  "native_jurisdictions": [
+   "IA_Des Moines",
+   "IA_Guthrie",
+   "IA_Madison",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00075": {
+  "scientific_name": "Bouteloua gracilis",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Sioux"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BOHI2": {
+  "scientific_name": "Bouteloua hirsuta",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Calhoun",
+   "IA_Carroll",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Louisa",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Polk",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BOVI": {
+  "scientific_name": "Botrychium virginianum",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Appanoose",
+   "IA_Black Hawk",
+   "IA_Bremer",
+   "IA_Cedar",
+   "IA_Cerro Gordo",
+   "IA_Cherokee",
+   "IA_Chickasaw",
+   "IA_Clay",
+   "IA_Clayton",
+   "IA_Clinton",
+   "IA_Crawford",
+   "IA_Delaware",
+   "IA_Dickinson",
+   "IA_Dubuque",
+   "IA_Emmet",
+   "IA_Fayette",
+   "IA_Franklin",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Hardin",
+   "IA_Harrison",
+   "IA_Henry",
+   "IA_Iowa",
+   "IA_Jackson",
+   "IA_Jefferson",
+   "IA_Johnson",
+   "IA_Jones",
+   "IA_Linn",
+   "IA_Louisa",
+   "IA_Lucas",
+   "IA_Mills",
+   "IA_Mitchell",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Plymouth",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Sac",
+   "IA_Scott",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Van Buren",
+   "IA_Wayne",
+   "IA_Winnebago",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00077": {
+  "scientific_name": "Bromus ciliatus",
+  "native_jurisdictions": [
+   "IA_Cerro Gordo",
+   "IA_Chickasaw",
+   "IA_Dubuque",
+   "IA_Fayette",
+   "IA_Floyd",
+   "IA_Hardin",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Worth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00078": {
+  "scientific_name": "Bromus kalmii",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Cerro Gordo",
+   "IA_Chickasaw",
+   "IA_Clayton",
+   "IA_Clinton",
+   "IA_Dubuque",
+   "IA_Fayette",
+   "IA_Floyd",
+   "IA_Hardin",
+   "IA_Howard",
+   "IA_Johnson",
+   "IA_Jones",
+   "IA_Story",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00088": {
+  "scientific_name": "Campanulastrum americanum",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Clayton",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Mitchell",
+   "IA_Monona",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAAP2": {
+  "scientific_name": "Campanula aparinoides",
+  "native_jurisdictions": [
+   "IA_Cerro Gordo",
+   "IA_Floyd",
+   "IA_Story",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00091": {
+  "scientific_name": "Carex aquatilis",
+  "native_jurisdictions": [
+   "IA_Emmet",
+   "IA_Ida",
+   "IA_Mitchell"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00092": {
+  "scientific_name": "Carex atherodes",
+  "native_jurisdictions": [
+   "IA_Crawford",
+   "IA_Guthrie",
+   "IA_Lyon",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Pottawattamie",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00093": {
+  "scientific_name": "Carex bebbii",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_O'Brien",
+   "IA_Osceola"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00094": {
+  "scientific_name": "Carex bicknellii",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Guthrie",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00095": {
+  "scientific_name": "Carex blanda",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CABU3": {
+  "scientific_name": "Cardamine bulbosa",
+  "native_jurisdictions": [
+   "IA_Ida",
+   "IA_Iowa",
+   "IA_Johnson",
+   "IA_Madison",
+   "IA_O'Brien",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Shelby",
+   "IA_Story",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00082": {
+  "scientific_name": "Calamagrostis canadensis",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Allamakee",
+   "IA_Buena Vista",
+   "IA_Cerro Gordo",
+   "IA_Cherokee",
+   "IA_Clarke",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Humboldt",
+   "IA_Ida",
+   "IA_Kossuth",
+   "IA_Lucas",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Warren",
+   "IA_Wayne",
+   "IA_Winnebago",
+   "IA_Wright"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00099": {
+  "scientific_name": "Carex cephalophora",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Hardin",
+   "IA_Johnson",
+   "IA_Jones",
+   "IA_Madison",
+   "IA_Pottawattamie",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CACO15": {
+  "scientific_name": "Carya cordiformis",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Boone",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Taylor",
+   "IA_Van Buren",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00151": {
+  "scientific_name": "Castilleja coccinea",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Shelby"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00100": {
+  "scientific_name": "Carex comosa",
+  "native_jurisdictions": [
+   "IA_Greene"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00103": {
+  "scientific_name": "Carex cristatella",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Cerro Gordo",
+   "IA_Dickinson",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Page",
+   "IA_Ringgold",
+   "IA_Taylor",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00104": {
+  "scientific_name": "Carex crus-corvi",
+  "native_jurisdictions": [
+   "IA_Cass",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Page"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00112": {
+  "scientific_name": "Carex granularis",
+  "native_jurisdictions": [
+   "IA_Shelby"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00114": {
+  "scientific_name": "Carex grayi",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cass",
+   "IA_Clinton",
+   "IA_Iowa",
+   "IA_Johnson",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00084": {
+  "scientific_name": "Callirhoe involucrata",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Shelby"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00121": {
+  "scientific_name": "Carex lacustris",
+  "native_jurisdictions": [
+   "IA_Guthrie",
+   "IA_Monona"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CALA21": {
+  "scientific_name": "Carya laciniosa",
+  "native_jurisdictions": [
+   "IA_Decatur"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00083": {
+  "scientific_name": "Calamovilfa longifolia",
+  "native_jurisdictions": [
+   "IA_Butler",
+   "IA_Cerro Gordo",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Decatur",
+   "IA_Emmet",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00124": {
+  "scientific_name": "Carex lupulina",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Cass",
+   "IA_Guthrie",
+   "IA_Jackson",
+   "IA_Johnson",
+   "IA_Page",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00127": {
+  "scientific_name": "Carex molesta",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00130": {
+  "scientific_name": "Carex normalis",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cass",
+   "IA_Madison",
+   "IA_Pottawattamie",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAOV2": {
+  "scientific_name": "Carya ovata",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Cass",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Madison",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Taylor",
+   "IA_Washington",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00086": {
+  "scientific_name": "Caltha palustris",
+  "native_jurisdictions": [
+   "IA_Dubuque",
+   "IA_Guthrie",
+   "IA_Johnson",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAPE3": {
+  "scientific_name": "Cardamine pensylvanica",
+  "native_jurisdictions": [
+   "IA_Decatur",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAPR5": {
+  "scientific_name": "Carex praegracilis",
+  "native_jurisdictions": [
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Lyon",
+   "IA_Osceola",
+   "IA_Palo Alto"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CARA2": {
+  "scientific_name": "Campsis radicans",
+  "native_jurisdictions": [
+   "IA_Fremont"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00139": {
+  "scientific_name": "Carex scoparia",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cass",
+   "IA_Guthrie",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00087": {
+  "scientific_name": "Camassia scilloides",
+  "native_jurisdictions": [
+   "IA_Decatur"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00152": {
+  "scientific_name": "Castilleja sessiliflora",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00140": {
+  "scientific_name": "Carex sparganioides",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CASP8": {
+  "scientific_name": "Catalpa speciosa",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Montgomery",
+   "IA_Plymouth",
+   "IA_Shelby",
+   "IA_Sioux"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00143": {
+  "scientific_name": "Carex stipata",
+  "native_jurisdictions": [
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Shelby"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00144": {
+  "scientific_name": "Carex stricta",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Howard",
+   "IA_Madison",
+   "IA_Mitchell",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CASTI3": {
+  "scientific_name": "Calamagrostis stricta subsp. inexpansa",
+  "native_jurisdictions": [
+   "IA_Boone",
+   "IA_Clay",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Humboldt",
+   "IA_Kossuth",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Palo Alto",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00153": {
+  "scientific_name": "Caulophyllum thalictroides",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Guthrie",
+   "IA_Monona",
+   "IA_Plymouth",
+   "IA_Shelby",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00146": {
+  "scientific_name": "Carex tribuloides",
+  "native_jurisdictions": [
+   "IA_Cass",
+   "IA_Clay",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Mills",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00150": {
+  "scientific_name": "Carex vulpinoidea",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Cass",
+   "IA_Clinton",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00154": {
+  "scientific_name": "Ceanothus americanus",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cherokee",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Taylor",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CECA4": {
+  "scientific_name": "Cercis canadensis",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CEOC": {
+  "scientific_name": "Celtis occidentalis",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Cherokee",
+   "IA_Guthrie",
+   "IA_Lee",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Sioux",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CESC": {
+  "scientific_name": "Celastrus scandens",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Pottawattamie",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00156": {
+  "scientific_name": "Chamaecrista fasciculata",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Allamakee",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Ringgold",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00161": {
+  "scientific_name": "Cinna arundinacea",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Boone",
+   "IA_Calhoun",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Dallas",
+   "IA_Emmet",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Iowa",
+   "IA_Lucas",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Mitchell",
+   "IA_Monona",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Polk",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Story",
+   "IA_Union",
+   "IA_Warren",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00372": {
+  "scientific_name": "Cleome serrulata",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Plymouth",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00167": {
+  "scientific_name": "Clematis virginiana",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Allamakee",
+   "IA_Guthrie",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COAM3": {
+  "scientific_name": "Corylus americana",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Taylor",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COCA5": {
+  "scientific_name": "Conyza canadensis",
+  "native_jurisdictions": [
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Clinton",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Johnson",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CODR": {
+  "scientific_name": "Cornus drummondii",
+  "native_jurisdictions": [
+   "IA_Boone",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Washington",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CORA6": {
+  "scientific_name": "Cornus racemosa",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Guthrie",
+   "IA_Madison",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Tama",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COSES": {
+  "scientific_name": "Cornus sericea subsp. sericea",
+  "native_jurisdictions": [
+   "IA_Iowa",
+   "IA_Mitchell",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COTI3": {
+  "scientific_name": "Coreopsis tinctoria",
+  "native_jurisdictions": [
+   "IA_Ida",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CRCR2": {
+  "scientific_name": "Crataegus crus-galli",
+  "native_jurisdictions": [
+   "IA_Madison",
+   "IA_Page",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CUFO": {
+  "scientific_name": "Cucurbita foetidissima",
+  "native_jurisdictions": [
+   "IA_Fremont"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYAC2": {
+  "scientific_name": "Cyperus acuminatus",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYBI6": {
+  "scientific_name": "Cyperus bipartitus",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Calhoun",
+   "IA_Clay",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Kossuth",
+   "IA_Mills",
+   "IA_Palo Alto",
+   "IA_Pottawattamie",
+   "IA_Taylor",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYER2": {
+  "scientific_name": "Cyperus erythrorhizos",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Palo Alto",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYES": {
+  "scientific_name": "Cyperus esculentus",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Montgomery",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYOD": {
+  "scientific_name": "Cyperus odoratus",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Calhoun",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Sioux",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYST": {
+  "scientific_name": "Cyperus strigosus",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Jackson",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DACAC": {
+  "scientific_name": "Dalea candida var. candida",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00187": {
+  "scientific_name": "Desmanthus illinoensis",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Taylor",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DILA8": {
+  "scientific_name": "Dichanthelium latifolium",
+  "native_jurisdictions": [
+   "IA_Boone",
+   "IA_Decatur",
+   "IA_Guthrie",
+   "IA_Jasper",
+   "IA_Lucas",
+   "IA_Madison",
+   "IA_Pocahontas",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Warren",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DISP": {
+  "scientific_name": "Distichlis spicata",
+  "native_jurisdictions": [
+   "IA_Boone",
+   "IA_Ida"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00400": {
+  "scientific_name": "Dodecatheon meadia",
+  "native_jurisdictions": [
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DRCR4": {
+  "scientific_name": "Dryopteris cristata",
+  "native_jurisdictions": [
+   "IA_Clayton",
+   "IA_Johnson",
+   "IA_Muscatine"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00198": {
+  "scientific_name": "Echinacea pallida",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Black Hawk",
+   "IA_Boone",
+   "IA_Cass",
+   "IA_Fayette",
+   "IA_Guthrie",
+   "IA_Iowa",
+   "IA_Jasper",
+   "IA_Johnson",
+   "IA_Jones",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Montgomery",
+   "IA_Muscatine",
+   "IA_Page",
+   "IA_Story",
+   "IA_Union",
+   "IA_Wright"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ECPR": {
+  "scientific_name": "Eclipta prostrata",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Johnson",
+   "IA_Union",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00201": {
+  "scientific_name": "Eleocharis acicularis",
+  "native_jurisdictions": [
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00205": {
+  "scientific_name": "Elymus canadensis",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Allamakee",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Buena Vista",
+   "IA_Calhoun",
+   "IA_Carroll",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Clayton",
+   "IA_Crawford",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Ida",
+   "IA_Jasper",
+   "IA_Johnson",
+   "IA_Kossuth",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Marion",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Sac",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury",
+   "IA_Wright"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELCO2": {
+  "scientific_name": "Eleocharis compressa",
+  "native_jurisdictions": [
+   "IA_Guthrie",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Mitchell",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00204": {
+  "scientific_name": "Eleocharis palustris",
+  "native_jurisdictions": [
+   "IA_Palo Alto"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELTE": {
+  "scientific_name": "Eleocharis tenuis",
+  "native_jurisdictions": [
+   "IA_Decatur"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00210": {
+  "scientific_name": "Elymus virginicus",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Allamakee",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Carroll",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Clayton",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Jasper",
+   "IA_Johnson",
+   "IA_Kossuth",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00212": {
+  "scientific_name": "Epilobium coloratum",
+  "native_jurisdictions": [
+   "IA_Greene",
+   "IA_Sioux"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EPLE2": {
+  "scientific_name": "Epilobium leptophyllum",
+  "native_jurisdictions": [
+   "IA_Greene",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EQAR": {
+  "scientific_name": "Equisetum arvense",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Appanoose",
+   "IA_Benton",
+   "IA_Black Hawk",
+   "IA_Boone",
+   "IA_Bremer",
+   "IA_Buena Vista",
+   "IA_Calhoun",
+   "IA_Cerro Gordo",
+   "IA_Chickasaw",
+   "IA_Clay",
+   "IA_Clayton",
+   "IA_Clinton",
+   "IA_Crawford",
+   "IA_Dallas",
+   "IA_Davis",
+   "IA_Decatur",
+   "IA_Delaware",
+   "IA_Des Moines",
+   "IA_Dickinson",
+   "IA_Dubuque",
+   "IA_Emmet",
+   "IA_Fayette",
+   "IA_Floyd",
+   "IA_Greene",
+   "IA_Grundy",
+   "IA_Hamilton",
+   "IA_Hancock",
+   "IA_Hardin",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Iowa",
+   "IA_Jackson",
+   "IA_Jasper",
+   "IA_Jefferson",
+   "IA_Johnson",
+   "IA_Jones",
+   "IA_Keokuk",
+   "IA_Lee",
+   "IA_Linn",
+   "IA_Louisa",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Marion",
+   "IA_Marshall",
+   "IA_Mitchell",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Sac",
+   "IA_Scott",
+   "IA_Shelby",
+   "IA_Story",
+   "IA_Tama",
+   "IA_Union",
+   "IA_Van Buren",
+   "IA_Wapello",
+   "IA_Warren",
+   "IA_Washington",
+   "IA_Wayne",
+   "IA_Winnebago",
+   "IA_Winneshiek",
+   "IA_Worth",
+   "IA_Wright"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EQFL": {
+  "scientific_name": "Equisetum fluviatile",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Cerro Gordo",
+   "IA_Clinton",
+   "IA_Delaware",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Hamilton",
+   "IA_Hancock",
+   "IA_Palo Alto",
+   "IA_Scott",
+   "IA_Tama",
+   "IA_Webster",
+   "IA_Winnebago"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EQLA": {
+  "scientific_name": "Equisetum laevigatum",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Benton",
+   "IA_Black Hawk",
+   "IA_Boone",
+   "IA_Bremer",
+   "IA_Buchanan",
+   "IA_Calhoun",
+   "IA_Carroll",
+   "IA_Cedar",
+   "IA_Cerro Gordo",
+   "IA_Cherokee",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Clinton",
+   "IA_Crawford",
+   "IA_Dallas",
+   "IA_Davis",
+   "IA_Decatur",
+   "IA_Delaware",
+   "IA_Des Moines",
+   "IA_Dubuque",
+   "IA_Emmet",
+   "IA_Floyd",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Hardin",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Iowa",
+   "IA_Jackson",
+   "IA_Jasper",
+   "IA_Jefferson",
+   "IA_Johnson",
+   "IA_Jones",
+   "IA_Kossuth",
+   "IA_Lee",
+   "IA_Linn",
+   "IA_Louisa",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Marion",
+   "IA_Marshall",
+   "IA_Mills",
+   "IA_Mitchell",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Sac",
+   "IA_Scott",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Van Buren",
+   "IA_Warren",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Winnebago",
+   "IA_Winneshiek",
+   "IA_Woodbury",
+   "IA_Worth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00216": {
+  "scientific_name": "Eriophorum angustifolium",
+  "native_jurisdictions": [
+   "IA_Emmet"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERHY": {
+  "scientific_name": "Eragrostis hypnoides",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Allamakee",
+   "IA_Boone",
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Kossuth",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Palo Alto",
+   "IA_Polk",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Warren",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERPH": {
+  "scientific_name": "Erigeron philadelphicus",
+  "native_jurisdictions": [
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Iowa",
+   "IA_Lyon",
+   "IA_Mahaska",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00214": {
+  "scientific_name": "Eragrostis spectabilis",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Clarke",
+   "IA_Decatur",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Johnson",
+   "IA_Lucas",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_Pottawattamie",
+   "IA_Story",
+   "IA_Union",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERST3": {
+  "scientific_name": "Erigeron strigosus",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Johnson",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERTR3": {
+  "scientific_name": "Eragrostis trichodes",
+  "native_jurisdictions": [
+   "IA_Mills",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00233": {
+  "scientific_name": "Festuca subverticillata",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Allamakee",
+   "IA_Boone",
+   "IA_Calhoun",
+   "IA_Cherokee",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Clayton",
+   "IA_Crawford",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Iowa",
+   "IA_Jasper",
+   "IA_Kossuth",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Marion",
+   "IA_Mitchell",
+   "IA_Monona",
+   "IA_Monroe",
+   "IA_O'Brien",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Sac",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Washington",
+   "IA_Wayne",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FRAM2": {
+  "scientific_name": "Fraxinus americana",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Mills",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FRPE": {
+  "scientific_name": "Fraxinus pennsylvanica",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00236": {
+  "scientific_name": "Galium boreale",
+  "native_jurisdictions": [
+   "IA_Carroll",
+   "IA_Cerro Gordo",
+   "IA_Cherokee",
+   "IA_Dickinson",
+   "IA_Jefferson",
+   "IA_Mitchell",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GAOB": {
+  "scientific_name": "Galium obtusum",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GATR2": {
+  "scientific_name": "Galium trifidum",
+  "native_jurisdictions": [
+   "IA_Clayton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00237": {
+  "scientific_name": "Gentiana andrewsii",
+  "native_jurisdictions": [
+   "IA_Madison"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00244": {
+  "scientific_name": "Geum canadense",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GELA": {
+  "scientific_name": "Geum laciniatum",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cherokee",
+   "IA_Fremont",
+   "IA_Lyon",
+   "IA_Page"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GEVE": {
+  "scientific_name": "Geum vernum",
+  "native_jurisdictions": [
+   "IA_Bremer",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GLBO": {
+  "scientific_name": "Glyceria borealis",
+  "native_jurisdictions": [
+   "IA_Clay",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Hancock",
+   "IA_Palo Alto"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00249": {
+  "scientific_name": "Glycyrrhiza lepidota",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Cherokee",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00248": {
+  "scientific_name": "Glyceria striata",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Boone",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Harrison",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Marion",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Warren",
+   "IA_Wayne",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GLTR": {
+  "scientific_name": "Gleditsia triacanthos",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Cherokee",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GYDI": {
+  "scientific_name": "Gymnocladus dioicus",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Cherokee",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00251": {
+  "scientific_name": "Helenium autumnale",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Dickinson",
+   "IA_Dubuque",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Howard",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Mitchell",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HECOC8": {
+  "scientific_name": "Hesperostipa comata subsp. comata",
+  "native_jurisdictions": [
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00253": {
+  "scientific_name": "Helianthus grosseserratus",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Johnson",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Mitchell",
+   "IA_Montgomery",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00262": {
+  "scientific_name": "Heracleum maximum",
+  "native_jurisdictions": [
+   "IA_Calhoun",
+   "IA_Cherokee",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Kossuth",
+   "IA_Lyon",
+   "IA_Pocahontas",
+   "IA_Pottawattamie",
+   "IA_Sac",
+   "IA_Shelby",
+   "IA_Story",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00263": {
+  "scientific_name": "Hesperostipa spartea",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Buena Vista",
+   "IA_Calhoun",
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Cerro Gordo",
+   "IA_Cherokee",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Harrison",
+   "IA_Howard",
+   "IA_Humboldt",
+   "IA_Ida",
+   "IA_Iowa",
+   "IA_Kossuth",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Sac",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HETU": {
+  "scientific_name": "Helianthus tuberosus",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Mahaska",
+   "IA_Monona",
+   "IA_Palo Alto",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00266": {
+  "scientific_name": "Hibiscus laevis",
+  "native_jurisdictions": [
+   "IA_Clayton",
+   "IA_Fremont"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HOPU": {
+  "scientific_name": "Hordeum pusillum",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Clarke",
+   "IA_Decatur",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Muscatine",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Story",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HYAS80": {
+  "scientific_name": "Hypericum ascyron",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HYHI2": {
+  "scientific_name": "Hypoxis hirsuta",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cherokee",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Madison",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Shelby",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HYMU": {
+  "scientific_name": "Hypericum mutilum",
+  "native_jurisdictions": [
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00274": {
+  "scientific_name": "Hypericum punctatum",
+  "native_jurisdictions": [
+   "IA_Guthrie",
+   "IA_Madison",
+   "IA_Page",
+   "IA_Ringgold",
+   "IA_Taylor",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00278": {
+  "scientific_name": "Impatiens capensis",
+  "native_jurisdictions": [
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mitchell",
+   "IA_Plymouth",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00279": {
+  "scientific_name": "Impatiens pallida",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Des Moines",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Mitchell",
+   "IA_Monona",
+   "IA_Plymouth",
+   "IA_Shelby",
+   "IA_Story",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00281": {
+  "scientific_name": "Iris virginica",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Guthrie",
+   "IA_Montgomery",
+   "IA_Page",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUAC": {
+  "scientific_name": "Juncus acuminatus",
+  "native_jurisdictions": [
+   "IA_Harrison",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUBU": {
+  "scientific_name": "Juncus bufonius",
+  "native_jurisdictions": [
+   "IA_Harrison"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUCI": {
+  "scientific_name": "Juglans cinerea",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00288": {
+  "scientific_name": "Juncus interior",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Taylor",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUNI": {
+  "scientific_name": "Juglans nigra",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00289": {
+  "scientific_name": "Juncus nodosus",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00290": {
+  "scientific_name": "Juncus tenuis",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Montgomery",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00291": {
+  "scientific_name": "Juncus torreyi",
+  "native_jurisdictions": [
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUVI": {
+  "scientific_name": "Juniperus virginiana",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Fremont",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Ringgold"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00292": {
+  "scientific_name": "Koeleria macrantha",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Buena Vista",
+   "IA_Calhoun",
+   "IA_Carroll",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Kossuth",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pocahontas",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00298": {
+  "scientific_name": "Lespedeza capitata",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Carroll",
+   "IA_Cherokee",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Howard",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Ringgold",
+   "IA_Sioux",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LEFUF": {
+  "scientific_name": "Leptochloa fusca subsp. fascicularis",
+  "native_jurisdictions": [
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Decatur",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Palo Alto",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Story",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00297": {
+  "scientific_name": "Leersia oryzoides",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Boone",
+   "IA_Calhoun",
+   "IA_Cass",
+   "IA_Clay",
+   "IA_Davis",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Jasper",
+   "IA_Kossuth",
+   "IA_Lyon",
+   "IA_O'Brien",
+   "IA_Palo Alto",
+   "IA_Polk",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LETR": {
+  "scientific_name": "Lemna trisulca",
+  "native_jurisdictions": [
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Pottawattamie",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LEVI2": {
+  "scientific_name": "Leersia virginica",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Dallas",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Kossuth",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Marion",
+   "IA_Mitchell",
+   "IA_Monona",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Sac",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Warren",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00303": {
+  "scientific_name": "Liatris punctata",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00304": {
+  "scientific_name": "Liatris pycnostachya",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Dallas",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fayette",
+   "IA_Hamilton",
+   "IA_Hardin",
+   "IA_Johnson",
+   "IA_Linn",
+   "IA_Mahaska",
+   "IA_Muscatine",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Taylor",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00311": {
+  "scientific_name": "Lobelia cardinalis",
+  "native_jurisdictions": [
+   "IA_Clayton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LOSE": {
+  "scientific_name": "Lonicera sempervirens",
+  "native_jurisdictions": [
+   "IA_Adair"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00317": {
+  "scientific_name": "Lycopus americanus",
+  "native_jurisdictions": [
+   "IA_Carroll",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00318": {
+  "scientific_name": "Lycopus asper",
+  "native_jurisdictions": [
+   "IA_Carroll",
+   "IA_Dickinson",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Osceola",
+   "IA_Pottawattamie",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LYTH2": {
+  "scientific_name": "Lysimachia thyrsiflora",
+  "native_jurisdictions": [
+   "IA_Guthrie",
+   "IA_Osceola"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MAIO": {
+  "scientific_name": "Malus ioensis",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Guthrie",
+   "IA_Madison",
+   "IA_Montgomery",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MEDE2": {
+  "scientific_name": "Mentzelia decapetala",
+  "native_jurisdictions": [
+   "IA_Harrison",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MIAL2": {
+  "scientific_name": "Mimulus alatus",
+  "native_jurisdictions": [
+   "IA_Decatur"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00332": {
+  "scientific_name": "Monarda fistulosa",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Black Hawk",
+   "IA_Cherokee",
+   "IA_Clayton",
+   "IA_Crawford",
+   "IA_Des Moines",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MORU2": {
+  "scientific_name": "Morus rubra",
+  "native_jurisdictions": [
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Hamilton",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Pottawattamie",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUAS": {
+  "scientific_name": "Muhlenbergia asperifolia",
+  "native_jurisdictions": [
+   "IA_Boone",
+   "IA_Clay",
+   "IA_Dickinson",
+   "IA_Monona",
+   "IA_Story",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUCU3": {
+  "scientific_name": "Muhlenbergia cuspidata",
+  "native_jurisdictions": [
+   "IA_Buena Vista",
+   "IA_Carroll",
+   "IA_Cerro Gordo",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Jasper",
+   "IA_Kossuth",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Webster",
+   "IA_Winnebago",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUFR2": {
+  "scientific_name": "Muhlenbergia frondosa",
+  "native_jurisdictions": [
+   "IA_Boone",
+   "IA_Buena Vista",
+   "IA_Carroll",
+   "IA_Clay",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Page",
+   "IA_Polk",
+   "IA_Ringgold",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Warren",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00334": {
+  "scientific_name": "Muhlenbergia mexicana",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Boone",
+   "IA_Cerro Gordo",
+   "IA_Cherokee",
+   "IA_Chickasaw",
+   "IA_Clay",
+   "IA_Dallas",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Hamilton",
+   "IA_Hardin",
+   "IA_Jasper",
+   "IA_Johnson",
+   "IA_Palo Alto",
+   "IA_Polk",
+   "IA_Story",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Winnebago",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00335": {
+  "scientific_name": "Muhlenbergia racemosa",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Calhoun",
+   "IA_Cerro Gordo",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Harrison",
+   "IA_Howard",
+   "IA_Humboldt",
+   "IA_Ida",
+   "IA_Kossuth",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Marion",
+   "IA_Mitchell",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Sac",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Winnebago",
+   "IA_Winneshiek",
+   "IA_Woodbury",
+   "IA_Worth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUSC": {
+  "scientific_name": "Muhlenbergia schreberi",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Decatur",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Hardin",
+   "IA_Harrison",
+   "IA_Jasper",
+   "IA_Lucas",
+   "IA_Madison",
+   "IA_Monroe",
+   "IA_Montgomery",
+   "IA_Page",
+   "IA_Polk",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Story",
+   "IA_Warren",
+   "IA_Washington",
+   "IA_Wayne",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUSY": {
+  "scientific_name": "Muhlenbergia sylvatica",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Clayton",
+   "IA_Johnson",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MYMI2": {
+  "scientific_name": "Myosurus minimus",
+  "native_jurisdictions": [
+   "IA_Page"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-NAFL": {
+  "scientific_name": "Najas flexilis",
+  "native_jurisdictions": [
+   "IA_Lyon",
+   "IA_Osceola"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-NAGU": {
+  "scientific_name": "Najas guadalupensis",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Pottawattamie",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00337": {
+  "scientific_name": "Nassella viridula",
+  "native_jurisdictions": [
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Hamilton",
+   "IA_Harrison",
+   "IA_Kossuth",
+   "IA_Lyon",
+   "IA_Polk",
+   "IA_Sac",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Webster",
+   "IA_Wright"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00338": {
+  "scientific_name": "Nelumbo lutea",
+  "native_jurisdictions": [
+   "IA_Clay",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Pottawattamie",
+   "IA_Taylor",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00339": {
+  "scientific_name": "Oenothera biennis",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Ringgold",
+   "IA_Sioux",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00347": {
+  "scientific_name": "Oligoneuron rigidum var. rigidum",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Mills",
+   "IA_Montgomery",
+   "IA_Page",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-OSVI": {
+  "scientific_name": "Ostrya virginiana",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Union",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00356": {
+  "scientific_name": "Oxytropis lambertii",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PADI": {
+  "scientific_name": "Panicum dichotomiflorum",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Calhoun",
+   "IA_Carroll",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Kossuth",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_Palo Alto",
+   "IA_Polk",
+   "IA_Ringgold",
+   "IA_Sac",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Warren",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Woodbury",
+   "IA_Wright"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PAQU2": {
+  "scientific_name": "Parthenocissus quinquefolia",
+  "native_jurisdictions": [
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PASM": {
+  "scientific_name": "Pascopyrum smithii",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Boone",
+   "IA_Buena Vista",
+   "IA_Calhoun",
+   "IA_Cass",
+   "IA_Cerro Gordo",
+   "IA_Cherokee",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Clayton",
+   "IA_Crawford",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Ida",
+   "IA_Iowa",
+   "IA_Kossuth",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Marion",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Sac",
+   "IA_Sioux",
+   "IA_Union",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00359": {
+  "scientific_name": "Panicum virgatum",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Buena Vista",
+   "IA_Calhoun",
+   "IA_Carroll",
+   "IA_Cherokee",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Ida",
+   "IA_Jasper",
+   "IA_Kossuth",
+   "IA_Louisa",
+   "IA_Lyon",
+   "IA_Mahaska",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Sac",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Wayne",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00362": {
+  "scientific_name": "Pedicularis canadensis",
+  "native_jurisdictions": [
+   "IA_Boone",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Osceola",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PEDI": {
+  "scientific_name": "Penstemon digitalis",
+  "native_jurisdictions": [
+   "IA_Guthrie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00371": {
+  "scientific_name": "Penthorum sedoides",
+  "native_jurisdictions": [
+   "IA_Cass",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHAM4": {
+  "scientific_name": "Phytolacca americana",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Page"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHAR3": {
+  "scientific_name": "Phalaris arundinacea",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Allamakee",
+   "IA_Boone",
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Henry",
+   "IA_Humboldt",
+   "IA_Ida",
+   "IA_Kossuth",
+   "IA_Marion",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHAU7": {
+  "scientific_name": "Phragmites australis",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Buena Vista",
+   "IA_Clay",
+   "IA_Dallas",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fayette",
+   "IA_Greene",
+   "IA_Hamilton",
+   "IA_Hancock",
+   "IA_Jasper",
+   "IA_Kossuth",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Sac",
+   "IA_Story",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Winnebago",
+   "IA_Woodbury",
+   "IA_Wright"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00379": {
+  "scientific_name": "Phlox divaricata",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Pottawattamie",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHOP": {
+  "scientific_name": "Physocarpus opulifolius",
+  "native_jurisdictions": [
+   "IA_Madison",
+   "IA_Ringgold"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PLOC": {
+  "scientific_name": "Platanus occidentalis",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PLPA2": {
+  "scientific_name": "Plantago patagonica",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Pottawattamie",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00373": {
+  "scientific_name": "Polygonum amphibium",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Clay",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Story",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00195": {
+  "scientific_name": "Potentilla arguta",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Ringgold",
+   "IA_Shelby"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POBA2": {
+  "scientific_name": "Populus balsamifera",
+  "native_jurisdictions": [
+   "IA_Osceola"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00394": {
+  "scientific_name": "Pontederia cordata",
+  "native_jurisdictions": [
+   "IA_Ringgold"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PODE3": {
+  "scientific_name": "Populus deltoides",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Plymouth",
+   "IA_Sioux",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PODEM": {
+  "scientific_name": "Populus deltoides subsp. monilifera",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_O'Brien"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00386": {
+  "scientific_name": "Poa palustris",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Hamilton",
+   "IA_Hancock",
+   "IA_Humboldt",
+   "IA_Kossuth",
+   "IA_Lyon",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Winnebago",
+   "IA_Woodbury",
+   "IA_Wright"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00374": {
+  "scientific_name": "Polygonum pensylvanicum",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POPR": {
+  "scientific_name": "Poa pratensis",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Boone",
+   "IA_Buena Vista",
+   "IA_Calhoun",
+   "IA_Carroll",
+   "IA_Cedar",
+   "IA_Cerro Gordo",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Kossuth",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Sac",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Union",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POSY": {
+  "scientific_name": "Poa sylvestris",
+  "native_jurisdictions": [
+   "IA_Butler",
+   "IA_Mahaska",
+   "IA_Marion",
+   "IA_Montgomery",
+   "IA_Polk",
+   "IA_Scott",
+   "IA_Story",
+   "IA_Warren"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POTR5": {
+  "scientific_name": "Populus tremuloides",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Fremont",
+   "IA_Mills",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Union",
+   "IA_Wapello",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRPE2": {
+  "scientific_name": "Prunus pensylvanica",
+  "native_jurisdictions": [
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRPU3": {
+  "scientific_name": "Prunus pumila",
+  "native_jurisdictions": [
+   "IA_Lyon"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRPUB": {
+  "scientific_name": "Prunus pumila var. besseyi",
+  "native_jurisdictions": [
+   "IA_Lyon"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRSE2": {
+  "scientific_name": "Prunus serotina",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Jasper",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Montgomery",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRVI": {
+  "scientific_name": "Prunus virginiana",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRVU": {
+  "scientific_name": "Prunella vulgaris",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Guthrie",
+   "IA_Lyon",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Taylor",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUAL": {
+  "scientific_name": "Quercus alba",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Allamakee",
+   "IA_Cass",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Johnson",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Ringgold",
+   "IA_Story",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUIM": {
+  "scientific_name": "Quercus imbricaria",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Johnson",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Van Buren",
+   "IA_Wapello"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUMA2": {
+  "scientific_name": "Quercus macrocarpa",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Audubon",
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Iowa",
+   "IA_Johnson",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Sac",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUMA3": {
+  "scientific_name": "Quercus marilandica",
+  "native_jurisdictions": [
+   "IA_Appanoose",
+   "IA_Decatur",
+   "IA_Lee",
+   "IA_Wapello"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUMU": {
+  "scientific_name": "Quercus muehlenbergii",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Allamakee",
+   "IA_Clayton",
+   "IA_Fremont",
+   "IA_Johnson",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Montgomery",
+   "IA_Ringgold",
+   "IA_Union",
+   "IA_Warren"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUPA2": {
+  "scientific_name": "Quercus palustris",
+  "native_jurisdictions": [
+   "IA_Decatur",
+   "IA_Johnson"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QURU": {
+  "scientific_name": "Quercus rubra",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Appanoose",
+   "IA_Cerro Gordo",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Floyd",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Hancock",
+   "IA_Iowa",
+   "IA_Jasper",
+   "IA_Mahaska",
+   "IA_Mills",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Winnebago",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUVE": {
+  "scientific_name": "Quercus velutina",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Allamakee",
+   "IA_Appanoose",
+   "IA_Davis",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Iowa",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Mills",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RAAB": {
+  "scientific_name": "Ranunculus abortivus",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Union",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00409": {
+  "scientific_name": "Ratibida columnifera",
+  "native_jurisdictions": [
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Ida",
+   "IA_Linn",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RACY": {
+  "scientific_name": "Ranunculus cymbalaria",
+  "native_jurisdictions": [
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00406": {
+  "scientific_name": "Ranunculus pensylvanicus",
+  "native_jurisdictions": [
+   "IA_Carroll",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Osceola"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00410": {
+  "scientific_name": "Ratibida pinnata",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Black Hawk",
+   "IA_Buena Vista",
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Cedar",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Clayton",
+   "IA_Crawford",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Harrison",
+   "IA_Iowa",
+   "IA_Johnson",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Ringgold",
+   "IA_Sac",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00408": {
+  "scientific_name": "Ranunculus sceleratus",
+  "native_jurisdictions": [
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RHGL": {
+  "scientific_name": "Rhus glabra",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RIAU": {
+  "scientific_name": "Ribes aureum",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ROAC": {
+  "scientific_name": "Rosa acicularis",
+  "native_jurisdictions": [
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00414": {
+  "scientific_name": "Rosa carolina",
+  "native_jurisdictions": [
+   "IA_Monona"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ROSE": {
+  "scientific_name": "Rorippa sessiliflora",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Allamakee",
+   "IA_Benton",
+   "IA_Decatur",
+   "IA_Fremont",
+   "IA_Jefferson",
+   "IA_Johnson",
+   "IA_Madison",
+   "IA_Marion",
+   "IA_Muscatine",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Scott",
+   "IA_Tama",
+   "IA_Wayne",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ROSE2": {
+  "scientific_name": "Rosa setigera",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ROSI2": {
+  "scientific_name": "Rorippa sinuata",
+  "native_jurisdictions": [
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Marion",
+   "IA_Monona",
+   "IA_Page",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ROWO": {
+  "scientific_name": "Rosa woodsii",
+  "native_jurisdictions": [
+   "IA_Madison",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUAL": {
+  "scientific_name": "Rubus allegheniensis",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Pottawattamie",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00417": {
+  "scientific_name": "Rudbeckia hirta",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Clayton",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Iowa",
+   "IA_Lyon",
+   "IA_Mahaska",
+   "IA_Mitchell",
+   "IA_Montgomery",
+   "IA_Muscatine",
+   "IA_Palo Alto",
+   "IA_Ringgold",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00421": {
+  "scientific_name": "Ruellia humilis",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Fremont",
+   "IA_Johnson",
+   "IA_Madison",
+   "IA_Page",
+   "IA_Ringgold",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Van Buren",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUID": {
+  "scientific_name": "Rubus idaeus",
+  "native_jurisdictions": [
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Mills",
+   "IA_Pottawattamie",
+   "IA_Tama",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUIDS2": {
+  "scientific_name": "Rubus idaeus subsp. strigosus",
+  "native_jurisdictions": [
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Mills",
+   "IA_Pottawattamie",
+   "IA_Tama",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00418": {
+  "scientific_name": "Rudbeckia laciniata",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Muscatine",
+   "IA_Ringgold",
+   "IA_Sioux",
+   "IA_Washington",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUOC": {
+  "scientific_name": "Rubus occidentalis",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUST2": {
+  "scientific_name": "Ruellia strepens",
+  "native_jurisdictions": [
+   "IA_Decatur"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAAM2": {
+  "scientific_name": "Salix amygdaloides",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Marion",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00425": {
+  "scientific_name": "Sagittaria cuneata",
+  "native_jurisdictions": [
+   "IA_Clay",
+   "IA_Dickinson",
+   "IA_Lyon",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SADI": {
+  "scientific_name": "Salix discolor",
+  "native_jurisdictions": [
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Plymouth",
+   "IA_Shelby",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAER": {
+  "scientific_name": "Salix eriocephala",
+  "native_jurisdictions": [
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAHU2": {
+  "scientific_name": "Salix humilis",
+  "native_jurisdictions": [
+   "IA_Clarke",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAIN3": {
+  "scientific_name": "Salix interior",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Clayton",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00426": {
+  "scientific_name": "Sagittaria latifolia",
+  "native_jurisdictions": [
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SANI": {
+  "scientific_name": "Salix nigra",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cass",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SANIC4": {
+  "scientific_name": "Sambucus nigra subsp. canadensis",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Carroll",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Union",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SARAR3": {
+  "scientific_name": "Sambucus racemosa var. racemosa",
+  "native_jurisdictions": [
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00432": {
+  "scientific_name": "Schoenoplectus acutus var. acutus",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00435": {
+  "scientific_name": "Scirpus atrovirens",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Howard",
+   "IA_Ida",
+   "IA_Johnson",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00436": {
+  "scientific_name": "Scirpus cyperinus",
+  "native_jurisdictions": [
+   "IA_Cass",
+   "IA_Page"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00439": {
+  "scientific_name": "Scolochloa festucacea",
+  "native_jurisdictions": [
+   "IA_Clay",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Palo Alto"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SCHE5": {
+  "scientific_name": "Schoenoplectus heterochaetus",
+  "native_jurisdictions": [
+   "IA_Cass"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00437": {
+  "scientific_name": "Scirpus microcarpus",
+  "native_jurisdictions": [
+   "IA_Howard",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SCPA8": {
+  "scientific_name": "Scirpus pallidus",
+  "native_jurisdictions": [
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Plymouth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00438": {
+  "scientific_name": "Scirpus pendulus",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Hancock",
+   "IA_Madison",
+   "IA_Union",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00431": {
+  "scientific_name": "Schizachyrium scoparium",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Calhoun",
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Chickasaw",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Hancock",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Kossuth",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Marshall",
+   "IA_Mills",
+   "IA_Mitchell",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Sac",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Winnebago",
+   "IA_Winneshiek",
+   "IA_Woodbury",
+   "IA_Wright"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00434": {
+  "scientific_name": "Schoenoplectus tabernaemontani",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SEIN2": {
+  "scientific_name": "Senecio integerrimus",
+  "native_jurisdictions": [
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Plymouth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00446": {
+  "scientific_name": "Senna marilandica",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Page",
+   "IA_Ringgold",
+   "IA_Taylor",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SHAR": {
+  "scientific_name": "Shepherdia argentea",
+  "native_jurisdictions": [
+   "IA_Plymouth",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00457": {
+  "scientific_name": "Sisyrinchium angustifolium",
+  "native_jurisdictions": [
+   "IA_Decatur",
+   "IA_Madison",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00454": {
+  "scientific_name": "Silphium perfoliatum",
+  "native_jurisdictions": [
+   "IA_Cass",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Johnson",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_O'Brien",
+   "IA_Plymouth",
+   "IA_Taylor",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SOCA6": {
+  "scientific_name": "Solidago canadensis",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Mahaska",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Washington",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00462": {
+  "scientific_name": "Solidago flexicaulis",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00463": {
+  "scientific_name": "Solidago gigantea",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Cherokee",
+   "IA_Clinton",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00466": {
+  "scientific_name": "Solidago nemoralis",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Cherokee",
+   "IA_Davis",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_O'Brien",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00473": {
+  "scientific_name": "Sorghastrum nutans",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Appanoose",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Calhoun",
+   "IA_Carroll",
+   "IA_Cerro Gordo",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Ida",
+   "IA_Jasper",
+   "IA_Kossuth",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Sac",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Wayne",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPAL2": {
+  "scientific_name": "Spiraea alba",
+  "native_jurisdictions": [
+   "IA_Ringgold",
+   "IA_Taylor",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPCO": {
+  "scientific_name": "Sphaeralcea coccinea",
+  "native_jurisdictions": [
+   "IA_Harrison",
+   "IA_Plymouth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00479": {
+  "scientific_name": "Sporobolus compositus var. compositus",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Allamakee",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Carroll",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Humboldt",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Plymouth",
+   "IA_Sac",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00480": {
+  "scientific_name": "Sporobolus cryptandrus",
+  "native_jurisdictions": [
+   "IA_Allamakee",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Jasper",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_Plymouth",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Wapello",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00476": {
+  "scientific_name": "Sparganium eurycarpum",
+  "native_jurisdictions": [
+   "IA_Carroll",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Ringgold"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00481": {
+  "scientific_name": "Sporobolus heterolepis",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Carroll",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Clayton",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Humboldt",
+   "IA_Kossuth",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Sac",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Union",
+   "IA_Warren",
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00478": {
+  "scientific_name": "Sphenopholis obtusata",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Buena Vista",
+   "IA_Carroll",
+   "IA_Clarke",
+   "IA_Clay",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Johnson",
+   "IA_Kossuth",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Palo Alto",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Warren",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00477": {
+  "scientific_name": "Spartina pectinata",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Buena Vista",
+   "IA_Carroll",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Dallas",
+   "IA_Decatur",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Hancock",
+   "IA_Harrison",
+   "IA_Jasper",
+   "IA_Kossuth",
+   "IA_Lucas",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Palo Alto",
+   "IA_Pocahontas",
+   "IA_Polk",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Story",
+   "IA_Union",
+   "IA_Webster",
+   "IA_Woodbury",
+   "IA_Wright"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPRO": {
+  "scientific_name": "Spiranthes romanzoffiana",
+  "native_jurisdictions": [
+   "IA_Emmet"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00483": {
+  "scientific_name": "Stachys tenuifolia",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Pottawattamie",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00486": {
+  "scientific_name": "Symphyotrichum cordifolium",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Montgomery",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Taylor",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYLAL3": {
+  "scientific_name": "Symphyotrichum laeve var. laeve",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Poweshiek",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00492": {
+  "scientific_name": "Symphyotrichum lateriflorum var. lateriflorum",
+  "native_jurisdictions": [
+   "IA_Montgomery",
+   "IA_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYOC": {
+  "scientific_name": "Symphoricarpos occidentalis",
+  "native_jurisdictions": [
+   "IA_Carroll",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Muscatine",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Webster",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYOR": {
+  "scientific_name": "Symphoricarpos orbiculatus",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Audubon",
+   "IA_Cass",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Montgomery",
+   "IA_Page",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Shelby",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Washington",
+   "IA_Wayne",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYPIP3": {
+  "scientific_name": "Symphyotrichum pilosum var. pilosum",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Dubuque",
+   "IA_Guthrie",
+   "IA_Johnson",
+   "IA_Madison",
+   "IA_Mahaska",
+   "IA_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYPUP": {
+  "scientific_name": "Symphyotrichum puniceum var. puniceum",
+  "native_jurisdictions": [
+   "IA_Harrison",
+   "IA_Madison"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00507": {
+  "scientific_name": "Teucrium canadense",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Crawford",
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Iowa",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Osceola",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Taylor",
+   "IA_Washington",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TIAM": {
+  "scientific_name": "Tilia americana",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TRDA3": {
+  "scientific_name": "Tripsacum dactyloides",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Appanoose",
+   "IA_Clarke",
+   "IA_Decatur",
+   "IA_Lucas",
+   "IA_Madison",
+   "IA_Monroe",
+   "IA_Muscatine",
+   "IA_Ringgold"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00518": {
+  "scientific_name": "Tridens flavus",
+  "native_jurisdictions": [
+   "IA_Decatur",
+   "IA_Fremont",
+   "IA_Story",
+   "IA_Taylor",
+   "IA_Wayne"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TYAN": {
+  "scientific_name": "Typha angustifolia",
+  "native_jurisdictions": [
+   "IA_Clay",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TYLA": {
+  "scientific_name": "Typha latifolia",
+  "native_jurisdictions": [
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Webster",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ULAM": {
+  "scientific_name": "Ulmus americana",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Pottawattamie",
+   "IA_Sioux",
+   "IA_Winneshiek",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ULRU": {
+  "scientific_name": "Ulmus rubra",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Cass",
+   "IA_Cherokee",
+   "IA_Clay",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Guthrie",
+   "IA_Harrison",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Page",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Ringgold",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ULTH": {
+  "scientific_name": "Ulmus thomasii",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Harrison",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-UTMI": {
+  "scientific_name": "Utricularia minor",
+  "native_jurisdictions": [
+   "IA_Dickinson"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VAAM3": {
+  "scientific_name": "Vallisneria americana",
+  "native_jurisdictions": [
+   "IA_Clay",
+   "IA_Dickinson"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VEAM2": {
+  "scientific_name": "Veronica americana",
+  "native_jurisdictions": [
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VEMI2": {
+  "scientific_name": "Vernonia missurica",
+  "native_jurisdictions": [
+   "IA_Crawford"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIAM": {
+  "scientific_name": "Vicia americana",
+  "native_jurisdictions": [
+   "IA_Dickinson",
+   "IA_Fremont",
+   "IA_Greene",
+   "IA_Guthrie",
+   "IA_Hamilton",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VICI2": {
+  "scientific_name": "Vitis cinerea",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Page"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VILE": {
+  "scientific_name": "Viburnum lentago",
+  "native_jurisdictions": [
+   "IA_Adams",
+   "IA_Dickinson",
+   "IA_Guthrie",
+   "IA_Howard",
+   "IA_Johnson",
+   "IA_Lyon",
+   "IA_Osceola",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Taylor",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIOPA2": {
+  "scientific_name": "Viburnum opulus var. americanum",
+  "native_jurisdictions": [
+   "IA_Webster",
+   "IA_Winneshiek"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIPR": {
+  "scientific_name": "Viburnum prunifolium",
+  "native_jurisdictions": [
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIRA": {
+  "scientific_name": "Viburnum rafinesqueanum",
+  "native_jurisdictions": [
+   "IA_Cherokee",
+   "IA_Guthrie",
+   "IA_Madison",
+   "IA_Ringgold"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIRI": {
+  "scientific_name": "Vitis riparia",
+  "native_jurisdictions": [
+   "IA_Audubon",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Fremont",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Madison",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Story",
+   "IA_Taylor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00540": {
+  "scientific_name": "Viola sororia",
+  "native_jurisdictions": [
+   "IA_Adair",
+   "IA_Audubon",
+   "IA_Boone",
+   "IA_Cherokee",
+   "IA_Crawford",
+   "IA_Harrison",
+   "IA_Ida",
+   "IA_Lyon",
+   "IA_Monona",
+   "IA_O'Brien",
+   "IA_Osceola",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Shelby",
+   "IA_Sioux",
+   "IA_Taylor",
+   "IA_Union",
+   "IA_Webster"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIVU": {
+  "scientific_name": "Vitis vulpina",
+  "native_jurisdictions": [
+   "IA_Plymouth",
+   "IA_Pottawattamie"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-YUGL": {
+  "scientific_name": "Yucca glauca",
+  "native_jurisdictions": [
+   "IA_Fremont",
+   "IA_Mills",
+   "IA_Monona",
+   "IA_Plymouth",
+   "IA_Pottawattamie",
+   "IA_Woodbury"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ZIAQ": {
+  "scientific_name": "Zizania aquatica",
+  "native_jurisdictions": [
+   "IA_Cerro Gordo",
+   "IA_Clay",
+   "IA_Dickinson",
+   "IA_Emmet",
+   "IA_Hamilton",
+   "IA_Hancock",
+   "IA_Hardin",
+   "IA_Linn",
+   "IA_Lyon",
+   "IA_Palo Alto",
+   "IA_Story"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ }
+}

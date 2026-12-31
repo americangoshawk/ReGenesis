@@ -4,13 +4,15 @@ build_open_database.py
 ----------------------
 Builds a plant database from open sources only, for a public release:
   USDA PLANTS   growing info and county records. Free for any use; asks to be cited.
+  PhenoVision   the months of bloom, from dated photos of plants in flower. CC BY.
   Kew's WCVP    accepted names, families and the states where a plant is native. CC BY.
   US Census     counties, their neighbors and outlines (made by the scripts in jurisdictions/).
 If databases/plant_properties.json exists, a plant that is also in it keeps its plant_id, so that projects can move
 between the two databases.
 
-Reads   databases/OpenStarter/sources/usda_plant_traits.tar.gz    from https://zenodo.org/records/20646743
-        databases/OpenStarter/sources/usda_counties.json.gz       from fetch_usda_counties.py
+Reads   databases/OpenStarter/sources/usda_counties.json.gz    from fetch_usda_counties.py
+        databases/OpenStarter/sources/usda_growing.json.gz     from fetch_usda_growing.py
+        databases/OpenStarter/sources/bloom_counts.json.gz     from fetch_bloom_months.py
 Writes  the rest of databases/OpenStarter/
 
 Usage:
@@ -23,7 +25,6 @@ import gzip
 import json
 import re
 import shutil
-import tarfile
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -32,19 +33,14 @@ OUT = DATABASES / "OpenStarter"
 SOURCES = OUT / "sources"
 WCVP = DATABASES / "POWO_wcvp"
 MAIN = DATABASES / "plant_properties.json"
-USDA_DATE, WCVP_DATE = "2026-06", "2026-01"
+USDA_DATE, WCVP_DATE, BLOOM_DATE = "2026-12", "2026-01", "2025-04"
 
-TERMS = {"TO_0000207": "height", "ShadeTolerance": "shade", "MoistureUse": "use", "BloomPeriod": "bloom",
-         "TO_0000276": "drought", "AnaerobicSoilTolerance": "wet", "TO_0000537": "color", "PlantHabit": "habit",
-         "TO_0002725": "life", "SoilRequirements": "soil"}
-LEVELS = {"PATO_0002393": "high", "PATO_0000461": "medium", "PATO_0002394": "low", "260413007": "none"}
-COLORS = {"PATO_0000324": "Yellow", "PATO_0000323": "White", "PATO_0000320": "Green", "PATO_0000951": "Purple",
-          "PATO_0000322": "Red", "PATO_0000318": "Blue", "PATO_0000953": "Orange"}       # brown is left out
-SEASONS = {"Thesaurus.owl#C94730": ("December", "February"), "lateWinter": ("February", "March"),
-           "earlySpring": ("March", "April"), "midSpring": ("April", "May"), "lateSpring": ("May", "June"),
-           "Thesaurus.owl#C94731": ("April", "June"), "earlySummer": ("June", "July"), "midSummer": ("July", "July"),
-           "Thesaurus.owl#C94732": ("June", "August"), "lateSummer": ("August", "September"),
-           "Thesaurus.owl#C94733": ("September", "October")}
+COLORS = {"Yellow", "White", "Green", "Purple", "Red", "Blue", "Orange"}       # brown is left out
+# USDA's service gives shade tolerance the wrong way round, so this turns it back. read_traits() checks that it is still so.
+SHADE = {"High": "low", "Medium": "medium", "Low": "high"}
+KNOWN_SHADE = {"ACSA3": "high", "TSCA": "high", "SCSC": "low", "BOCU": "low"}      # sugar maple, hemlock, and two prairie grasses
+MONTHS = ("January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December")
+ENOUGH, IN_BLOOM = 10, .2       # observations needed to tell the months, and the part of the best month's that counts as in bloom
 MOISTURE = ("Dry", "Medium-Dry", "Medium", "Medium-Wet", "Wet")
 SPREADS = {"flower": (.55, 1, 3), "grass": (.65, 1, 3), "shrub": (.8, 2, 12), "tree": (.5, 8, 40)}   # part of height, least, most
 
@@ -100,20 +96,18 @@ def plain_name(text):
 
 
 def read_traits():
-    """USDA symbol -> name and growing info, for plants that have sun, moisture, height and bloom time."""
-    with tarfile.open(SOURCES / "usda_plant_traits.tar.gz") as tar:
-        def rows(name):
-            file = tar.extractfile(f"./{name}")
-            next(file)
-            return (line.decode("utf-8", "replace").rstrip("\n").split("\t") for line in file)
-        names = {r[0]: plain_name(r[2]) for r in rows("taxon.tab")}
-        plant_of = {r[0]: r[1] for r in rows("occurrence_specific.tab")}
-        info = defaultdict(lambda: defaultdict(list))
-        for r in rows("measurement_or_fact_specific.tab"):
-            if len(r) > 6 and (field := TERMS.get(r[5].rsplit("/", 1)[-1])):
-                info[plant_of.get(r[1])][field].append(r[6].rsplit("/", 1)[-1])
-    return {s: {"name": names[s], **f} for s, f in info.items()
-            if names.get(s) and f.get("height") and f.get("shade") and f.get("bloom") and (f.get("drought") or f.get("use"))}
+    """USDA symbol -> name and growing info, for plants that have sun, moisture and height."""
+    with gzip.open(SOURCES / "usda_growing.json.gz", "rt", encoding="utf-8") as f:
+        found = json.load(f)
+    if any(SHADE[found[s]["Shade Tolerance"]] != shade for s, shade in KNOWN_SHADE.items()):
+        raise SystemExit("USDA's shade tolerance has changed. Check whether SHADE must still turn it round.")
+    traits = {}
+    for symbol, info in found.items():
+        name = plain_name(re.sub(r"<[^>]+>", "", info["name"]))
+        if name and info.get("Height, Mature (feet)") and info.get("Shade Tolerance") and (
+                info.get("Drought Tolerance") or info.get("Moisture Use")):
+            traits[symbol] = {**info, "name": name}
+    return traits
 
 
 def other_spellings(name):
@@ -158,29 +152,76 @@ def read_native_states(kew_ids):
     return native
 
 
+def read_blooms(kew_ids, accepted):
+    """Kew's ID -> how often the plant was seen in flower in each month. For a variety that is seldom named, those of its species."""
+    with gzip.open(SOURCES / "bloom_counts.json.gz", "rt", encoding="utf-8") as f:
+        seen = json.load(f)
+    months = {}
+    for name, areas in seen.items():
+        months[name] = [0] * 12
+        for quarters in areas.values():
+            for quarter, n in quarters.items():
+                months[name][int(quarter) // 4] += n
+    spelled = {}        # as Kew writes it -> as the photos' names are written, which leave out "var." and "subsp."
+    for name in months:
+        words = name.split()
+        for full in [name] if len(words) < 3 else [f"{words[0]} {words[1]} {mark} {words[2]}" for mark in ("var.", "subsp.")]:
+            spelled[full] = name
+    ids, _ = read_kew(set(spelled))
+    blooms = defaultdict(lambda: [0] * 12)
+    for full, kew in ids.items():
+        if kew in kew_ids:
+            blooms[kew] = [a + b for a, b in zip(blooms[kew], months[spelled[full]], strict=True)]
+    for kew in kew_ids:
+        species = " ".join(accepted[kew][0].split()[:2])
+        if sum(blooms[kew]) < ENOUGH and species != accepted[kew][0]:
+            blooms[kew] = months.get(species, blooms[kew])
+    return blooms
+
+
+def bloom_months(counts):
+    """The first and last month of bloom: the best month, and those next to it that are not much worse. None if too few were seen."""
+    if sum(counts) < ENOUGH:
+        return None, None
+    best = counts.index(max(counts))
+    if min(counts) >= IN_BLOOM * counts[best]:
+        return MONTHS[0], MONTHS[11]
+
+    def last(step):
+        month = best
+        while counts[(month + step) % 12] >= IN_BLOOM * counts[best]:
+            month = (month + step) % 12
+        return MONTHS[month]
+    return last(-1), last(1)
+
+
 def moisture(info):
-    low = {"high": 0, "medium": 1, "low": 2, "none": 3}.get(LEVELS.get(info.get("drought", [""])[0]), 2)
-    high = {"high": 4, "medium": 4, "low": 3, "none": 2}.get(LEVELS.get(info.get("wet", [""])[0]), 3)
+    low = {"High": 0, "Medium": 1, "Low": 2, "None": 3}.get(info.get("Drought Tolerance"), 2)
+    high = {"High": 4, "Medium": 4, "Low": 3, "None": 2}.get(info.get("Anaerobic Tolerance"), 3)
     return list(MOISTURE[min(low, high):max(low, high) + 1])
 
 
 def sun(info):
-    shade, drought = LEVELS.get(info["shade"][0]), LEVELS.get(info.get("drought", [""])[0])
+    shade, drought = SHADE[info["Shade Tolerance"]], info.get("Drought Tolerance")
     if shade == "high":
-        return (["full sun"] if drought in ("high", "medium") else []) + ["part shade", "shade"]
+        return (["full sun"] if drought in ("High", "Medium") else []) + ["part shade", "shade"]
     return ["full sun", "part shade"] if shade == "medium" else ["full sun"]
 
 
+def usda_height(info):
+    return float(info["Height, Mature (feet)"])
+
+
 def height_ft(info):
-    """The largest height. Some wildflowers are said to be 20 ft tall or so: those are inches."""
-    height, habits = max(map(float, info["height"])), set(info.get("habit", ()))
-    return round(height / 12 if 12 < height <= 60 and habits <= {"forbHerb", "subshrub"} else height, 1)
+    """Some wildflowers are said to be 20 ft tall or so: those are inches."""
+    height, habits = usda_height(info), set(info["habits"])
+    return round(height / 12 if 12 < height <= 60 and habits <= {"Forb/herb", "Subshrub"} else height, 1)
 
 
 def kind(info):
-    habits = set(info.get("habit", ()))
-    return "grass" if "graminoid" in habits else "tree" if ("tree" in habits and height_ft(info) > 15) or height_ft(info) > 40 else (
-        "flower" if "forbHerb" in habits else "shrub")
+    habits = set(info["habits"])
+    return "grass" if "Graminoid" in habits else "tree" if ("Tree" in habits and height_ft(info) > 15) or height_ft(info) > 40 else (
+        "flower" if "Forb/herb" in habits else "shrub")
 
 
 def title(name):
@@ -188,26 +229,25 @@ def title(name):
     return " ".join(w[:1].upper() + w[1:] for w in name.split())
 
 
-def entry(plant_id, symbol, info, profile, accepted, family, other):
+def entry(plant_id, symbol, info, profile, accepted, family, other, bloom):
     height = height_ft(info)
     part, least, most = SPREADS[kind(info)]
     spread = round(min(most, max(least, height * part)) * 2) / 2
     genus = accepted.split()[0]
     form = "none none" if family in NO_FLOWERS else GENERA.get(genus) or FORMS.get(family, "solitary rounded_5")
     base, variant = form.split()
-    colors = [COLORS[c] for c in info.get("color", ()) if c in COLORS]
-    when = [SEASONS[b] for b in info["bloom"] if b in SEASONS]
+    colors = [c for c in [info.get("Flower Color")] if c in COLORS]
     names = [title(n) for n in dict.fromkeys(filter(None, [profile.get("CommonName"), *(profile.get("OtherCommonNames") or ())]))]
-    life = next((x for x in ("perennial", "biennial", "annual") if x in info.get("life", ())), "")
+    life = next((x for x in ("perennial", "biennial", "annual") if x.title() in info["life"]), "")
     return {"plant_id": plant_id, "scientific_name": info["name"], "accepted_name": accepted, "accepted_genus": genus,
             "synonyms": sorted({n for n in other if n not in (info["name"], accepted)}), "common_names": names, "genus": genus,
             "family": family, "life_cycle": life, "sun": sun(info), "soil_moisture": moisture(info), "height_min_ft": height,
             "height_max_ft": height, "spread_min_ft": spread, "spread_max_ft": spread, "spread_estimated": True,
-            "bloom_start": when[0][0] if when else None, "bloom_end": when[-1][1] if when else None,
+            "bloom_start": bloom[0], "bloom_end": bloom[1],
             "bloom_color": colors, "bloom_color_main": colors[0] if colors and base not in ("grass", "none") else None,
             "bloom_form_base": base, "bloom_form_variant": variant, "usda_symbol": symbol,
             "web_page": f"https://plants.usda.gov/plant-profile/{symbol}", "schema_version": "0.4",
-            "data_sources": {"USDA_PLANTS": USDA_DATE, "Kew_WCVP": WCVP_DATE}}
+            "data_sources": {"USDA_PLANTS": USDA_DATE, "Kew_WCVP": WCVP_DATE, **({"PhenoVision": BLOOM_DATE} if bloom[0] else {})}}
 
 
 # What sources.json says, which the app shows. A new source must be added here before its data is used.
@@ -215,9 +255,11 @@ CREDITS = [
     {"name": "USDA PLANTS Database", "gives": "Growing info, common names, web pages and county records",
      "terms": "Not copyrighted, free for any use", "link": "https://plants.usda.gov",
      "citation": "USDA, NRCS. 2026. The PLANTS Database (https://plants.usda.gov). National Plant Data Team, Greensboro, NC USA."},
-    {"name": "Encyclopedia of Life", "gives": "The file that USDA's growing info was taken from",
-     "terms": "The data is USDA's", "link": "https://doi.org/10.5281/zenodo.20646743",
-     "citation": "Encyclopedia of Life. 2026. USDA PLANTS structured data DwCA. Zenodo."},
+    {"name": "PhenoVision, by Phenobase", "gives": "Months of bloom, counted from flowers found in the photos of iNaturalist",
+     "terms": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). ReGenesis counted the observations by month",
+     "link": "https://doi.org/10.5281/zenodo.15306421",
+     "citation": "Phenobase. 2025. PhenoVision machine annotations of phenology for iNaturalist plant photos, v1. Zenodo. Method: "
+                 "Dinnage R. et al. 2025. Methods in Ecology and Evolution, https://doi.org/10.1111/2041-210X.70081."},
     {"name": "World Checklist of Vascular Plants, Royal Botanic Gardens, Kew", "gives": "Accepted names, families and native states",
      "terms": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). ReGenesis selected and combined the data",
      "link": "https://doi.org/10.34885/rvc3-4d77",
@@ -238,7 +280,7 @@ def main():
     ours = json.loads(MAIN.read_text(encoding="utf-8")).values() if MAIN.exists() else ()
     ids, accepted = read_kew({t["name"] for t in traits.values()} | {p["accepted_name"] for p in ours})
     known = {ids[p["accepted_name"]]: p for p in ours if p["accepted_name"] in ids}
-    native = read_native_states(set(ids.values()))
+    native, blooms = read_native_states(set(ids.values())), read_blooms(set(ids.values()), accepted)
     places = json.loads((DATABASES / "jurisdictions.json").read_text(encoding="utf-8"))
     by_fips, by_state = {str(p["fips"]).zfill(5): key for key, p in places.items()}, defaultdict(set)
     for key, place in places.items():
@@ -282,11 +324,11 @@ def main():
         old = known.get(kew)
         plant_id = old["plant_id"] if old else f"USDA-{symbol}"
         other = [traits[s]["name"] for s in symbols] + ([old["scientific_name"]] if old else [])
-        plant = entry(plant_id, symbol, traits[symbol], usda[symbol], name, family, other)
+        plant = entry(plant_id, symbol, traits[symbol], usda[symbol], name, family, other, bloom_months(blooms[kew]))
         if old and old.get("water_depths"):
             plant["water_depths"] = old["water_depths"]        # set by assign_water_depths.py from published guides
-        if height_ft(traits[symbol]) * 6 < max(map(float, traits[symbol]["height"])):
-            print(f"  height of {plant['common_names'][0]} read as inches: {max(map(float, traits[symbol]['height'])):g}")
+        if height_ft(traits[symbol]) * 6 < usda_height(traits[symbol]):
+            print(f"  height of {plant['common_names'][0]} read as inches: {usda_height(traits[symbol]):g}")
         plants[name.lower().replace(" ", "_").replace(".", "")] = plant
         for state, keys in found.items():
             ranges[state][plant_id] = {"scientific_name": plant["scientific_name"], "native_jurisdictions": keys,
@@ -295,6 +337,7 @@ def main():
 
     print(f"{len(traits)} plants with full growing info, {len(plants)} in the database; left out: {dict(skipped)}")
     print(f"{sum(p['plant_id'].startswith('RG-') for p in plants.values())} are also in our main database")
+    print("without months of bloom:", sum(not p["bloom_start"] for p in plants.values()))
     print("without a common name:", sum(not p["common_names"] for p in plants.values()))
     print("left out for lack of a county, plants by state:", unplaced.most_common(12))
     print("unknown county codes by state:", unknown.most_common(8))

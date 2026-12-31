@@ -1,0 +1,6698 @@
+{
+ "USDA-ABBA": {
+  "scientific_name": "Abies balsamea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACNE2": {
+  "scientific_name": "Acer negundo",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACPE": {
+  "scientific_name": "Acer pensylvanicum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACRU": {
+  "scientific_name": "Acer rubrum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACSA2": {
+  "scientific_name": "Acer saccharinum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACSA3": {
+  "scientific_name": "Acer saccharum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACSP2": {
+  "scientific_name": "Acer spicatum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ADPE": {
+  "scientific_name": "Adiantum pedatum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGEX": {
+  "scientific_name": "Agrostis exarata",
+  "native_jurisdictions": [
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00011": {
+  "scientific_name": "Agrimonia gryposepala",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGHY": {
+  "scientific_name": "Agrostis hyemalis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGPE": {
+  "scientific_name": "Agrostis perennans",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGSC5": {
+  "scientific_name": "Agrostis scabra",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00012": {
+  "scientific_name": "Agrimonia striata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALAE": {
+  "scientific_name": "Alopecurus aequalis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALGR": {
+  "scientific_name": "Alisma gramineum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Grand Isle"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALIN2": {
+  "scientific_name": "Alnus incana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALINR": {
+  "scientific_name": "Alnus incana subsp. rugosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALSE2": {
+  "scientific_name": "Alnus serrulata",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00013": {
+  "scientific_name": "Alisma subcordatum",
+  "native_jurisdictions": [
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALVIC": {
+  "scientific_name": "Alnus viridis subsp. crispa",
+  "native_jurisdictions": [
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AMAR3": {
+  "scientific_name": "Amelanchier arborea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AMBR": {
+  "scientific_name": "Ammophila breviligulata",
+  "native_jurisdictions": [
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AMFR": {
+  "scientific_name": "Amorpha fruticosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AMSA": {
+  "scientific_name": "Amelanchier sanguinea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00023": {
+  "scientific_name": "Andropogon gerardii",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00022": {
+  "scientific_name": "Anaphalis margaritacea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ANMU": {
+  "scientific_name": "Anemone multifida",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00030": {
+  "scientific_name": "Antennaria neglecta",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-APAM": {
+  "scientific_name": "Apios americana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00033": {
+  "scientific_name": "Apocynum cannabinum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARAN7": {
+  "scientific_name": "Argentina anserina",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARDR": {
+  "scientific_name": "Arabis drummondii",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARNU2": {
+  "scientific_name": "Aralia nudicaulis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00038": {
+  "scientific_name": "Arisaema triphyllum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARUV": {
+  "scientific_name": "Arctostaphylos uva-ursi",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Orange"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00054": {
+  "scientific_name": "Astragalus canadensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Orleans"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00046": {
+  "scientific_name": "Asclepias incarnata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00051": {
+  "scientific_name": "Asclepias tuberosa",
+  "native_jurisdictions": [
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00061": {
+  "scientific_name": "Baptisia tinctoria",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BEAL2": {
+  "scientific_name": "Betula alleghaniensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BELE": {
+  "scientific_name": "Betula lenta",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BEPA": {
+  "scientific_name": "Betula papyrifera",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BEPO": {
+  "scientific_name": "Betula populifolia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00064": {
+  "scientific_name": "Bidens cernua",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BIDI": {
+  "scientific_name": "Bidens discoidea",
+  "native_jurisdictions": [
+   "VT_Franklin",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00066": {
+  "scientific_name": "Bidens frondosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BITR": {
+  "scientific_name": "Bidens tripartita",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00073": {
+  "scientific_name": "Boltonia asteroides",
+  "native_jurisdictions": [
+   "VT_Bennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00071": {
+  "scientific_name": "Boehmeria cylindrica",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BOVI": {
+  "scientific_name": "Botrychium virginianum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00077": {
+  "scientific_name": "Bromus ciliatus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00078": {
+  "scientific_name": "Bromus kalmii",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAAP2": {
+  "scientific_name": "Campanula aparinoides",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00091": {
+  "scientific_name": "Carex aquatilis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAAT4": {
+  "scientific_name": "Carex atlantica",
+  "native_jurisdictions": [
+   "VT_Chittenden"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAAU3": {
+  "scientific_name": "Carex aurea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CABA7": {
+  "scientific_name": "Carex baileyi",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00093": {
+  "scientific_name": "Carex bebbii",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00094": {
+  "scientific_name": "Carex bicknellii",
+  "native_jurisdictions": [
+   "VT_Addison"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CABI5": {
+  "scientific_name": "Carex bigelowii",
+  "native_jurisdictions": [
+   "VT_Lamoille",
+   "VT_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CABU3": {
+  "scientific_name": "Cardamine bulbosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00098": {
+  "scientific_name": "Carex canescens",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CACA18": {
+  "scientific_name": "Carpinus caroliniana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00082": {
+  "scientific_name": "Calamagrostis canadensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00099": {
+  "scientific_name": "Carex cephalophora",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CACO15": {
+  "scientific_name": "Carya cordiformis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00100": {
+  "scientific_name": "Carex comosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00102": {
+  "scientific_name": "Carex crinita",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00103": {
+  "scientific_name": "Carex cristatella",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CADE12": {
+  "scientific_name": "Castanea dentata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CADE5": {
+  "scientific_name": "Carex debilis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CADE9": {
+  "scientific_name": "Carex deweyana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00107": {
+  "scientific_name": "Carex diandra",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CADI6": {
+  "scientific_name": "Carex disperma",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00109": {
+  "scientific_name": "Carex echinata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAGL8": {
+  "scientific_name": "Carya glabra",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Grand Isle",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00111": {
+  "scientific_name": "Carex gracillima",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00112": {
+  "scientific_name": "Carex granularis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00118": {
+  "scientific_name": "Carex interior",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00119": {
+  "scientific_name": "Carex intumescens",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00121": {
+  "scientific_name": "Carex lacustris",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CALE10": {
+  "scientific_name": "Carex leptalea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CALE11": {
+  "scientific_name": "Carex leptonervia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CALE8": {
+  "scientific_name": "Carex lenticularis",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CALI": {
+  "scientific_name": "Carex livida",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CALI7": {
+  "scientific_name": "Carex limosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00124": {
+  "scientific_name": "Carex lupulina",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00125": {
+  "scientific_name": "Carex lurida",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAOV2": {
+  "scientific_name": "Carya ovata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00086": {
+  "scientific_name": "Caltha palustris",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAPA52": {
+  "scientific_name": "Callitriche palustris",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAPE3": {
+  "scientific_name": "Cardamine pensylvanica",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAPR12": {
+  "scientific_name": "Carex prasina",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAPR9": {
+  "scientific_name": "Carex projecta",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CASC10": {
+  "scientific_name": "Carex scirpoidea",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00139": {
+  "scientific_name": "Carex scoparia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CASC13": {
+  "scientific_name": "Carex scabrata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00140": {
+  "scientific_name": "Carex sparganioides",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00143": {
+  "scientific_name": "Carex stipata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00144": {
+  "scientific_name": "Carex stricta",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CASTI3": {
+  "scientific_name": "Calamagrostis stricta subsp. inexpansa",
+  "native_jurisdictions": [
+   "VT_Lamoille",
+   "VT_Orleans"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00145": {
+  "scientific_name": "Carex tenera",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00153": {
+  "scientific_name": "Caulophyllum thalictroides",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CATO4": {
+  "scientific_name": "Carex torta",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CATR10": {
+  "scientific_name": "Carex trisperma",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00146": {
+  "scientific_name": "Carex tribuloides",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00147": {
+  "scientific_name": "Carex trichocarpa",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00148": {
+  "scientific_name": "Carex typhina",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Grand Isle"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00149": {
+  "scientific_name": "Carex utriculata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAVE6": {
+  "scientific_name": "Carex vesicaria",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAVI5": {
+  "scientific_name": "Carex viridula",
+  "native_jurisdictions": [
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Orleans",
+   "VT_Washington",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00150": {
+  "scientific_name": "Carex vulpinoidea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00154": {
+  "scientific_name": "Ceanothus americanus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CEOC": {
+  "scientific_name": "Celtis occidentalis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CEOC2": {
+  "scientific_name": "Cephalanthus occidentalis",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CESC": {
+  "scientific_name": "Celastrus scandens",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CHCA2": {
+  "scientific_name": "Chamaedaphne calyculata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CIAL": {
+  "scientific_name": "Circaea alpina",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00161": {
+  "scientific_name": "Cinna arundinacea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CILA2": {
+  "scientific_name": "Cinna latifolia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CLBO3": {
+  "scientific_name": "Clintonia borealis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00167": {
+  "scientific_name": "Clematis virginiana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COAL2": {
+  "scientific_name": "Cornus alternifolia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COAM2": {
+  "scientific_name": "Cornus amomum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COAM3": {
+  "scientific_name": "Corylus americana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COCA13": {
+  "scientific_name": "Cornus canadensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COCA5": {
+  "scientific_name": "Conyza canadensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COCO6": {
+  "scientific_name": "Corylus cornuta",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COFL2": {
+  "scientific_name": "Cornus florida",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00170": {
+  "scientific_name": "Coreopsis lanceolata",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Franklin",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COPE80": {
+  "scientific_name": "Comptonia peregrina",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CORA6": {
+  "scientific_name": "Cornus racemosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CORU": {
+  "scientific_name": "Cornus rugosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COSES": {
+  "scientific_name": "Cornus sericea subsp. sericea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CRCR2": {
+  "scientific_name": "Crataegus crus-galli",
+  "native_jurisdictions": [
+   "VT_Addison"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYBI6": {
+  "scientific_name": "Cyperus bipartitus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYES": {
+  "scientific_name": "Cyperus esculentus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYOD": {
+  "scientific_name": "Cyperus odoratus",
+  "native_jurisdictions": [
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYST": {
+  "scientific_name": "Cyperus strigosus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DACO": {
+  "scientific_name": "Danthonia compressa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DEFL": {
+  "scientific_name": "Deschampsia flexuosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00191": {
+  "scientific_name": "Desmodium paniculatum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DEPE80": {
+  "scientific_name": "Desmodium perplexum",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Grand Isle",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DEVE": {
+  "scientific_name": "Decodon verticillatus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DICL": {
+  "scientific_name": "Dichanthelium clandestinum",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DILA8": {
+  "scientific_name": "Dichanthelium latifolium",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Orleans",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DILO": {
+  "scientific_name": "Diervilla lonicera",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DRCR4": {
+  "scientific_name": "Dryopteris cristata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00196": {
+  "scientific_name": "Dulichium arundinaceum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00201": {
+  "scientific_name": "Eleocharis acicularis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00205": {
+  "scientific_name": "Elymus canadensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00204": {
+  "scientific_name": "Eleocharis palustris",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00207": {
+  "scientific_name": "Elymus riparius",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELTE": {
+  "scientific_name": "Eleocharis tenuis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELTRT": {
+  "scientific_name": "Elymus trachycaulus subsp. trachycaulus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00210": {
+  "scientific_name": "Elymus virginicus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EMNI": {
+  "scientific_name": "Empetrum nigrum",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Orleans"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00212": {
+  "scientific_name": "Epilobium coloratum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EPLE2": {
+  "scientific_name": "Epilobium leptophyllum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EQAR": {
+  "scientific_name": "Equisetum arvense",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EQFL": {
+  "scientific_name": "Equisetum fluviatile",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EQSY": {
+  "scientific_name": "Equisetum sylvaticum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERGR8": {
+  "scientific_name": "Eriophorum gracile",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Essex",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERHY": {
+  "scientific_name": "Eragrostis hypnoides",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERPH": {
+  "scientific_name": "Erigeron philadelphicus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00214": {
+  "scientific_name": "Eragrostis spectabilis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERST3": {
+  "scientific_name": "Erigeron strigosus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERVI8": {
+  "scientific_name": "Eriophorum virginicum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00225": {
+  "scientific_name": "Eurybia macrophylla",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FAGR": {
+  "scientific_name": "Fagus grandifolia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FERU2": {
+  "scientific_name": "Festuca rubra",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Orange",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00233": {
+  "scientific_name": "Festuca subverticillata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FRAM2": {
+  "scientific_name": "Fraxinus americana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FRNI": {
+  "scientific_name": "Fraxinus nigra",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FRPE": {
+  "scientific_name": "Fraxinus pennsylvanica",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orleans",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GAAS2": {
+  "scientific_name": "Galium asprellum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GABA": {
+  "scientific_name": "Gaylussacia baccata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00236": {
+  "scientific_name": "Galium boreale",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GAHI2": {
+  "scientific_name": "Gaultheria hispidula",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GAOB": {
+  "scientific_name": "Galium obtusum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GAPR2": {
+  "scientific_name": "Gaultheria procumbens",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GATR2": {
+  "scientific_name": "Galium trifidum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00244": {
+  "scientific_name": "Geum canadense",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GELA": {
+  "scientific_name": "Geum laciniatum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GEMA4": {
+  "scientific_name": "Geum macrophyllum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GERI2": {
+  "scientific_name": "Geum rivale",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GLBO": {
+  "scientific_name": "Glyceria borealis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00246": {
+  "scientific_name": "Glyceria canadensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GLME2": {
+  "scientific_name": "Glyceria melicaria",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00248": {
+  "scientific_name": "Glyceria striata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GLTR": {
+  "scientific_name": "Gleditsia triacanthos",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HAVI4": {
+  "scientific_name": "Hamamelis virginiana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HEAL": {
+  "scientific_name": "Hedysarum alpinum",
+  "native_jurisdictions": [
+   "VT_Lamoille",
+   "VT_Orleans"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HEDE4": {
+  "scientific_name": "Helianthus debilis",
+  "native_jurisdictions": [
+   "VT_Orange"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00262": {
+  "scientific_name": "Heracleum maximum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HETU": {
+  "scientific_name": "Helianthus tuberosus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Orleans",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00032": {
+  "scientific_name": "Hierochloe odorata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HIVU2": {
+  "scientific_name": "Hippuris vulgaris",
+  "native_jurisdictions": [
+   "VT_Caledonia",
+   "VT_Orleans"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HUTO": {
+  "scientific_name": "Hudsonia tomentosa",
+  "native_jurisdictions": [
+   "VT_Chittenden"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HYAS80": {
+  "scientific_name": "Hypericum ascyron",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HYBO2": {
+  "scientific_name": "Hypericum boreale",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HYGE": {
+  "scientific_name": "Hypericum gentianoides",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HYMU": {
+  "scientific_name": "Hypericum mutilum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00273": {
+  "scientific_name": "Hypericum prolificum",
+  "native_jurisdictions": [
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00274": {
+  "scientific_name": "Hypericum punctatum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ILVE": {
+  "scientific_name": "Ilex verticillata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00278": {
+  "scientific_name": "Impatiens capensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00279": {
+  "scientific_name": "Impatiens pallida",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUAC": {
+  "scientific_name": "Juncus acuminatus",
+  "native_jurisdictions": [
+   "VT_Orleans",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUAR4": {
+  "scientific_name": "Juncus articulatus",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUBR2": {
+  "scientific_name": "Juncus brachycephalus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUBU": {
+  "scientific_name": "Juncus bufonius",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00284": {
+  "scientific_name": "Juncus canadensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUCI": {
+  "scientific_name": "Juglans cinerea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUCO6": {
+  "scientific_name": "Juniperus communis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00286": {
+  "scientific_name": "Juncus effusus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUHO2": {
+  "scientific_name": "Juniperus horizontalis",
+  "native_jurisdictions": [
+   "VT_Bennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUMA4": {
+  "scientific_name": "Juncus marginatus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00289": {
+  "scientific_name": "Juncus nodosus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUSE": {
+  "scientific_name": "Juncus secundus",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00290": {
+  "scientific_name": "Juncus tenuis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00291": {
+  "scientific_name": "Juncus torreyi",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUVI": {
+  "scientific_name": "Juniperus virginiana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-KALA": {
+  "scientific_name": "Kalmia latifolia",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-KAPO": {
+  "scientific_name": "Kalmia polifolia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00292": {
+  "scientific_name": "Koeleria macrantha",
+  "native_jurisdictions": [
+   "VT_Chittenden"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LAJA": {
+  "scientific_name": "Lathyrus japonicus",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LALA": {
+  "scientific_name": "Larix laricina",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00298": {
+  "scientific_name": "Lespedeza capitata",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LEGR": {
+  "scientific_name": "Ledum groenlandicum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LEHI2": {
+  "scientific_name": "Lespedeza hirta",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00297": {
+  "scientific_name": "Leersia oryzoides",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LETR": {
+  "scientific_name": "Lemna trisulca",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LEVI2": {
+  "scientific_name": "Leersia virginica",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LIBE3": {
+  "scientific_name": "Lindera benzoin",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LICO5": {
+  "scientific_name": "Listera convallarioides",
+  "native_jurisdictions": [
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LITU": {
+  "scientific_name": "Liriodendron tulipifera",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00311": {
+  "scientific_name": "Lobelia cardinalis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LOSE": {
+  "scientific_name": "Lonicera sempervirens",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LUPA": {
+  "scientific_name": "Ludwigia palustris",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LUPA4": {
+  "scientific_name": "Luzula parviflora",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LUSP4": {
+  "scientific_name": "Luzula spicata",
+  "native_jurisdictions": [
+   "VT_Lamoille"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00317": {
+  "scientific_name": "Lycopus americanus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LYAN2": {
+  "scientific_name": "Lycopodium annotinum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LYLI": {
+  "scientific_name": "Lyonia ligustrina",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LYTH2": {
+  "scientific_name": "Lysimachia thyrsiflora",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orleans",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LYVI4": {
+  "scientific_name": "Lycopus virginicus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-METR3": {
+  "scientific_name": "Menyanthes trifoliata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00332": {
+  "scientific_name": "Monarda fistulosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MORU2": {
+  "scientific_name": "Morus rubra",
+  "native_jurisdictions": [
+   "VT_Bennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUGL3": {
+  "scientific_name": "Muhlenbergia glomerata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00334": {
+  "scientific_name": "Muhlenbergia mexicana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUSC": {
+  "scientific_name": "Muhlenbergia schreberi",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUSY": {
+  "scientific_name": "Muhlenbergia sylvatica",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUUN": {
+  "scientific_name": "Muhlenbergia uniflora",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MYGA": {
+  "scientific_name": "Myrica gale",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-NAFL": {
+  "scientific_name": "Najas flexilis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-NAGU": {
+  "scientific_name": "Najas guadalupensis",
+  "native_jurisdictions": [
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-NYSY": {
+  "scientific_name": "Nyssa sylvatica",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00339": {
+  "scientific_name": "Oenothera biennis",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-OSCI": {
+  "scientific_name": "Osmunda cinnamomea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-OSCL2": {
+  "scientific_name": "Osmunda claytoniana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-OSDE": {
+  "scientific_name": "Osmorhiza depauperata",
+  "native_jurisdictions": [
+   "VT_Lamoille",
+   "VT_Orleans"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-OSRES": {
+  "scientific_name": "Osmunda regalis var. spectabilis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-OSVI": {
+  "scientific_name": "Ostrya virginiana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00357": {
+  "scientific_name": "Packera aurea",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PADI": {
+  "scientific_name": "Panicum dichotomiflorum",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PAQU2": {
+  "scientific_name": "Parthenocissus quinquefolia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PARI4": {
+  "scientific_name": "Panicum rigidulum",
+  "native_jurisdictions": [
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00359": {
+  "scientific_name": "Panicum virgatum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00362": {
+  "scientific_name": "Pedicularis canadensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00371": {
+  "scientific_name": "Penthorum sedoides",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00366": {
+  "scientific_name": "Peltandra virginica",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHAM4": {
+  "scientific_name": "Phytolacca americana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHAR3": {
+  "scientific_name": "Phalaris arundinacea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHAU7": {
+  "scientific_name": "Phragmites australis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Washington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00379": {
+  "scientific_name": "Phlox divaricata",
+  "native_jurisdictions": [
+   "VT_Franklin"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00381": {
+  "scientific_name": "Phlox maculata subsp. maculata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHOP": {
+  "scientific_name": "Physocarpus opulifolius",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHSU3": {
+  "scientific_name": "Phlox subulata",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PIBA2": {
+  "scientific_name": "Pinus banksiana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Franklin"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PIGL": {
+  "scientific_name": "Picea glauca",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PIMA": {
+  "scientific_name": "Picea mariana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PIRE": {
+  "scientific_name": "Pinus resinosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PIRI": {
+  "scientific_name": "Pinus rigida",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PIRU": {
+  "scientific_name": "Picea rubens",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PIST": {
+  "scientific_name": "Pinus strobus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PLOC": {
+  "scientific_name": "Platanus occidentalis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PLPA2": {
+  "scientific_name": "Plantago patagonica",
+  "native_jurisdictions": [
+   "VT_Chittenden"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00373": {
+  "scientific_name": "Polygonum amphibium",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00195": {
+  "scientific_name": "Potentilla arguta",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POBA2": {
+  "scientific_name": "Populus balsamifera",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00394": {
+  "scientific_name": "Pontederia cordata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PODE3": {
+  "scientific_name": "Populus deltoides",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PODI": {
+  "scientific_name": "Potamogeton diversifolius",
+  "native_jurisdictions": [
+   "VT_Essex",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POGL": {
+  "scientific_name": "Poa glauca",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POGR4": {
+  "scientific_name": "Populus grandidentata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00386": {
+  "scientific_name": "Poa palustris",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00374": {
+  "scientific_name": "Polygonum pensylvanicum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POPR": {
+  "scientific_name": "Poa pratensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POSA5": {
+  "scientific_name": "Polygonum sagittatum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POTR5": {
+  "scientific_name": "Populus tremuloides",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POVI3": {
+  "scientific_name": "Polygonum viviparum",
+  "native_jurisdictions": [
+   "VT_Lamoille"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRAM": {
+  "scientific_name": "Prunus americana",
+  "native_jurisdictions": [
+   "VT_Grand Isle",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRNI": {
+  "scientific_name": "Prunus nigra",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRPE2": {
+  "scientific_name": "Prunus pensylvanica",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRPU3": {
+  "scientific_name": "Prunus pumila",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRSE2": {
+  "scientific_name": "Prunus serotina",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRVI": {
+  "scientific_name": "Prunus virginiana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRVU": {
+  "scientific_name": "Prunella vulgaris",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PUNU2": {
+  "scientific_name": "Puccinellia nuttalliana",
+  "native_jurisdictions": [
+   "VT_Orleans"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUAL": {
+  "scientific_name": "Quercus alba",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUBI": {
+  "scientific_name": "Quercus bicolor",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUCO2": {
+  "scientific_name": "Quercus coccinea",
+  "native_jurisdictions": [
+   "VT_Bennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUMA2": {
+  "scientific_name": "Quercus macrocarpa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUMU": {
+  "scientific_name": "Quercus muehlenbergii",
+  "native_jurisdictions": [
+   "VT_Addison"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QURU": {
+  "scientific_name": "Quercus rubra",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUVE": {
+  "scientific_name": "Quercus velutina",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RAAB": {
+  "scientific_name": "Ranunculus abortivus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RAFL2": {
+  "scientific_name": "Ranunculus flammula",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00405": {
+  "scientific_name": "Ranunculus hispidus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00406": {
+  "scientific_name": "Ranunculus pensylvanicus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00410": {
+  "scientific_name": "Ratibida pinnata",
+  "native_jurisdictions": [
+   "VT_Addison"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RHAL": {
+  "scientific_name": "Rhamnus alnifolia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RHCA6": {
+  "scientific_name": "Rhododendron canadense",
+  "native_jurisdictions": [
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RHCO": {
+  "scientific_name": "Rhus copallinum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RHGL": {
+  "scientific_name": "Rhus glabra",
+  "native_jurisdictions": [
+   "VT_Orange",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RHMA4": {
+  "scientific_name": "Rhododendron maximum",
+  "native_jurisdictions": [
+   "VT_Caledonia",
+   "VT_Franklin",
+   "VT_Orleans",
+   "VT_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RHPE4": {
+  "scientific_name": "Rhododendron periclymenoides",
+  "native_jurisdictions": [
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RHVI2": {
+  "scientific_name": "Rhododendron viscosum",
+  "native_jurisdictions": [
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RILA": {
+  "scientific_name": "Ribes lacustre",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RITR": {
+  "scientific_name": "Ribes triste",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ROAC": {
+  "scientific_name": "Rosa acicularis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00414": {
+  "scientific_name": "Rosa carolina",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00415": {
+  "scientific_name": "Rosa palustris",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ROVI2": {
+  "scientific_name": "Rosa virginiana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUAL": {
+  "scientific_name": "Rubus allegheniensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUHI": {
+  "scientific_name": "Rubus hispidus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00417": {
+  "scientific_name": "Rudbeckia hirta",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUID": {
+  "scientific_name": "Rubus idaeus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00418": {
+  "scientific_name": "Rudbeckia laciniata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUOC": {
+  "scientific_name": "Rubus occidentalis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUOD": {
+  "scientific_name": "Rubus odoratus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAAL5": {
+  "scientific_name": "Sassafras albidum",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SACA4": {
+  "scientific_name": "Salix candida",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Essex",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00425": {
+  "scientific_name": "Sagittaria cuneata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Rutland",
+   "VT_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SADI": {
+  "scientific_name": "Salix discolor",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAER": {
+  "scientific_name": "Salix eriocephala",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAHU2": {
+  "scientific_name": "Salix humilis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAIN3": {
+  "scientific_name": "Salix interior",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00426": {
+  "scientific_name": "Sagittaria latifolia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SALU": {
+  "scientific_name": "Salix lucida",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SANI": {
+  "scientific_name": "Salix nigra",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SANIC4": {
+  "scientific_name": "Sambucus nigra subsp. canadensis",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAPL2": {
+  "scientific_name": "Salix planifolia",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SARAR3": {
+  "scientific_name": "Sambucus racemosa var. racemosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SASE": {
+  "scientific_name": "Salix sericea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00432": {
+  "scientific_name": "Schoenoplectus acutus var. acutus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00435": {
+  "scientific_name": "Scirpus atrovirens",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00436": {
+  "scientific_name": "Scirpus cyperinus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SCHE5": {
+  "scientific_name": "Schoenoplectus heterochaetus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00437": {
+  "scientific_name": "Scirpus microcarpus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00438": {
+  "scientific_name": "Scirpus pendulus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Franklin",
+   "VT_Grand Isle"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SCPUP5": {
+  "scientific_name": "Schoenoplectus pungens var. pungens",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00431": {
+  "scientific_name": "Schizachyrium scoparium",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00434": {
+  "scientific_name": "Schoenoplectus tabernaemontani",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00457": {
+  "scientific_name": "Sisyrinchium angustifolium",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00454": {
+  "scientific_name": "Silphium perfoliatum",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Washington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SOAM3": {
+  "scientific_name": "Sorbus americana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00461": {
+  "scientific_name": "Solidago caesia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SOCA6": {
+  "scientific_name": "Solidago canadensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SODE3": {
+  "scientific_name": "Sorbus decora",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00462": {
+  "scientific_name": "Solidago flexicaulis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00463": {
+  "scientific_name": "Solidago gigantea",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00466": {
+  "scientific_name": "Solidago nemoralis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00473": {
+  "scientific_name": "Sorghastrum nutans",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00467": {
+  "scientific_name": "Solidago patula",
+  "native_jurisdictions": [
+   "VT_Bennington",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SORU2": {
+  "scientific_name": "Solidago rugosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPAL2": {
+  "scientific_name": "Spiraea alba",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00474": {
+  "scientific_name": "Sparganium americanum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00480": {
+  "scientific_name": "Sporobolus cryptandrus",
+  "native_jurisdictions": [
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00476": {
+  "scientific_name": "Sparganium eurycarpum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00478": {
+  "scientific_name": "Sphenopholis obtusata",
+  "native_jurisdictions": [
+   "VT_Orleans"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00477": {
+  "scientific_name": "Spartina pectinata",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orleans"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPRO": {
+  "scientific_name": "Spiranthes romanzoffiana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPTO2": {
+  "scientific_name": "Spiraea tomentosa",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-STLO": {
+  "scientific_name": "Stellaria longifolia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00482": {
+  "scientific_name": "Stachys palustris",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00483": {
+  "scientific_name": "Stachys tenuifolia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYAL": {
+  "scientific_name": "Symphoricarpos albus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00486": {
+  "scientific_name": "Symphyotrichum cordifolium",
+  "native_jurisdictions": [
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYFO": {
+  "scientific_name": "Symplocarpus foetidus",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYLAL3": {
+  "scientific_name": "Symphyotrichum laeve var. laeve",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Rutland",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00492": {
+  "scientific_name": "Symphyotrichum lateriflorum var. lateriflorum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYPUP": {
+  "scientific_name": "Symphyotrichum puniceum var. puniceum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TACA7": {
+  "scientific_name": "Taxus canadensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00507": {
+  "scientific_name": "Teucrium canadense",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-THNO": {
+  "scientific_name": "Thelypteris noveboracensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-THOC2": {
+  "scientific_name": "Thuja occidentalis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TIAM": {
+  "scientific_name": "Tilia americana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00518": {
+  "scientific_name": "Tridens flavus",
+  "native_jurisdictions": [
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TRSP2": {
+  "scientific_name": "Trisetum spicatum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00515": {
+  "scientific_name": "Tradescantia virginiana",
+  "native_jurisdictions": [
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TSCA": {
+  "scientific_name": "Tsuga canadensis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TYAN": {
+  "scientific_name": "Typha angustifolia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TYLA": {
+  "scientific_name": "Typha latifolia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ULAM": {
+  "scientific_name": "Ulmus americana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ULRU": {
+  "scientific_name": "Ulmus rubra",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ULTH": {
+  "scientific_name": "Ulmus thomasii",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-UTMI": {
+  "scientific_name": "Utricularia minor",
+  "native_jurisdictions": [
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VAAM3": {
+  "scientific_name": "Vallisneria americana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VAAN": {
+  "scientific_name": "Vaccinium angustifolium",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VACO": {
+  "scientific_name": "Vaccinium corymbosum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VAUL": {
+  "scientific_name": "Vaccinium uliginosum",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Orleans",
+   "VT_Washington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VAVI": {
+  "scientific_name": "Vaccinium vitis-idaea",
+  "native_jurisdictions": [
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orleans"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VEAM2": {
+  "scientific_name": "Veronica americana",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIAC": {
+  "scientific_name": "Viburnum acerifolium",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Lamoille",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIAE": {
+  "scientific_name": "Vitis aestivalis",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Chittenden",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIED": {
+  "scientific_name": "Viburnum edule",
+  "native_jurisdictions": [
+   "VT_Lamoille",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VILA11": {
+  "scientific_name": "Viburnum lantanoides",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VILE": {
+  "scientific_name": "Viburnum lentago",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIMA2": {
+  "scientific_name": "Viola macloskeyi",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VINUC": {
+  "scientific_name": "Viburnum nudum var. cassinoides",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIOPA2": {
+  "scientific_name": "Viburnum opulus var. americanum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIPU3": {
+  "scientific_name": "Viola pubescens",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIRA": {
+  "scientific_name": "Viburnum rafinesqueanum",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIRI": {
+  "scientific_name": "Vitis riparia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00540": {
+  "scientific_name": "Viola sororia",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Bennington",
+   "VT_Caledonia",
+   "VT_Chittenden",
+   "VT_Essex",
+   "VT_Franklin",
+   "VT_Grand Isle",
+   "VT_Lamoille",
+   "VT_Orange",
+   "VT_Orleans",
+   "VT_Rutland",
+   "VT_Washington",
+   "VT_Windham",
+   "VT_Windsor"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ZIAQ": {
+  "scientific_name": "Zizania aquatica",
+  "native_jurisdictions": [
+   "VT_Addison",
+   "VT_Chittenden",
+   "VT_Grand Isle",
+   "VT_Orleans",
+   "VT_Rutland"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ }
+}

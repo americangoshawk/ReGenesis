@@ -1,0 +1,4733 @@
+{
+ "USDA-ABAM": {
+  "scientific_name": "Abies amabilis",
+  "native_jurisdictions": [
+   "AK_Ketchikan Gateway"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ABLA": {
+  "scientific_name": "Abies lasiocarpa",
+  "native_jurisdictions": [
+   "AK_Haines",
+   "AK_Juneau"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACGL": {
+  "scientific_name": "Acer glabrum",
+  "native_jurisdictions": [
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Ketchikan Gateway",
+   "AK_Sitka"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACGLD4": {
+  "scientific_name": "Acer glabrum var. douglasii",
+  "native_jurisdictions": [
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Sitka"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGAU2": {
+  "scientific_name": "Agoseris aurantiaca",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGEX": {
+  "scientific_name": "Agrostis exarata",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGSC5": {
+  "scientific_name": "Agrostis scabra",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALAE": {
+  "scientific_name": "Alopecurus aequalis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALIN2": {
+  "scientific_name": "Alnus incana",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALINT": {
+  "scientific_name": "Alnus incana subsp. tenuifolia",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALRU2": {
+  "scientific_name": "Alnus rubra",
+  "native_jurisdictions": [
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Ketchikan Gateway",
+   "AK_Sitka"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALVIS": {
+  "scientific_name": "Alnus viridis subsp. sinuata",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AMAL2": {
+  "scientific_name": "Amelanchier alnifolia",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Matanuska-Susitna",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00022": {
+  "scientific_name": "Anaphalis margaritacea",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Matanuska-Susitna",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ANMI3": {
+  "scientific_name": "Antennaria microphylla",
+  "native_jurisdictions": [
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ANMU": {
+  "scientific_name": "Anemone multifida",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_North Slope",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AQFO": {
+  "scientific_name": "Aquilegia formosa",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARAL2": {
+  "scientific_name": "Arctostaphylos alpina",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARAM2": {
+  "scientific_name": "Arnica amplexicaulis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARAN7": {
+  "scientific_name": "Argentina anserina",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Fairbanks North Star",
+   "AK_Ketchikan Gateway",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARCH3": {
+  "scientific_name": "Arnica chamissonis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARDR": {
+  "scientific_name": "Arabis drummondii",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Haines",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Southeast Fairbanks"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARFR2": {
+  "scientific_name": "Arnica frigida",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARFR4": {
+  "scientific_name": "Artemisia frigida",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Matanuska-Susitna",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARLA2": {
+  "scientific_name": "Arctagrostis latifolia",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARLA8": {
+  "scientific_name": "Arnica latifolia",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARMA6": {
+  "scientific_name": "Armeria maritima",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARMO4": {
+  "scientific_name": "Arnica mollis",
+  "native_jurisdictions": [
+   "AK_Matanuska-Susitna"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARTI": {
+  "scientific_name": "Artemisia tilesii",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARUV": {
+  "scientific_name": "Arctostaphylos uva-ursi",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ASAL3": {
+  "scientific_name": "Aster alpinus",
+  "native_jurisdictions": [
+   "AK_Dillingham",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BEOC2": {
+  "scientific_name": "Betula occidentalis",
+  "native_jurisdictions": [
+   "AK_Denali",
+   "AK_Lake and Peninsula",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BEPA": {
+  "scientific_name": "Betula papyrifera",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00064": {
+  "scientific_name": "Bidens cernua",
+  "native_jurisdictions": [
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BITR": {
+  "scientific_name": "Bidens tripartita",
+  "native_jurisdictions": [
+   "AK_Denali",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BOVI": {
+  "scientific_name": "Botrychium virginianum",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00077": {
+  "scientific_name": "Bromus ciliatus",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BRSI": {
+  "scientific_name": "Bromus sitchensis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00091": {
+  "scientific_name": "Carex aquatilis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00092": {
+  "scientific_name": "Carex atherodes",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_North Slope",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAAU3": {
+  "scientific_name": "Carex aurea",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00093": {
+  "scientific_name": "Carex bebbii",
+  "native_jurisdictions": [
+   "AK_Anchorage"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CABI5": {
+  "scientific_name": "Carex bigelowii",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00098": {
+  "scientific_name": "Carex canescens",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CACA12": {
+  "scientific_name": "Carex capillaris",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00082": {
+  "scientific_name": "Calamagrostis canadensis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CADE9": {
+  "scientific_name": "Carex deweyana",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Fairbanks North Star",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00107": {
+  "scientific_name": "Carex diandra",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CADI6": {
+  "scientific_name": "Carex disperma",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00109": {
+  "scientific_name": "Carex echinata",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Juneau",
+   "AK_Ketchikan Gateway",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAFI": {
+  "scientific_name": "Carex filifolia",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Fairbanks North Star",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00118": {
+  "scientific_name": "Carex interior",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Matanuska-Susitna",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CALE10": {
+  "scientific_name": "Carex leptalea",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CALE4": {
+  "scientific_name": "Caltha leptosepala",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CALEL3": {
+  "scientific_name": "Carex lenticularis var. lipocarpa",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CALI": {
+  "scientific_name": "Carex livida",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CALI7": {
+  "scientific_name": "Carex limosa",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAME6": {
+  "scientific_name": "Carex mertensii",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAMO32": {
+  "scientific_name": "Canadanthus modestus",
+  "native_jurisdictions": [
+   "AK_Haines",
+   "AK_Juneau"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAPA14": {
+  "scientific_name": "Carex pachystachya",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00086": {
+  "scientific_name": "Caltha palustris",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAPA52": {
+  "scientific_name": "Callitriche palustris",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAPE3": {
+  "scientific_name": "Cardamine pensylvanica",
+  "native_jurisdictions": [
+   "AK_Ketchikan Gateway"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CARO5": {
+  "scientific_name": "Carex rossii",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Fairbanks North Star",
+   "AK_Matanuska-Susitna",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CARO6": {
+  "scientific_name": "Carex rostrata",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CASC10": {
+  "scientific_name": "Carex scirpoidea",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00143": {
+  "scientific_name": "Carex stipata",
+  "native_jurisdictions": [
+   "AK_Haines",
+   "AK_Juneau"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CASTI3": {
+  "scientific_name": "Calamagrostis stricta subsp. inexpansa",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CASTS5": {
+  "scientific_name": "Calamagrostis stricta subsp. stricta",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Lake and Peninsula",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CATE11": {
+  "scientific_name": "Cassiope tetragona",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00149": {
+  "scientific_name": "Carex utriculata",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAVI5": {
+  "scientific_name": "Carex viridula",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00157": {
+  "scientific_name": "Chamerion angustifolium subsp. angustifolium",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CHCA2": {
+  "scientific_name": "Chamaedaphne calyculata",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CHRU": {
+  "scientific_name": "Chenopodium rubrum",
+  "native_jurisdictions": [
+   "AK_Nome",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CHUM": {
+  "scientific_name": "Chimaphila umbellata",
+  "native_jurisdictions": [
+   "AK_Haines"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CIAL": {
+  "scientific_name": "Circaea alpina",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CIDO": {
+  "scientific_name": "Cicuta douglasii",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CILA2": {
+  "scientific_name": "Cinna latifolia",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Matanuska-Susitna",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CLSIS": {
+  "scientific_name": "Claytonia sibirica var. sibirica",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COCA13": {
+  "scientific_name": "Cornus canadensis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COPA3": {
+  "scientific_name": "Collinsia parviflora",
+  "native_jurisdictions": [
+   "AK_Haines"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COSES": {
+  "scientific_name": "Cornus sericea subsp. sericea",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Matanuska-Susitna",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DEGL3": {
+  "scientific_name": "Delphinium glaucum",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DOPU": {
+  "scientific_name": "Dodecatheon pulchellum",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DRDR": {
+  "scientific_name": "Dryas drummondii",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_North Slope",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00201": {
+  "scientific_name": "Eleocharis acicularis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELCO": {
+  "scientific_name": "Elaeagnus commutata",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Fairbanks North Star",
+   "AK_Matanuska-Susitna",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELGL": {
+  "scientific_name": "Elymus glaucus",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00204": {
+  "scientific_name": "Eleocharis palustris",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELSI": {
+  "scientific_name": "Elymus sibiricus",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELTRT": {
+  "scientific_name": "Elymus trachycaulus subsp. trachycaulus",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EMNI": {
+  "scientific_name": "Empetrum nigrum",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EPLE2": {
+  "scientific_name": "Epilobium leptophyllum",
+  "native_jurisdictions": [
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EQAR": {
+  "scientific_name": "Equisetum arvense",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EQFL": {
+  "scientific_name": "Equisetum fluviatile",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EQSY": {
+  "scientific_name": "Equisetum sylvaticum",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00216": {
+  "scientific_name": "Eriophorum angustifolium",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERCO4": {
+  "scientific_name": "Erigeron compositus",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_North Slope",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERGR8": {
+  "scientific_name": "Eriophorum gracile",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERPE3": {
+  "scientific_name": "Erigeron peregrinus",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FEOC": {
+  "scientific_name": "Festuca occidentalis",
+  "native_jurisdictions": [
+   "AK_Haines",
+   "AK_Kenai Peninsula"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FERU2": {
+  "scientific_name": "Festuca rubra",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FESU": {
+  "scientific_name": "Festuca subulata",
+  "native_jurisdictions": [
+   "AK_Ketchikan Gateway",
+   "AK_Sitka"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00236": {
+  "scientific_name": "Galium boreale",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GASH": {
+  "scientific_name": "Gaultheria shallon",
+  "native_jurisdictions": [
+   "AK_Ketchikan Gateway",
+   "AK_Sitka"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GATR2": {
+  "scientific_name": "Galium trifidum",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GEER2": {
+  "scientific_name": "Geranium erianthum",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GEMA4": {
+  "scientific_name": "Geum macrophyllum",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GLBO": {
+  "scientific_name": "Glyceria borealis",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Lake and Peninsula",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GLMA": {
+  "scientific_name": "Glaux maritima",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00248": {
+  "scientific_name": "Glyceria striata",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Fairbanks North Star",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HEAL": {
+  "scientific_name": "Hedysarum alpinum",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HEBO": {
+  "scientific_name": "Hedysarum boreale",
+  "native_jurisdictions": [
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00262": {
+  "scientific_name": "Heracleum maximum",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HIAL2": {
+  "scientific_name": "Hieracium albiflorum",
+  "native_jurisdictions": [
+   "AK_Haines"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00032": {
+  "scientific_name": "Hierochloe odorata",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HIVU2": {
+  "scientific_name": "Hippuris vulgaris",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HOBR2": {
+  "scientific_name": "Hordeum brachyantherum",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUAR4": {
+  "scientific_name": "Juncus articulatus",
+  "native_jurisdictions": [
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUBI2": {
+  "scientific_name": "Juncus biglumis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUBU": {
+  "scientific_name": "Juncus bufonius",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUCA6": {
+  "scientific_name": "Juncus castaneus",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUCO6": {
+  "scientific_name": "Juniperus communis",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUDR": {
+  "scientific_name": "Juncus drummondii",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00286": {
+  "scientific_name": "Juncus effusus",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Juneau",
+   "AK_Ketchikan Gateway"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUEN": {
+  "scientific_name": "Juncus ensifolius",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUHO2": {
+  "scientific_name": "Juniperus horizontalis",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Fairbanks North Star",
+   "AK_Matanuska-Susitna"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUME3": {
+  "scientific_name": "Juncus mertensianus",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUTR4": {
+  "scientific_name": "Juncus triglumis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-KAMI": {
+  "scientific_name": "Kalmia microphylla",
+  "native_jurisdictions": [
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Ketchikan Gateway",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00292": {
+  "scientific_name": "Koeleria macrantha",
+  "native_jurisdictions": [
+   "AK_Southeast Fairbanks"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LAJA": {
+  "scientific_name": "Lathyrus japonicus",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LALA": {
+  "scientific_name": "Larix laricina",
+  "native_jurisdictions": [
+   "AK_Bethel",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LEGR": {
+  "scientific_name": "Ledum groenlandicum",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LEMOM2": {
+  "scientific_name": "Leymus mollis subsp. mollis",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LETR": {
+  "scientific_name": "Lemna trisulca",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LICO5": {
+  "scientific_name": "Listera convallarioides",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Sitka"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LILE3": {
+  "scientific_name": "Linum lewisii",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Matanuska-Susitna",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LOIN5": {
+  "scientific_name": "Lonicera involucrata",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Ketchikan Gateway",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LUAR2": {
+  "scientific_name": "Lupinus arcticus",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LUNO": {
+  "scientific_name": "Lupinus nootkatensis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LUPA4": {
+  "scientific_name": "Luzula parviflora",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LUSP4": {
+  "scientific_name": "Luzula spicata",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_North Slope",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LYAN2": {
+  "scientific_name": "Lycopodium annotinum",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LYTH2": {
+  "scientific_name": "Lysimachia thyrsiflora",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MAFU": {
+  "scientific_name": "Malus fusca",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MESU": {
+  "scientific_name": "Melica subulata",
+  "native_jurisdictions": [
+   "AK_Aleutians West"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-METR3": {
+  "scientific_name": "Menyanthes trifoliata",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MIGU": {
+  "scientific_name": "Mimulus guttatus",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MONU": {
+  "scientific_name": "Monolepis nuttalliana",
+  "native_jurisdictions": [
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_North Slope",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MYGA": {
+  "scientific_name": "Myrica gale",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-NAFL": {
+  "scientific_name": "Najas flexilis",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Denali",
+   "AK_Matanuska-Susitna",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-NULUP": {
+  "scientific_name": "Nuphar lutea subsp. polysepala",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-OSDE": {
+  "scientific_name": "Osmorhiza depauperata",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Kenai Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-OXDI3": {
+  "scientific_name": "Oxyria digyna",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-OXSP": {
+  "scientific_name": "Oxytropis splendens",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PAFI3": {
+  "scientific_name": "Parnassia fimbriata",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Sitka",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PAGO4": {
+  "scientific_name": "Papaver gorodkovii",
+  "native_jurisdictions": [
+   "AK_Nome",
+   "AK_North Slope"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PAPA8": {
+  "scientific_name": "Parnassia palustris",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PEGR2": {
+  "scientific_name": "Pedicularis groenlandica",
+  "native_jurisdictions": [
+   "AK_Kenai Peninsula",
+   "AK_Matanuska-Susitna"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHAL2": {
+  "scientific_name": "Phleum alpinum",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHAR3": {
+  "scientific_name": "Phalaris arundinacea",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PICO": {
+  "scientific_name": "Pinus contorta",
+  "native_jurisdictions": [
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kodiak Island",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PICOC": {
+  "scientific_name": "Pinus contorta var. contorta",
+  "native_jurisdictions": [
+   "AK_Haines"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PIGL": {
+  "scientific_name": "Picea glauca",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PIMA": {
+  "scientific_name": "Picea mariana",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PISI": {
+  "scientific_name": "Picea sitchensis",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POAC": {
+  "scientific_name": "Polemonium acutiflorum",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00373": {
+  "scientific_name": "Polygonum amphibium",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POBA2": {
+  "scientific_name": "Populus balsamifera",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POBAT": {
+  "scientific_name": "Populus balsamifera subsp. trichocarpa",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POGL": {
+  "scientific_name": "Poa glauca",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POGR9": {
+  "scientific_name": "Potentilla gracilis",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POLE2": {
+  "scientific_name": "Poa leptocoma",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Matanuska-Susitna",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POMA26": {
+  "scientific_name": "Poa macrantha",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00386": {
+  "scientific_name": "Poa palustris",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Sitka",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00374": {
+  "scientific_name": "Polygonum pensylvanicum",
+  "native_jurisdictions": [
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Matanuska-Susitna",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POPR": {
+  "scientific_name": "Poa pratensis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POSE": {
+  "scientific_name": "Poa secunda",
+  "native_jurisdictions": [
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POTR5": {
+  "scientific_name": "Populus tremuloides",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POVI3": {
+  "scientific_name": "Polygonum viviparum",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRIN": {
+  "scientific_name": "Primula incana",
+  "native_jurisdictions": [
+   "AK_Fairbanks North Star",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRVU": {
+  "scientific_name": "Prunella vulgaris",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PSSPS": {
+  "scientific_name": "Pseudoroegneria spicata subsp. spicata",
+  "native_jurisdictions": [
+   "AK_Fairbanks North Star",
+   "AK_Ketchikan Gateway",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RAAB": {
+  "scientific_name": "Ranunculus abortivus",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RACY": {
+  "scientific_name": "Ranunculus cymbalaria",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RAES": {
+  "scientific_name": "Ranunculus eschscholtzii",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RAFL2": {
+  "scientific_name": "Ranunculus flammula",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RAHY2": {
+  "scientific_name": "Ranunculus hyperboreus",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RAMA2": {
+  "scientific_name": "Ranunculus macounii",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kodiak Island",
+   "AK_Matanuska-Susitna",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00406": {
+  "scientific_name": "Ranunculus pensylvanicus",
+  "native_jurisdictions": [
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Matanuska-Susitna",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00408": {
+  "scientific_name": "Ranunculus sceleratus",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RIHU": {
+  "scientific_name": "Ribes hudsonianum",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RILA": {
+  "scientific_name": "Ribes lacustre",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RITR": {
+  "scientific_name": "Ribes triste",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ROAC": {
+  "scientific_name": "Rosa acicularis",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ROCU": {
+  "scientific_name": "Rorippa curvisiliqua",
+  "native_jurisdictions": [
+   "AK_Fairbanks North Star"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RONU": {
+  "scientific_name": "Rosa nutkana",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Sitka"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ROWO": {
+  "scientific_name": "Rosa woodsii",
+  "native_jurisdictions": [
+   "AK_Fairbanks North Star",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUAR": {
+  "scientific_name": "Rubus arcticus",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUAR6": {
+  "scientific_name": "Rumex arcticus",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUCH": {
+  "scientific_name": "Rubus chamaemorus",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUID": {
+  "scientific_name": "Rubus idaeus",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUIDS2": {
+  "scientific_name": "Rubus idaeus subsp. strigosus",
+  "native_jurisdictions": [
+   "AK_Fairbanks North Star",
+   "AK_Northwest Arctic",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUMA5": {
+  "scientific_name": "Ruppia maritima",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Sitka"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUPA": {
+  "scientific_name": "Rubus parviflorus",
+  "native_jurisdictions": [
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Ketchikan Gateway",
+   "AK_Sitka"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUSP": {
+  "scientific_name": "Rubus spectabilis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAAR3": {
+  "scientific_name": "Salix arbusculoides",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SACA4": {
+  "scientific_name": "Salix candida",
+  "native_jurisdictions": [
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_North Slope",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00425": {
+  "scientific_name": "Sagittaria cuneata",
+  "native_jurisdictions": [
+   "AK_Fairbanks North Star",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAIN3": {
+  "scientific_name": "Salix interior",
+  "native_jurisdictions": [
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SALUL": {
+  "scientific_name": "Salix lucida subsp. lasiandra",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAPL2": {
+  "scientific_name": "Salix planifolia",
+  "native_jurisdictions": [
+   "AK_Haines",
+   "AK_North Slope"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAPU15": {
+  "scientific_name": "Salix pulchra",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SARAR3": {
+  "scientific_name": "Sambucus racemosa var. racemosa",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Kenai Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SARI4": {
+  "scientific_name": "Salix richardsonii",
+  "native_jurisdictions": [
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SASA": {
+  "scientific_name": "Sagina saginoides",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SASC": {
+  "scientific_name": "Salix scouleriana",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00432": {
+  "scientific_name": "Schoenoplectus acutus var. acutus",
+  "native_jurisdictions": [
+   "AK_Matanuska-Susitna"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00439": {
+  "scientific_name": "Scolochloa festucacea",
+  "native_jurisdictions": [
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00437": {
+  "scientific_name": "Scirpus microcarpus",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Ketchikan Gateway",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00434": {
+  "scientific_name": "Schoenoplectus tabernaemontani",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SETR": {
+  "scientific_name": "Senecio triangularis",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SHCA": {
+  "scientific_name": "Shepherdia canadensis",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SOCA6": {
+  "scientific_name": "Solidago canadensis",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SOMU": {
+  "scientific_name": "Solidago multiradiata",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SOSC2": {
+  "scientific_name": "Sorbus scopulina",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPDO": {
+  "scientific_name": "Spiraea douglasii",
+  "native_jurisdictions": [
+   "AK_Fairbanks North Star",
+   "AK_Ketchikan Gateway"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPRO": {
+  "scientific_name": "Spiranthes romanzoffiana",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-STLO": {
+  "scientific_name": "Stellaria longifolia",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-STLO2": {
+  "scientific_name": "Stellaria longipes",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-STUM": {
+  "scientific_name": "Stellaria umbellata",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Matanuska-Susitna",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYAL": {
+  "scientific_name": "Symphoricarpos albus",
+  "native_jurisdictions": [
+   "AK_Haines"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYSUS": {
+  "scientific_name": "Symphyotrichum subspicatum var. subspicatum",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TABR2": {
+  "scientific_name": "Taxus brevifolia",
+  "native_jurisdictions": [
+   "AK_Ketchikan Gateway"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-THPL": {
+  "scientific_name": "Thuja plicata",
+  "native_jurisdictions": [
+   "AK_Ketchikan Gateway"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TRSP2": {
+  "scientific_name": "Trisetum spicatum",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TSHE": {
+  "scientific_name": "Tsuga heterophylla",
+  "native_jurisdictions": [
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Ketchikan Gateway",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TSME": {
+  "scientific_name": "Tsuga mertensiana",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TYLA": {
+  "scientific_name": "Typha latifolia",
+  "native_jurisdictions": [
+   "AK_Anchorage",
+   "AK_Denali",
+   "AK_Fairbanks North Star",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-UTMI": {
+  "scientific_name": "Utricularia minor",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VAOV": {
+  "scientific_name": "Vaccinium ovalifolium",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VAPA": {
+  "scientific_name": "Vaccinium parvifolium",
+  "native_jurisdictions": [
+   "AK_Juneau",
+   "AK_Ketchikan Gateway",
+   "AK_Sitka"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VAUL": {
+  "scientific_name": "Vaccinium uliginosum",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VAVI": {
+  "scientific_name": "Vaccinium vitis-idaea",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Sitka",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VEAM2": {
+  "scientific_name": "Veronica americana",
+  "native_jurisdictions": [
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Sitka",
+   "AK_Yakutat"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VEWO2": {
+  "scientific_name": "Veronica wormskjoldii",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Aleutians West",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIAM": {
+  "scientific_name": "Vicia americana",
+  "native_jurisdictions": [
+   "AK_Matanuska-Susitna",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIED": {
+  "scientific_name": "Viburnum edule",
+  "native_jurisdictions": [
+   "AK_Aleutians East",
+   "AK_Anchorage",
+   "AK_Bethel",
+   "AK_Bristol Bay",
+   "AK_Chugach",
+   "AK_Copper River",
+   "AK_Denali",
+   "AK_Dillingham",
+   "AK_Fairbanks North Star",
+   "AK_Haines",
+   "AK_Juneau",
+   "AK_Kenai Peninsula",
+   "AK_Ketchikan Gateway",
+   "AK_Kodiak Island",
+   "AK_Lake and Peninsula",
+   "AK_Matanuska-Susitna",
+   "AK_Nome",
+   "AK_North Slope",
+   "AK_Northwest Arctic",
+   "AK_Southeast Fairbanks",
+   "AK_Yakutat",
+   "AK_Yukon-Koyukuk"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ }
+}

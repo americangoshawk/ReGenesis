@@ -2,8 +2,8 @@
 """
 fetch_usda_counties.py
 ----------------------
-Downloads names and county records from USDA PLANTS (plants.usda.gov) for every plant that
-build_open_database.py can use, and packs them into databases/OpenStarter/sources/usda_counties.json.gz.
+Downloads names and county records from USDA PLANTS (plants.usda.gov) for every plant in
+databases/OpenStarter/sources/usda_counties.json.gz, and packs them into that file again.
 
 It asks for one plant at a time in two lines, with pauses, so about 1,900 plants take half an hour. Answers are
 kept in databases/OpenStarter/sources/usda_pages/, so after an interruption it goes on where it stopped.
@@ -19,12 +19,13 @@ import time
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
-from build_open_database import SOURCES, read_traits
+from build_open_database import SOURCES
 
 API = "https://plantsservices.sc.egov.usda.gov/api/PlantProfile"
 PAGES = SOURCES / "usda_pages"
 PAUSE, TRIES = .2, 3
-KEEP = ("Id", "AcceptedId", "Symbol", "ScientificName", "CommonName", "OtherCommonNames", "NativeStatuses", "Rank")
+KEEP = ("Id", "AcceptedId", "Symbol", "ScientificName", "CommonName", "OtherCommonNames", "NativeStatuses", "Rank",
+        "Durations", "GrowthHabits")
 
 
 def ask(url, body=None):
@@ -68,7 +69,8 @@ def pack(symbol):
 
 def main():
     PAGES.mkdir(parents=True, exist_ok=True)
-    symbols = sorted(read_traits())
+    with gzip.open(SOURCES / "usda_counties.json.gz", "rt", encoding="utf-8") as f:
+        symbols = sorted(json.load(f))      # the plants for which USDA has growing info; add symbols there to get more
     with ThreadPoolExecutor(2) as pool:
         failed = [r for r in pool.map(fetch, symbols) if r]
     done = {s: pack(s) for s in symbols if (PAGES / f"{s}.json").exists()}

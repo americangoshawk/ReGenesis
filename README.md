@@ -12,8 +12,8 @@ Choose some, and it works out how many of each fit and places them. Then watch t
 Not yet for everyone. This is an early version, and so far it has been used only on a Mac.
 
 - **There is no installer.** You need Python, and a few lines typed in a terminal: see below.
-- **There is no plant database here yet.** Without one the app opens, but cannot list plants. A starter database for the whole
-  United States, made from open sources, is being prepared.
+- **The plant data is a start.** It has 1,544 native plants of the United States, but many are missing, and some details are rough:
+  see [Plant data](#plant-data).
 - **There is no user manual.** Most buttons explain themselves when you point at them.
 
 ## What it does
@@ -44,6 +44,23 @@ py -m venv .venv
 .venv\Scripts\python -m regenesis
 ```
 
+## Plant data
+The starter database in `databases` covers all 50 states by county, and is made only from sources that may be shared:
+
+| Source | Gives | Terms |
+|---|---|---|
+| [USDA PLANTS Database](https://plants.usda.gov) | Sun, moisture, height, flower color, common names, counties | Free for any use |
+| [PhenoVision](https://doi.org/10.5281/zenodo.15306421), by Phenobase | Months of bloom, counted from flowers found in the photos of iNaturalist | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [World Checklist of Vascular Plants](https://doi.org/10.34885/rvc3-4d77), Royal Botanic Gardens, Kew | Accepted names, families, native states | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [U.S. Census Bureau](https://www.census.gov/geographies/mapping-files.html) | Counties and their outlines | Public domain |
+
+ReGenesis selected, combined and counted these data. `databases/sources.json` has the full citations. Good to know:
+
+- **Months of bloom are for the whole country,** so they can be longer than in your garden. Where too few flowers were seen, they are
+  empty.
+- **Flower colors are rough.** Swamp milkweed, for example, is listed as red.
+- **You can correct any plant,** or add your own, in the app.
+
 ## Help
 - **Found a problem?** Open an issue here, or choose Help > Report a Bug in the app.
 - **Know your local plants?** Corrections and ideas from native plant gardeners are very welcome, as issues.
@@ -61,8 +78,7 @@ posting one.
 
 - `SPEC.md` says what the app does, in detail. `mockups/index.html` shows how it was meant to look.
 - `regenesis/core` has the calculations and never uses the screen. `regenesis/ui` has the windows.
-- `databases/build` has the scripts that make a plant database from open sources: USDA PLANTS, Kew's World Checklist of Vascular
-  Plants, and the U.S. Census Bureau.
+- `databases/build` has the scripts that make the starter database.
 
 ReGenesis was designed by Michael Degerstrom and programmed with the help of Claude, an AI assistant.
 
@@ -74,4 +90,5 @@ version 3 (`LICENSE`). If you share a changed version, you must share its source
 It comes with no warranty.
 
 - The packaged app contains software by others, such as Qt and Python: see `THIRD-PARTY-LICENSES.txt`.
-- Plant data has its own terms, set by its sources. The app shows them in About ReGenesis and in Database Details.
+- Plant data has its own terms, set by its sources: see [Plant data](#plant-data). The app shows them too, in About ReGenesis and in
+  Database Details.

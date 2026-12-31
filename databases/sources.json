@@ -1,0 +1,31 @@
+{
+ "sources": [
+  {
+   "name": "USDA PLANTS Database",
+   "gives": "Growing info, common names, web pages and county records",
+   "terms": "Not copyrighted, free for any use",
+   "link": "https://plants.usda.gov",
+   "citation": "USDA, NRCS. 2026. The PLANTS Database (https://plants.usda.gov). National Plant Data Team, Greensboro, NC USA."
+  },
+  {
+   "name": "PhenoVision, by Phenobase",
+   "gives": "Months of bloom, counted from flowers found in the photos of iNaturalist",
+   "terms": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). ReGenesis counted the observations by month",
+   "link": "https://doi.org/10.5281/zenodo.15306421",
+   "citation": "Phenobase. 2025. PhenoVision machine annotations of phenology for iNaturalist plant photos, v1. Zenodo. Method: Dinnage R. et al. 2025. Methods in Ecology and Evolution, https://doi.org/10.1111/2041-210X.70081."
+  },
+  {
+   "name": "World Checklist of Vascular Plants, Royal Botanic Gardens, Kew",
+   "gives": "Accepted names, families and native states",
+   "terms": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). ReGenesis selected and combined the data",
+   "link": "https://doi.org/10.34885/rvc3-4d77",
+   "citation": "Govaerts R (ed.). 2026. WCVP: World Checklist of Vascular Plants, version 15. Facilitated by the Royal Botanic Gardens, Kew. Accessed 06 Jan 2026."
+  },
+  {
+   "name": "U.S. Census Bureau",
+   "gives": "Counties, their neighbors and outlines",
+   "terms": "Public domain",
+   "link": "https://www.census.gov/geographies/mapping-files.html"
+  }
+ ]
+}

@@ -899,6 +899,14 @@ decided 2026-12-29: **ReGenesis is under the GNU General Public License, version
 - **OpenSSL is left out of the packaged app.** ReGenesis does not use it, and the license of the version that comes with our Python conflicts with the GPL.
 - **New software in the app** needs a license that fits GPL version 3, and an entry in `THIRD-PARTY-LICENSES.txt`.
 
+## Open Starter Database
+A plant database for the 50 states, made only from sources that may be shared, for people who have no other (built 2026-12-28, better bloom months 2026-12-29). It has 1,544 native plants. `databases/build/build_open_database.py` makes it.
+
+- **USDA PLANTS:** growing info, common names and county records. Its service gives shade tolerance the wrong way round, so the script turns it back, and stops if USDA corrects it.
+- **Months of bloom** come from PhenoVision (CC BY 4.0): flowers that a computer found in dated photos from iNaturalist, in and near the United States. A plant is in bloom in its best month and in the months next to it with at least a fifth as many observations. With fewer than 10 observations the months stay empty. USDA's own bloom seasons are not used, because many are wrong.
+- **One range for the whole country,** so a plant that blooms early in the south and late in the north has a longer range than in any one place. The counts are kept by area, so months by region are possible later.
+- **Kew's World Checklist** gives the accepted names, families and native states, and the U.S. Census Bureau the counties.
+
 ## The Three Global Databases
 
 ### plant_properties.json

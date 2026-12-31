@@ -1,0 +1,7453 @@
+{
+ "USDA-ACCO4": {
+  "scientific_name": "Aconitum columbianum",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACHY": {
+  "scientific_name": "Achnatherum hymenoides",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Stanley",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACMIO": {
+  "scientific_name": "Achillea millefolium var. occidentalis",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Grant",
+   "SD_Haakon",
+   "SD_Hamlin",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jerauld",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACNE2": {
+  "scientific_name": "Acer negundo",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Buffalo",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Grant",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACNED": {
+  "scientific_name": "Achnatherum nelsonii subsp. dorei",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACSA2": {
+  "scientific_name": "Acer saccharinum",
+  "native_jurisdictions": [
+   "SD_Brule",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Grant",
+   "SD_Hughes",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Potter",
+   "SD_Sanborn"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ACSA3": {
+  "scientific_name": "Acer saccharum",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Roberts",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ADCA": {
+  "scientific_name": "Adiantum capillus-veneris",
+  "native_jurisdictions": [
+   "SD_Fall River"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ADPE": {
+  "scientific_name": "Adiantum pedatum",
+  "native_jurisdictions": [
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGEX": {
+  "scientific_name": "Agrostis exarata",
+  "native_jurisdictions": [
+   "SD_Fall River",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGGL": {
+  "scientific_name": "Agoseris glauca",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Butte",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00011": {
+  "scientific_name": "Agrimonia gryposepala",
+  "native_jurisdictions": [
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGHY": {
+  "scientific_name": "Agrostis hyemalis",
+  "native_jurisdictions": [
+   "SD_Custer"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGPA6": {
+  "scientific_name": "Agrimonia parviflora",
+  "native_jurisdictions": [
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGPE": {
+  "scientific_name": "Agrostis perennans",
+  "native_jurisdictions": [
+   "SD_Minnehaha",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AGSC5": {
+  "scientific_name": "Agrostis scabra",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Campbell",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Douglas",
+   "SD_Gregory",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hyde",
+   "SD_Lawrence",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Sanborn",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00012": {
+  "scientific_name": "Agrimonia striata",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Minnehaha",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALAE": {
+  "scientific_name": "Alopecurus aequalis",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Brookings",
+   "SD_Charles Mix",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Harding",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALCA4": {
+  "scientific_name": "Alopecurus carolinianus",
+  "native_jurisdictions": [
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Minnehaha"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALGR": {
+  "scientific_name": "Alisma gramineum",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Butte",
+   "SD_Day",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Jackson",
+   "SD_Kingsbury",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Sully"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ALTE": {
+  "scientific_name": "Allium textile",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Douglas",
+   "SD_Fall River",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Hutchinson",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Spink",
+   "SD_Todd",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-AMAL2": {
+  "scientific_name": "Amelanchier alnifolia",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brule",
+   "SD_Campbell",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00020": {
+  "scientific_name": "Amorpha canescens",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Hanson",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00019": {
+  "scientific_name": "Ammannia coccinea",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00023": {
+  "scientific_name": "Andropogon gerardii",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Butte",
+   "SD_Clark",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Douglas",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ANHA": {
+  "scientific_name": "Andropogon hallii",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Pennington",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00022": {
+  "scientific_name": "Anaphalis margaritacea",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ANMI3": {
+  "scientific_name": "Antennaria microphylla",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Custer",
+   "SD_Hamlin",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Stanley",
+   "SD_Turner",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ANMU": {
+  "scientific_name": "Anemone multifida",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00030": {
+  "scientific_name": "Antennaria neglecta",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Buffalo",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00033": {
+  "scientific_name": "Apocynum cannabinum",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Douglas",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARAN7": {
+  "scientific_name": "Argentina anserina",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Codington",
+   "SD_Day",
+   "SD_Hamlin",
+   "SD_Lake",
+   "SD_Lincoln",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARCA13": {
+  "scientific_name": "Artemisia cana",
+  "native_jurisdictions": [
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Clay",
+   "SD_Corson",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Stanley",
+   "SD_Union",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARCO9": {
+  "scientific_name": "Arnica cordifolia",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARFR4": {
+  "scientific_name": "Artemisia frigida",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_McPherson",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Walworth",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARFU3": {
+  "scientific_name": "Arnica fulgens",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00042": {
+  "scientific_name": "Artemisia ludoviciana",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Butte",
+   "SD_Clark",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Grant",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Meade",
+   "SD_Miner",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARNU2": {
+  "scientific_name": "Aralia nudicaulis",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Day",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARPO2": {
+  "scientific_name": "Argemone polyanthemos",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Pennington",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARPUL": {
+  "scientific_name": "Aristida purpurea var. longiseta",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00038": {
+  "scientific_name": "Arisaema triphyllum",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Deuel",
+   "SD_Grant",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Roberts",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARTR2": {
+  "scientific_name": "Artemisia tridentata",
+  "native_jurisdictions": [
+   "SD_Brule",
+   "SD_Butte",
+   "SD_Fall River",
+   "SD_Harding"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ARUV": {
+  "scientific_name": "Arctostaphylos uva-ursi",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ASAG2": {
+  "scientific_name": "Astragalus agrestis",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Butte",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Edmunds",
+   "SD_Harding",
+   "SD_Marshall",
+   "SD_Meade",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00054": {
+  "scientific_name": "Astragalus canadensis",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00046": {
+  "scientific_name": "Asclepias incarnata",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Charles Mix",
+   "SD_Clark",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Jackson",
+   "SD_Lake",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Minnehaha",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ASPU9": {
+  "scientific_name": "Astragalus purshii",
+  "native_jurisdictions": [
+   "SD_Butte",
+   "SD_Spink"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00048": {
+  "scientific_name": "Asclepias speciosa",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Haakon",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Miner",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Tripp",
+   "SD_Walworth",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00051": {
+  "scientific_name": "Asclepias tuberosa",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Fall River",
+   "SD_Lincoln",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ATCA2": {
+  "scientific_name": "Atriplex canescens",
+  "native_jurisdictions": [
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Corson",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jackson",
+   "SD_Pennington",
+   "SD_Stanley"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ATGA": {
+  "scientific_name": "Atriplex gardneri",
+  "native_jurisdictions": [
+   "SD_Brule",
+   "SD_Butte",
+   "SD_Dewey",
+   "SD_Harding",
+   "SD_Mellette",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BARO": {
+  "scientific_name": "Bacopa rotundifolia",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Butte",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Gregory",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Jerauld",
+   "SD_Lincoln",
+   "SD_Sanborn",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BASA3": {
+  "scientific_name": "Balsamorhiza sagittata",
+  "native_jurisdictions": [
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BEOC2": {
+  "scientific_name": "Betula occidentalis",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BEPA": {
+  "scientific_name": "Betula papyrifera",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Custer",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00064": {
+  "scientific_name": "Bidens cernua",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Hamlin",
+   "SD_Hanson",
+   "SD_Hutchinson",
+   "SD_Hyde",
+   "SD_Jerauld",
+   "SD_Kingsbury",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Meade",
+   "SD_Miner",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00065": {
+  "scientific_name": "Bidens connata",
+  "native_jurisdictions": [
+   "SD_Grant",
+   "SD_Roberts",
+   "SD_Sanborn"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00066": {
+  "scientific_name": "Bidens frondosa",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clark",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Hamlin",
+   "SD_Hanson",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Kingsbury",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Meade",
+   "SD_Miner",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BITR": {
+  "scientific_name": "Bidens tripartita",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brown",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Corson",
+   "SD_Davison",
+   "SD_Dewey",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Hanson",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Hyde",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Potter",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00073": {
+  "scientific_name": "Boltonia asteroides",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Clay",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Douglas",
+   "SD_Edmunds",
+   "SD_Grant",
+   "SD_Hyde",
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00074": {
+  "scientific_name": "Bouteloua curtipendula",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Charles Mix",
+   "SD_Clark",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Dewey",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00071": {
+  "scientific_name": "Boehmeria cylindrica",
+  "native_jurisdictions": [
+   "SD_Clay"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00075": {
+  "scientific_name": "Bouteloua gracilis",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Dewey",
+   "SD_Douglas",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Haakon",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BOHI2": {
+  "scientific_name": "Bouteloua hirsuta",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Haakon",
+   "SD_Hutchinson",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BOVI": {
+  "scientific_name": "Botrychium virginianum",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00077": {
+  "scientific_name": "Bromus ciliatus",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Sanborn"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00078": {
+  "scientific_name": "Bromus kalmii",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-BRMA4": {
+  "scientific_name": "Bromus marginatus",
+  "native_jurisdictions": [
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00088": {
+  "scientific_name": "Campanulastrum americanum",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Lincoln",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAAN7": {
+  "scientific_name": "Castilleja angustifolia",
+  "native_jurisdictions": [
+   "SD_Fall River"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAAP2": {
+  "scientific_name": "Campanula aparinoides",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Day",
+   "SD_Meade",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00091": {
+  "scientific_name": "Carex aquatilis",
+  "native_jurisdictions": [
+   "SD_Corson",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00092": {
+  "scientific_name": "Carex atherodes",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clark",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Spink",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAAU3": {
+  "scientific_name": "Carex aurea",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00093": {
+  "scientific_name": "Carex bebbii",
+  "native_jurisdictions": [
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Edmunds",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CABE3": {
+  "scientific_name": "Carex bella",
+  "native_jurisdictions": [
+   "SD_Custer"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00094": {
+  "scientific_name": "Carex bicknellii",
+  "native_jurisdictions": [
+   "SD_Brown",
+   "SD_Codington",
+   "SD_Marshall",
+   "SD_Potter",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00095": {
+  "scientific_name": "Carex blanda",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Custer",
+   "SD_Lincoln",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CABU3": {
+  "scientific_name": "Cardamine bulbosa",
+  "native_jurisdictions": [
+   "SD_Codington",
+   "SD_Deuel",
+   "SD_Lincoln",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CACA12": {
+  "scientific_name": "Carex capillaris",
+  "native_jurisdictions": [
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00082": {
+  "scientific_name": "Calamagrostis canadensis",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00103": {
+  "scientific_name": "Carex cristatella",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Minnehaha",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CADE9": {
+  "scientific_name": "Carex deweyana",
+  "native_jurisdictions": [
+   "SD_Custer"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CADI6": {
+  "scientific_name": "Carex disperma",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CADO2": {
+  "scientific_name": "Carex douglasii",
+  "native_jurisdictions": [
+   "SD_Hutchinson",
+   "SD_Sanborn",
+   "SD_Spink"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAFI": {
+  "scientific_name": "Carex filifolia",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jerauld",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00112": {
+  "scientific_name": "Carex granularis",
+  "native_jurisdictions": [
+   "SD_Lawrence",
+   "SD_Marshall"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00118": {
+  "scientific_name": "Carex interior",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00119": {
+  "scientific_name": "Carex intumescens",
+  "native_jurisdictions": [
+   "SD_Custer"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00121": {
+  "scientific_name": "Carex lacustris",
+  "native_jurisdictions": [
+   "SD_Day"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CALE10": {
+  "scientific_name": "Carex leptalea",
+  "native_jurisdictions": [
+   "SD_Custer"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00083": {
+  "scientific_name": "Calamovilfa longifolia",
+  "native_jurisdictions": [
+   "SD_Brown",
+   "SD_Butte",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAMI7": {
+  "scientific_name": "Carex microptera",
+  "native_jurisdictions": [
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Stanley",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CANE2": {
+  "scientific_name": "Carex nebrascensis",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00086": {
+  "scientific_name": "Caltha palustris",
+  "native_jurisdictions": [
+   "SD_Codington",
+   "SD_Deuel",
+   "SD_Marshall",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAPA52": {
+  "scientific_name": "Callitriche palustris",
+  "native_jurisdictions": [
+   "SD_Day",
+   "SD_Marshall",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CAPR5": {
+  "scientific_name": "Carex praegracilis",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Butte",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Harding",
+   "SD_Jerauld",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CARA2": {
+  "scientific_name": "Campsis radicans",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CARO5": {
+  "scientific_name": "Carex rossii",
+  "native_jurisdictions": [
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00139": {
+  "scientific_name": "Carex scoparia",
+  "native_jurisdictions": [
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00152": {
+  "scientific_name": "Castilleja sessiliflora",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Butte",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Hutchinson",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Meade",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00140": {
+  "scientific_name": "Carex sparganioides",
+  "native_jurisdictions": [
+   "SD_Lincoln",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CASP8": {
+  "scientific_name": "Catalpa speciosa",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Lincoln",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00143": {
+  "scientific_name": "Carex stipata",
+  "native_jurisdictions": [
+   "SD_Charles Mix",
+   "SD_Custer",
+   "SD_Gregory",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00144": {
+  "scientific_name": "Carex stricta",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Hanson",
+   "SD_Pennington",
+   "SD_Todd",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CASTI3": {
+  "scientific_name": "Calamagrostis stricta subsp. inexpansa",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Campbell",
+   "SD_Clark",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Grant",
+   "SD_Harding",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00145": {
+  "scientific_name": "Carex tenera",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00153": {
+  "scientific_name": "Caulophyllum thalictroides",
+  "native_jurisdictions": [
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00149": {
+  "scientific_name": "Carex utriculata",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Day",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Tripp"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00150": {
+  "scientific_name": "Carex vulpinoidea",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Edmunds",
+   "SD_Faulk",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Harding",
+   "SD_Kingsbury",
+   "SD_Lake",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CEMO2": {
+  "scientific_name": "Cercocarpus montanus",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CEOC": {
+  "scientific_name": "Celtis occidentalis",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Brule",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Haakon",
+   "SD_Jackson",
+   "SD_Lyman",
+   "SD_Stanley",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CESC": {
+  "scientific_name": "Celastrus scandens",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CEVE": {
+  "scientific_name": "Ceanothus velutinus",
+  "native_jurisdictions": [
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00156": {
+  "scientific_name": "Chamaecrista fasciculata",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Lincoln",
+   "SD_Minnehaha",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CHRU": {
+  "scientific_name": "Chenopodium rubrum",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Campbell",
+   "SD_Clark",
+   "SD_Clay",
+   "SD_Hughes",
+   "SD_Kingsbury",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Spink"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CHUM": {
+  "scientific_name": "Chimaphila umbellata",
+  "native_jurisdictions": [
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CIAL": {
+  "scientific_name": "Circaea alpina",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CILA2": {
+  "scientific_name": "Cinna latifolia",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CLLI2": {
+  "scientific_name": "Clematis ligusticifolia",
+  "native_jurisdictions": [
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Pennington",
+   "SD_Stanley"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00372": {
+  "scientific_name": "Cleome serrulata",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Clay",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Pennington",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00167": {
+  "scientific_name": "Clematis virginiana",
+  "native_jurisdictions": [
+   "SD_Dewey",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Roberts",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COAM3": {
+  "scientific_name": "Corylus americana",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COCA13": {
+  "scientific_name": "Cornus canadensis",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COCA5": {
+  "scientific_name": "Conyza canadensis",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Potter",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COCO6": {
+  "scientific_name": "Corylus cornuta",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CODR": {
+  "scientific_name": "Cornus drummondii",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Gregory",
+   "SD_Lincoln",
+   "SD_Roberts",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COPA3": {
+  "scientific_name": "Collinsia parviflora",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CORA6": {
+  "scientific_name": "Cornus racemosa",
+  "native_jurisdictions": [
+   "SD_Brule",
+   "SD_Clay",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COSES": {
+  "scientific_name": "Cornus sericea subsp. sericea",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-COTI3": {
+  "scientific_name": "Coreopsis tinctoria",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Edmunds",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Hand",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Lyman",
+   "SD_Perkins",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CROC": {
+  "scientific_name": "Crepis occidentalis",
+  "native_jurisdictions": [
+   "SD_Butte",
+   "SD_Harding",
+   "SD_Jackson"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CRRU3": {
+  "scientific_name": "Crepis runcinata",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Tripp"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYAC2": {
+  "scientific_name": "Cyperus acuminatus",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brule",
+   "SD_Clay",
+   "SD_Custer",
+   "SD_Jackson",
+   "SD_Mellette",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYBI6": {
+  "scientific_name": "Cyperus bipartitus",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYER2": {
+  "scientific_name": "Cyperus erythrorhizos",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Corson",
+   "SD_Davison",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Hutchinson",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Mellette",
+   "SD_Spink",
+   "SD_Todd",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYES": {
+  "scientific_name": "Cyperus esculentus",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYOD": {
+  "scientific_name": "Cyperus odoratus",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Day",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Hutchinson",
+   "SD_Jerauld",
+   "SD_Kingsbury",
+   "SD_Lake",
+   "SD_Mellette",
+   "SD_Miner",
+   "SD_Roberts",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-CYST": {
+  "scientific_name": "Cyperus strigosus",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Gregory"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DACAC": {
+  "scientific_name": "Dalea candida var. candida",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Hamlin",
+   "SD_Hutchinson",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DAIN": {
+  "scientific_name": "Danthonia intermedia",
+  "native_jurisdictions": [
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00187": {
+  "scientific_name": "Desmanthus illinoensis",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brule",
+   "SD_Clay",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Todd",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-DISP": {
+  "scientific_name": "Distichlis spicata",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Charles Mix",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ECPR": {
+  "scientific_name": "Eclipta prostrata",
+  "native_jurisdictions": [
+   "SD_Hutchinson"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00201": {
+  "scientific_name": "Eleocharis acicularis",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Butte",
+   "SD_Clay",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Douglas",
+   "SD_Haakon",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jackson",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00205": {
+  "scientific_name": "Elymus canadensis",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Charles Mix",
+   "SD_Clark",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Miner",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELCO2": {
+  "scientific_name": "Eleocharis compressa",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Brookings",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Meade",
+   "SD_Minnehaha"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELEL5": {
+  "scientific_name": "Elymus elymoides",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Stanley"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELGL": {
+  "scientific_name": "Elymus glaucus",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Day",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELLAL": {
+  "scientific_name": "Elymus lanceolatus subsp. lanceolatus",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Mellette",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00204": {
+  "scientific_name": "Eleocharis palustris",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Charles Mix",
+   "SD_Codington",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Haakon",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hyde",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELRO2": {
+  "scientific_name": "Eleocharis rostellata",
+  "native_jurisdictions": [
+   "SD_Fall River"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ELTRT": {
+  "scientific_name": "Elymus trachycaulus subsp. trachycaulus",
+  "native_jurisdictions": [
+   "SD_McPherson"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00210": {
+  "scientific_name": "Elymus virginicus",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Buffalo",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Hutchinson",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Miner",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00212": {
+  "scientific_name": "Epilobium coloratum",
+  "native_jurisdictions": [
+   "SD_Clark",
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Marshall"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EPLE2": {
+  "scientific_name": "Epilobium leptophyllum",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Custer",
+   "SD_Grant",
+   "SD_Harding",
+   "SD_Minnehaha",
+   "SD_Todd",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EQAR": {
+  "scientific_name": "Equisetum arvense",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Buffalo",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EQFL": {
+  "scientific_name": "Equisetum fluviatile",
+  "native_jurisdictions": [
+   "SD_Grant"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EQLA": {
+  "scientific_name": "Equisetum laevigatum",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Hamlin",
+   "SD_Harding",
+   "SD_Hutchinson",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Sully",
+   "SD_Tripp",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-EQSY": {
+  "scientific_name": "Equisetum sylvaticum",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00216": {
+  "scientific_name": "Eriophorum angustifolium",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Codington",
+   "SD_Custer"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERCO4": {
+  "scientific_name": "Erigeron compositus",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERHY": {
+  "scientific_name": "Eragrostis hypnoides",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Clay",
+   "SD_Hutchinson",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Spink"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERNAN5": {
+  "scientific_name": "Ericameria nauseosa subsp. nauseosa",
+  "native_jurisdictions": [
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Jackson"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERPH": {
+  "scientific_name": "Erigeron philadelphicus",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Fall River",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Todd",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00214": {
+  "scientific_name": "Eragrostis spectabilis",
+  "native_jurisdictions": [
+   "SD_Brown",
+   "SD_Clay",
+   "SD_Gregory",
+   "SD_Sanborn",
+   "SD_Tripp",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERST3": {
+  "scientific_name": "Erigeron strigosus",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Douglas",
+   "SD_Faulk",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Hamlin",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_McPherson",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ERTR3": {
+  "scientific_name": "Eragrostis trichodes",
+  "native_jurisdictions": [
+   "SD_Todd",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FEID": {
+  "scientific_name": "Festuca idahoensis",
+  "native_jurisdictions": [
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FESU": {
+  "scientific_name": "Festuca subulata",
+  "native_jurisdictions": [
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00233": {
+  "scientific_name": "Festuca subverticillata",
+  "native_jurisdictions": [
+   "SD_Grant",
+   "SD_Lincoln",
+   "SD_Roberts",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-FRPE": {
+  "scientific_name": "Fraxinus pennsylvanica",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GAAR": {
+  "scientific_name": "Gaillardia aristata",
+  "native_jurisdictions": [
+   "SD_Brown",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Hamlin",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00236": {
+  "scientific_name": "Galium boreale",
+  "native_jurisdictions": [
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Grant",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Meade",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GAOB": {
+  "scientific_name": "Galium obtusum",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Clay",
+   "SD_Codington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GAPU": {
+  "scientific_name": "Gaillardia pulchella",
+  "native_jurisdictions": [
+   "SD_Day",
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GATR2": {
+  "scientific_name": "Galium trifidum",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Day",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00237": {
+  "scientific_name": "Gentiana andrewsii",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Deuel",
+   "SD_Meade",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00244": {
+  "scientific_name": "Geum canadense",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Roberts",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GEMA4": {
+  "scientific_name": "Geum macrophyllum",
+  "native_jurisdictions": [
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Spink"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GERI": {
+  "scientific_name": "Geranium richardsonii",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GERI2": {
+  "scientific_name": "Geum rivale",
+  "native_jurisdictions": [
+   "SD_Day",
+   "SD_Meade"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00245": {
+  "scientific_name": "Geum triflorum",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Hamlin",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GEVI2": {
+  "scientific_name": "Geranium viscosissimum",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GLBO": {
+  "scientific_name": "Glyceria borealis",
+  "native_jurisdictions": [
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00249": {
+  "scientific_name": "Glycyrrhiza lepidota",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Douglas",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00248": {
+  "scientific_name": "Glyceria striata",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Charles Mix",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GLTR": {
+  "scientific_name": "Gleditsia triacanthos",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Clay",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GUSA2": {
+  "scientific_name": "Gutierrezia sarothrae",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Walworth",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-GYDI": {
+  "scientific_name": "Gymnocladus dioicus",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Lincoln",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HEAL": {
+  "scientific_name": "Hedysarum alpinum",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HECOC8": {
+  "scientific_name": "Hesperostipa comata subsp. comata",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Douglas",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Jerauld",
+   "SD_Lawrence",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HECU3": {
+  "scientific_name": "Heliotropium curassavicum",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Meade",
+   "SD_Spink"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00253": {
+  "scientific_name": "Helianthus grosseserratus",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Hamlin",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00262": {
+  "scientific_name": "Heracleum maximum",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HENU": {
+  "scientific_name": "Helianthus nuttallii",
+  "native_jurisdictions": [
+   "SD_Butte",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Faulk",
+   "SD_Haakon",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Spink",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00263": {
+  "scientific_name": "Hesperostipa spartea",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Grant",
+   "SD_Hanson",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HETU": {
+  "scientific_name": "Helianthus tuberosus",
+  "native_jurisdictions": [
+   "SD_Brown",
+   "SD_Buffalo",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Hughes",
+   "SD_Lawrence",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Tripp",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00264": {
+  "scientific_name": "Heterotheca villosa",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Buffalo",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Haakon",
+   "SD_Hamlin",
+   "SD_Harding",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HIAL2": {
+  "scientific_name": "Hieracium albiflorum",
+  "native_jurisdictions": [
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HIVU2": {
+  "scientific_name": "Hippuris vulgaris",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HOPU": {
+  "scientific_name": "Hordeum pusillum",
+  "native_jurisdictions": [
+   "SD_Charles Mix",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Pennington",
+   "SD_Todd",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-HYHI2": {
+  "scientific_name": "Hypoxis hirsuta",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Deuel",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Tripp"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00278": {
+  "scientific_name": "Impatiens capensis",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00279": {
+  "scientific_name": "Impatiens pallida",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Lincoln",
+   "SD_Minnehaha",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-IRMI": {
+  "scientific_name": "Iris missouriensis",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUAR4": {
+  "scientific_name": "Juncus articulatus",
+  "native_jurisdictions": [
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUBU": {
+  "scientific_name": "Juncus bufonius",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Harding",
+   "SD_Pennington",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUCO6": {
+  "scientific_name": "Juniperus communis",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Spink"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUHO2": {
+  "scientific_name": "Juniperus horizontalis",
+  "native_jurisdictions": [
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Mellette"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00288": {
+  "scientific_name": "Juncus interior",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Brown",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Sanborn"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JULO": {
+  "scientific_name": "Juncus longistylis",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUMA4": {
+  "scientific_name": "Juncus marginatus",
+  "native_jurisdictions": [
+   "SD_Custer"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUNI": {
+  "scientific_name": "Juglans nigra",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Lincoln",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00289": {
+  "scientific_name": "Juncus nodosus",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUSC2": {
+  "scientific_name": "Juniperus scopulorum",
+  "native_jurisdictions": [
+   "SD_Brule",
+   "SD_Fall River",
+   "SD_Haakon",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00290": {
+  "scientific_name": "Juncus tenuis",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Custer",
+   "SD_Dewey",
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00291": {
+  "scientific_name": "Juncus torreyi",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Buffalo",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Hamlin",
+   "SD_Jackson",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-JUVI": {
+  "scientific_name": "Juniperus virginiana",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Jackson",
+   "SD_Mellette",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00292": {
+  "scientific_name": "Koeleria macrantha",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Haakon",
+   "SD_Hamlin",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Hutchinson",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-KRLA2": {
+  "scientific_name": "Krascheninnikovia lanata",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Pennington",
+   "SD_Stanley"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LECI4": {
+  "scientific_name": "Leymus cinereus",
+  "native_jurisdictions": [
+   "SD_Pennington",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LEFUF": {
+  "scientific_name": "Leptochloa fusca subsp. fascicularis",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Kingsbury",
+   "SD_Mellette"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00297": {
+  "scientific_name": "Leersia oryzoides",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Davison",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Roberts",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LETR": {
+  "scientific_name": "Lemna trisulca",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Clark",
+   "SD_Codington",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Douglas",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LEVI2": {
+  "scientific_name": "Leersia virginica",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Lincoln"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LICO5": {
+  "scientific_name": "Listera convallarioides",
+  "native_jurisdictions": [
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LILE3": {
+  "scientific_name": "Linum lewisii",
+  "native_jurisdictions": [
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00303": {
+  "scientific_name": "Liatris punctata",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Miner",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00304": {
+  "scientific_name": "Liatris pycnostachya",
+  "native_jurisdictions": [
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LOMA3": {
+  "scientific_name": "Lomatium macrocarpum",
+  "native_jurisdictions": [
+   "SD_Harding"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LUAR3": {
+  "scientific_name": "Lupinus argenteus",
+  "native_jurisdictions": [
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00317": {
+  "scientific_name": "Lycopus americanus",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Kingsbury",
+   "SD_Lincoln",
+   "SD_McCook",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00318": {
+  "scientific_name": "Lycopus asper",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Codington",
+   "SD_Day",
+   "SD_Hamlin",
+   "SD_Kingsbury",
+   "SD_Lake",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Miner",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-LYTH2": {
+  "scientific_name": "Lysimachia thyrsiflora",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Day",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MAIO": {
+  "scientific_name": "Malus ioensis",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Lincoln"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MARE11": {
+  "scientific_name": "Mahonia repens",
+  "native_jurisdictions": [
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MATA2": {
+  "scientific_name": "Machaeranthera tanacetifolia",
+  "native_jurisdictions": [
+   "SD_Fall River",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MECI3": {
+  "scientific_name": "Mertensia ciliata",
+  "native_jurisdictions": [
+   "SD_Stanley"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MEDE2": {
+  "scientific_name": "Mentzelia decapetala",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-METR3": {
+  "scientific_name": "Menyanthes trifoliata",
+  "native_jurisdictions": [
+   "SD_Brookings"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MIGU": {
+  "scientific_name": "Mimulus guttatus",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Roberts",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00332": {
+  "scientific_name": "Monarda fistulosa",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MONU": {
+  "scientific_name": "Monolepis nuttalliana",
+  "native_jurisdictions": [
+   "SD_Corson",
+   "SD_Dewey",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Lyman",
+   "SD_Pennington",
+   "SD_Spink",
+   "SD_Stanley"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUAS": {
+  "scientific_name": "Muhlenbergia asperifolia",
+  "native_jurisdictions": [
+   "SD_Brown",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Hamlin",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Kingsbury",
+   "SD_Minnehaha",
+   "SD_Perkins",
+   "SD_Spink",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUCU3": {
+  "scientific_name": "Muhlenbergia cuspidata",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Clay",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Hutchinson",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Todd",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUFR2": {
+  "scientific_name": "Muhlenbergia frondosa",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Lincoln",
+   "SD_Minnehaha",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00334": {
+  "scientific_name": "Muhlenbergia mexicana",
+  "native_jurisdictions": [
+   "SD_Kingsbury",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUPU2": {
+  "scientific_name": "Muhlenbergia pungens",
+  "native_jurisdictions": [
+   "SD_Bennett"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00335": {
+  "scientific_name": "Muhlenbergia racemosa",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brown",
+   "SD_Buffalo",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Grant",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jerauld",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Miner",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MURI": {
+  "scientific_name": "Muhlenbergia richardsonis",
+  "native_jurisdictions": [
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MUSY": {
+  "scientific_name": "Muhlenbergia sylvatica",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Lincoln",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-MYMI2": {
+  "scientific_name": "Myosurus minimus",
+  "native_jurisdictions": [
+   "SD_Butte",
+   "SD_Kingsbury",
+   "SD_Mellette",
+   "SD_Sanborn",
+   "SD_Spink"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-NAFL": {
+  "scientific_name": "Najas flexilis",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Codington",
+   "SD_Day",
+   "SD_Marshall",
+   "SD_Roberts",
+   "SD_Spink"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-NAGU": {
+  "scientific_name": "Najas guadalupensis",
+  "native_jurisdictions": [
+   "SD_Brule",
+   "SD_Butte",
+   "SD_Charles Mix",
+   "SD_Douglas",
+   "SD_Hughes",
+   "SD_Lincoln",
+   "SD_Meade",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00337": {
+  "scientific_name": "Nassella viridula",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Campbell",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Douglas",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00339": {
+  "scientific_name": "Oenothera biennis",
+  "native_jurisdictions": [
+   "SD_Brown",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-OPPO": {
+  "scientific_name": "Opuntia polyacantha",
+  "native_jurisdictions": [
+   "SD_Brule",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Jackson"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00350": {
+  "scientific_name": "Orthocarpus luteus",
+  "native_jurisdictions": [
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Perkins"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-OSDE": {
+  "scientific_name": "Osmorhiza depauperata",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-OSVI": {
+  "scientific_name": "Ostrya virginiana",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Custer",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00356": {
+  "scientific_name": "Oxytropis lambertii",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Butte",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Dewey",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_McCook",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PACA15": {
+  "scientific_name": "Packera cana",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Mellette",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PADI": {
+  "scientific_name": "Panicum dichotomiflorum",
+  "native_jurisdictions": [
+   "SD_Hutchinson"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PAPA8": {
+  "scientific_name": "Parnassia palustris",
+  "native_jurisdictions": [
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PAQU2": {
+  "scientific_name": "Parthenocissus quinquefolia",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Gregory",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PASM": {
+  "scientific_name": "Pascopyrum smithii",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Butte",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Hutchinson",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00359": {
+  "scientific_name": "Panicum virgatum",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Charles Mix",
+   "SD_Clark",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Hamlin",
+   "SD_Hand",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jerauld",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PEAN4": {
+  "scientific_name": "Penstemon angustifolius",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Butte",
+   "SD_Corson",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Todd",
+   "SD_Tripp"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00362": {
+  "scientific_name": "Pedicularis canadensis",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Codington",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Hanson",
+   "SD_Marshall",
+   "SD_Miner",
+   "SD_Moody",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PEGL3": {
+  "scientific_name": "Penstemon glaber",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Charles Mix",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00371": {
+  "scientific_name": "Penthorum sedoides",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Minnehaha",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHAL2": {
+  "scientific_name": "Phleum alpinum",
+  "native_jurisdictions": [
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHAR3": {
+  "scientific_name": "Phalaris arundinacea",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Douglas",
+   "SD_Edmunds",
+   "SD_Faulk",
+   "SD_Hamlin",
+   "SD_Harding",
+   "SD_Hutchinson",
+   "SD_Jerauld",
+   "SD_Kingsbury",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHAU7": {
+  "scientific_name": "Phragmites australis",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Fall River",
+   "SD_Hamlin",
+   "SD_Hughes",
+   "SD_Kingsbury",
+   "SD_Lake",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Spink",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00379": {
+  "scientific_name": "Phlox divaricata",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Minnehaha"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHHA": {
+  "scientific_name": "Phacelia hastata",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PHOP": {
+  "scientific_name": "Physocarpus opulifolius",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Pennington",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PICO": {
+  "scientific_name": "Pinus contorta",
+  "native_jurisdictions": [
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PIFL2": {
+  "scientific_name": "Pinus flexilis",
+  "native_jurisdictions": [
+   "SD_Custer"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PIGL": {
+  "scientific_name": "Picea glauca",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PLPA2": {
+  "scientific_name": "Plantago patagonica",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Hand",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Kingsbury",
+   "SD_Lyman",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Potter",
+   "SD_Sanborn",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00373": {
+  "scientific_name": "Polygonum amphibium",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brown",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Douglas",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Hutchinson",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Miner",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POAN3": {
+  "scientific_name": "Populus angustifolia",
+  "native_jurisdictions": [
+   "SD_Fall River",
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00195": {
+  "scientific_name": "Potentilla arguta",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Jerauld",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POBA2": {
+  "scientific_name": "Populus balsamifera",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Custer",
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PODE3": {
+  "scientific_name": "Populus deltoides",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Butte",
+   "SD_Charles Mix",
+   "SD_Codington",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_McCook",
+   "SD_McPherson",
+   "SD_Pennington",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PODEM": {
+  "scientific_name": "Populus deltoides subsp. monilifera",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Butte",
+   "SD_Charles Mix",
+   "SD_Codington",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_McCook",
+   "SD_McPherson",
+   "SD_Pennington",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PODI": {
+  "scientific_name": "Potamogeton diversifolius",
+  "native_jurisdictions": [
+   "SD_Charles Mix",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Sanborn"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POFE": {
+  "scientific_name": "Poa fendleriana",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POGR9": {
+  "scientific_name": "Potentilla gracilis",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00386": {
+  "scientific_name": "Poa palustris",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Sanborn",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00374": {
+  "scientific_name": "Polygonum pensylvanicum",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Douglas",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jerauld",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Spink",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POPR": {
+  "scientific_name": "Poa pratensis",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POSE": {
+  "scientific_name": "Poa secunda",
+  "native_jurisdictions": [
+   "SD_Butte",
+   "SD_Fall River",
+   "SD_Jackson",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POSY": {
+  "scientific_name": "Poa sylvestris",
+  "native_jurisdictions": [
+   "SD_Lincoln",
+   "SD_Marshall"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POTR5": {
+  "scientific_name": "Populus tremuloides",
+  "native_jurisdictions": [
+   "SD_Butte",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-POVI3": {
+  "scientific_name": "Polygonum viviparum",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRAM": {
+  "scientific_name": "Prunus americana",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRPE2": {
+  "scientific_name": "Prunus pensylvanica",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRPU3": {
+  "scientific_name": "Prunus pumila",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Butte",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Perkins",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRPUB": {
+  "scientific_name": "Prunus pumila var. besseyi",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Butte",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Perkins",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRVI": {
+  "scientific_name": "Prunus virginiana",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clark",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Douglas",
+   "SD_Fall River",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Hamlin",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jackson",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PRVU": {
+  "scientific_name": "Prunella vulgaris",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-PUNU2": {
+  "scientific_name": "Puccinellia nuttalliana",
+  "native_jurisdictions": [
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-QUMA2": {
+  "scientific_name": "Quercus macrocarpa",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RAAB": {
+  "scientific_name": "Ranunculus abortivus",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Custer",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Spink",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00409": {
+  "scientific_name": "Ratibida columnifera",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clark",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Hamlin",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RACY": {
+  "scientific_name": "Ranunculus cymbalaria",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Harding",
+   "SD_Kingsbury",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RAGL": {
+  "scientific_name": "Ranunculus glaberrimus",
+  "native_jurisdictions": [
+   "SD_Haakon",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RAMA2": {
+  "scientific_name": "Ranunculus macounii",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00406": {
+  "scientific_name": "Ranunculus pensylvanicus",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00410": {
+  "scientific_name": "Ratibida pinnata",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Lincoln",
+   "SD_Minnehaha",
+   "SD_Roberts",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00408": {
+  "scientific_name": "Ranunculus sceleratus",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RHAL": {
+  "scientific_name": "Rhamnus alnifolia",
+  "native_jurisdictions": [
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RHGL": {
+  "scientific_name": "Rhus glabra",
+  "native_jurisdictions": [
+   "SD_Buffalo",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Gregory",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RHTR": {
+  "scientific_name": "Rhus trilobata",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Clay",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RIAU": {
+  "scientific_name": "Ribes aureum",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Spink",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RICE": {
+  "scientific_name": "Ribes cereum",
+  "native_jurisdictions": [
+   "SD_Butte",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RILA": {
+  "scientific_name": "Ribes lacustre",
+  "native_jurisdictions": [
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ROAC": {
+  "scientific_name": "Rosa acicularis",
+  "native_jurisdictions": [
+   "SD_Charles Mix",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ROSI2": {
+  "scientific_name": "Rorippa sinuata",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Davison",
+   "SD_Douglas",
+   "SD_Fall River",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Jerauld",
+   "SD_Meade",
+   "SD_Miner",
+   "SD_Pennington",
+   "SD_Potter",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ROWO": {
+  "scientific_name": "Rosa woodsii",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Butte",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00417": {
+  "scientific_name": "Rudbeckia hirta",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Fall River",
+   "SD_Hamlin",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUID": {
+  "scientific_name": "Rubus idaeus",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUIDS2": {
+  "scientific_name": "Rubus idaeus subsp. strigosus",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00418": {
+  "scientific_name": "Rudbeckia laciniata",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Day",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUOC": {
+  "scientific_name": "Rubus occidentalis",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-RUPA": {
+  "scientific_name": "Rubus parviflorus",
+  "native_jurisdictions": [
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAAM2": {
+  "scientific_name": "Salix amygdaloides",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_McCook",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SACA4": {
+  "scientific_name": "Salix candida",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Kingsbury",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00425": {
+  "scientific_name": "Sagittaria cuneata",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Butte",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Harding",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Kingsbury",
+   "SD_Lincoln",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SADI": {
+  "scientific_name": "Salix discolor",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAER": {
+  "scientific_name": "Salix eriocephala",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Charles Mix",
+   "SD_Codington",
+   "SD_Gregory",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAHU2": {
+  "scientific_name": "Salix humilis",
+  "native_jurisdictions": [
+   "SD_Minnehaha",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAIN3": {
+  "scientific_name": "Salix interior",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Douglas",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Hamlin",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00426": {
+  "scientific_name": "Sagittaria latifolia",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Fall River",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Lyman",
+   "SD_McPherson",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SALU": {
+  "scientific_name": "Salix lucida",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SANIC4": {
+  "scientific_name": "Sambucus nigra subsp. canadensis",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Lincoln",
+   "SD_Minnehaha",
+   "SD_Roberts",
+   "SD_Turner",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAPL2": {
+  "scientific_name": "Salix planifolia",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SARAR3": {
+  "scientific_name": "Sambucus racemosa var. racemosa",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SARU": {
+  "scientific_name": "Salicornia rubra",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Butte",
+   "SD_Codington",
+   "SD_Day",
+   "SD_Faulk",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SASC": {
+  "scientific_name": "Salix scouleriana",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SAVE4": {
+  "scientific_name": "Sarcobatus vermiculatus",
+  "native_jurisdictions": [
+   "SD_Butte",
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lyman",
+   "SD_Pennington",
+   "SD_Stanley"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00432": {
+  "scientific_name": "Schoenoplectus acutus var. acutus",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Charles Mix",
+   "SD_Clark",
+   "SD_Codington",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Hamlin",
+   "SD_Hughes",
+   "SD_Jackson",
+   "SD_Kingsbury",
+   "SD_Lake",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_McPherson",
+   "SD_Minnehaha",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00435": {
+  "scientific_name": "Scirpus atrovirens",
+  "native_jurisdictions": [
+   "SD_Brookings"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00436": {
+  "scientific_name": "Scirpus cyperinus",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00439": {
+  "scientific_name": "Scolochloa festucacea",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Day",
+   "SD_Grant",
+   "SD_Minnehaha",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SCHE5": {
+  "scientific_name": "Schoenoplectus heterochaetus",
+  "native_jurisdictions": [
+   "SD_Brown",
+   "SD_Clark",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Lincoln",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00437": {
+  "scientific_name": "Scirpus microcarpus",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SCPA8": {
+  "scientific_name": "Scirpus pallidus",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Grant",
+   "SD_Gregory",
+   "SD_Harding",
+   "SD_Hyde",
+   "SD_Kingsbury",
+   "SD_Lake",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Meade",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00438": {
+  "scientific_name": "Scirpus pendulus",
+  "native_jurisdictions": [
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00431": {
+  "scientific_name": "Schizachyrium scoparium",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Dewey",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Hamlin",
+   "SD_Hand",
+   "SD_Jerauld",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00434": {
+  "scientific_name": "Schoenoplectus tabernaemontani",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Edmunds",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_Meade",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SEIN2": {
+  "scientific_name": "Senecio integerrimus",
+  "native_jurisdictions": [
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Douglas",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Meade",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Todd",
+   "SD_Tripp"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SHAR": {
+  "scientific_name": "Shepherdia argentea",
+  "native_jurisdictions": [
+   "SD_Brown",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_McCook",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Stanley",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SHCA": {
+  "scientific_name": "Shepherdia canadensis",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00454": {
+  "scientific_name": "Silphium perfoliatum",
+  "native_jurisdictions": [
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SOCA6": {
+  "scientific_name": "Solidago canadensis",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Campbell",
+   "SD_Clark",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Grant",
+   "SD_Hand",
+   "SD_Hutchinson",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Miner",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Walworth",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00462": {
+  "scientific_name": "Solidago flexicaulis",
+  "native_jurisdictions": [
+   "SD_Day",
+   "SD_Grant",
+   "SD_Roberts",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00463": {
+  "scientific_name": "Solidago gigantea",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Grant",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00465": {
+  "scientific_name": "Solidago missouriensis",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Clark",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Miner",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00466": {
+  "scientific_name": "Solidago nemoralis",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Spink",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00473": {
+  "scientific_name": "Sorghastrum nutans",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Gregory",
+   "SD_Hanson",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SOSC2": {
+  "scientific_name": "Sorbus scopulina",
+  "native_jurisdictions": [
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPAI": {
+  "scientific_name": "Sporobolus airoides",
+  "native_jurisdictions": [
+   "SD_Fall River"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPAL2": {
+  "scientific_name": "Spiraea alba",
+  "native_jurisdictions": [
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPCO": {
+  "scientific_name": "Sphaeralcea coccinea",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brule",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Douglas",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Hand",
+   "SD_Harding",
+   "SD_Jerauld",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lyman",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Potter",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Walworth",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00479": {
+  "scientific_name": "Sporobolus compositus var. compositus",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Charles Mix",
+   "SD_Corson",
+   "SD_Davison",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Hand",
+   "SD_Hanson",
+   "SD_Hughes",
+   "SD_Hyde",
+   "SD_Jerauld",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Sanborn",
+   "SD_Spink"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00480": {
+  "scientific_name": "Sporobolus cryptandrus",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Clay",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Jones",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Miner",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00476": {
+  "scientific_name": "Sparganium eurycarpum",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brown",
+   "SD_Charles Mix",
+   "SD_Clark",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Deuel",
+   "SD_Douglas",
+   "SD_Faulk",
+   "SD_Hamlin",
+   "SD_Hanson",
+   "SD_Kingsbury",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPGR": {
+  "scientific_name": "Spartina gracilis",
+  "native_jurisdictions": [
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00481": {
+  "scientific_name": "Sporobolus heterolepis",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Day",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00478": {
+  "scientific_name": "Sphenopholis obtusata",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Lyman",
+   "SD_McCook",
+   "SD_Minnehaha",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Sully",
+   "SD_Union",
+   "SD_Walworth"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00477": {
+  "scientific_name": "Spartina pectinata",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clark",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Douglas",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Hand",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Jones",
+   "SD_Kingsbury",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Miner",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SPRO": {
+  "scientific_name": "Spiranthes romanzoffiana",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-STARA": {
+  "scientific_name": "Stenotus armerioides var. armerioides",
+  "native_jurisdictions": [
+   "SD_Harding"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-STLO": {
+  "scientific_name": "Stellaria longifolia",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-STLO2": {
+  "scientific_name": "Stellaria longipes",
+  "native_jurisdictions": [
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYAL": {
+  "scientific_name": "Symphoricarpos albus",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Fall River",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Meade",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00486": {
+  "scientific_name": "Symphyotrichum cordifolium",
+  "native_jurisdictions": [
+   "SD_Day",
+   "SD_Marshall",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYLAH6": {
+  "scientific_name": "Symphyotrichum lanceolatum subsp. hesperium",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brown",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Clay",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Edmunds",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Hanson",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Potter",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Tripp"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00492": {
+  "scientific_name": "Symphyotrichum lateriflorum var. lateriflorum",
+  "native_jurisdictions": [
+   "SD_Brookings"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYOC": {
+  "scientific_name": "Symphoricarpos occidentalis",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Bennett",
+   "SD_Brookings",
+   "SD_Brown",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Campbell",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Faulk",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Hamlin",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hyde",
+   "SD_Jackson",
+   "SD_Jerauld",
+   "SD_Jones",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_McCook",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Perkins",
+   "SD_Roberts",
+   "SD_Sanborn",
+   "SD_Spink",
+   "SD_Stanley",
+   "SD_Sully",
+   "SD_Todd",
+   "SD_Tripp",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYPIP3": {
+  "scientific_name": "Symphyotrichum pilosum var. pilosum",
+  "native_jurisdictions": [
+   "SD_Day"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-SYPUP": {
+  "scientific_name": "Symphyotrichum puniceum var. puniceum",
+  "native_jurisdictions": [
+   "SD_Lawrence",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00507": {
+  "scientific_name": "Teucrium canadense",
+  "native_jurisdictions": [
+   "SD_Beadle",
+   "SD_Brule",
+   "SD_Butte",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Day",
+   "SD_Gregory",
+   "SD_Hanson",
+   "SD_Hughes",
+   "SD_Kingsbury",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TIAM": {
+  "scientific_name": "Tilia americana",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Clay",
+   "SD_Day",
+   "SD_Grant",
+   "SD_Hutchinson",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Roberts",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TRSP2": {
+  "scientific_name": "Trisetum spicatum",
+  "native_jurisdictions": [
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TYAN": {
+  "scientific_name": "Typha angustifolia",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Butte",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Day",
+   "SD_Douglas",
+   "SD_Edmunds",
+   "SD_Hamlin",
+   "SD_Hutchinson",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Minnehaha",
+   "SD_Roberts",
+   "SD_Spink",
+   "SD_Sully",
+   "SD_Turner",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-TYLA": {
+  "scientific_name": "Typha latifolia",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Charles Mix",
+   "SD_Codington",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Faulk",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hutchinson",
+   "SD_Jackson",
+   "SD_Kingsbury",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McPherson",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Turner",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ULAM": {
+  "scientific_name": "Ulmus americana",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Custer",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Roberts",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-ULRU": {
+  "scientific_name": "Ulmus rubra",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Clay",
+   "SD_Grant",
+   "SD_Harding",
+   "SD_Lincoln",
+   "SD_Marshall",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VAAM3": {
+  "scientific_name": "Vallisneria americana",
+  "native_jurisdictions": [
+   "SD_Day",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VAME": {
+  "scientific_name": "Vaccinium membranaceum",
+  "native_jurisdictions": [
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VASC": {
+  "scientific_name": "Vaccinium scoparium",
+  "native_jurisdictions": [
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VEAM2": {
+  "scientific_name": "Veronica americana",
+  "native_jurisdictions": [
+   "SD_Custer",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Meade",
+   "SD_Pennington",
+   "SD_Todd"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VEEN": {
+  "scientific_name": "Verbesina encelioides",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIAM": {
+  "scientific_name": "Vicia americana",
+  "native_jurisdictions": [
+   "SD_Aurora",
+   "SD_Bennett",
+   "SD_Brown",
+   "SD_Butte",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Davison",
+   "SD_Dewey",
+   "SD_Douglas",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Hamlin",
+   "SD_Harding",
+   "SD_Hutchinson",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Lincoln",
+   "SD_Lyman",
+   "SD_Marshall",
+   "SD_McCook",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Walworth",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIED": {
+  "scientific_name": "Viburnum edule",
+  "native_jurisdictions": [
+   "SD_Lawrence"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VILE": {
+  "scientific_name": "Viburnum lentago",
+  "native_jurisdictions": [
+   "SD_Brookings",
+   "SD_Clay",
+   "SD_Deuel",
+   "SD_Grant",
+   "SD_Harding",
+   "SD_Lawrence",
+   "SD_Marshall",
+   "SD_Minnehaha",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Union"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIOPA2": {
+  "scientific_name": "Viburnum opulus var. americanum",
+  "native_jurisdictions": [
+   "SD_Butte",
+   "SD_Lawrence",
+   "SD_Pennington"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIRA": {
+  "scientific_name": "Viburnum rafinesqueanum",
+  "native_jurisdictions": [
+   "SD_Lincoln",
+   "SD_Roberts",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-VIRI": {
+  "scientific_name": "Vitis riparia",
+  "native_jurisdictions": [
+   "SD_Bon Homme",
+   "SD_Brookings",
+   "SD_Brule",
+   "SD_Buffalo",
+   "SD_Charles Mix",
+   "SD_Clay",
+   "SD_Codington",
+   "SD_Corson",
+   "SD_Davison",
+   "SD_Day",
+   "SD_Fall River",
+   "SD_Gregory",
+   "SD_Haakon",
+   "SD_Hamlin",
+   "SD_Harding",
+   "SD_Hughes",
+   "SD_Hyde",
+   "SD_Jones",
+   "SD_Lake",
+   "SD_Lawrence",
+   "SD_Lyman",
+   "SD_Meade",
+   "SD_Mellette",
+   "SD_Minnehaha",
+   "SD_Moody",
+   "SD_Pennington",
+   "SD_Roberts",
+   "SD_Stanley",
+   "SD_Todd",
+   "SD_Union",
+   "SD_Yankton",
+   "SD_Ziebach"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "RG-00540": {
+  "scientific_name": "Viola sororia",
+  "native_jurisdictions": [
+   "SD_Clay",
+   "SD_Minnehaha",
+   "SD_Roberts"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ },
+ "USDA-YUGL": {
+  "scientific_name": "Yucca glauca",
+  "native_jurisdictions": [
+   "SD_Brule",
+   "SD_Corson",
+   "SD_Custer",
+   "SD_Dewey",
+   "SD_Fall River",
+   "SD_Harding",
+   "SD_Jackson",
+   "SD_Lawrence",
+   "SD_Mellette",
+   "SD_Union",
+   "SD_Yankton"
+  ],
+  "source": "USDA PLANTS county records, in states where Kew's WCVP lists it as native",
+  "last_updated": "2026-12"
+ }
+}

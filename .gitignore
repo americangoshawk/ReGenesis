@@ -17,8 +17,20 @@ dist/
 .DS_Store
 Thumbs.db
 
-# Plant data is not kept here, only the scripts that build it. This prevents adding it by accident.
+# Of plant data, only the starter database and its small source files are kept here. This prevents adding others by accident.
 databases/*
+!databases/plant_properties.json
+!databases/sources.json
+!databases/jurisdictions.json
+!databases/county_boundaries.json
+!databases/plant_locations/
+databases/plant_locations/*
+!databases/plant_locations/??_locations.json
+!databases/OpenStarter/
+databases/OpenStarter/*
+!databases/OpenStarter/sources/
+databases/OpenStarter/sources/*
+!databases/OpenStarter/sources/*.json.gz
 !databases/build/
 databases/build/*
 !databases/build/*.py
