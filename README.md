@@ -11,7 +11,8 @@ Choose some, and it works out how many of each fit and places them. Then watch t
 ## Is it ready?
 Not yet for everyone. This is an early version, and so far it has been used only on a Mac.
 
-- **There is no installer.** You need Python, and a few lines typed in a terminal: see below.
+- **There is a test version for newer Macs.** On Windows, Linux and Macs with an Intel chip,
+  you need Python and a few lines typed in a terminal.
 - **The plant data is a start.** It has 1,544 native plants of the United States, but many are missing, and some details are rough:
   see [Plant data](#plant-data).
 
@@ -26,7 +27,20 @@ Not yet for everyone. This is an early version, and so far it has been used only
 
 The numbers are advice, not a promise. Real beds have their own ideas.
 
-## Run it
+## Download for Mac
+For a Mac with an Apple chip (M1 or later) and macOS 14.4 or later. To check yours, choose Apple menu > About This Mac.
+
+1. Open the [Releases](https://github.com/americangoshawk/ReGenesis/releases) page and, under Assets, click the file that ends in
+   `mac-apple-silicon.zip`.
+2. Double-click the ZIP, and drag ReGenesis to your Applications folder.
+3. Open ReGenesis. Your Mac will say that it was not opened, because ReGenesis is not registered with Apple. Click **Done**.
+4. Open **System Settings > Privacy & Security**, scroll down, and click **Open Anyway**. You only do this once for each version.
+
+The plants are included, and ReGenesis works without the internet. If you'd rather not skip Apple's check, run it with Python instead.
+
+## Run it with Python
+This should work on any Mac with macOS 14 or later, and on Windows and Linux, where nobody has tried it yet.
+
 1. **Install [Python](https://www.python.org/downloads/)** 3.11 or later.
 2. **Download ReGenesis:** click the green **Code** button at the top of this page, then **Download ZIP**. Unzip it, and put the
    folder `ReGenesis-main` where you want to keep it.
@@ -87,7 +101,7 @@ posting one.
 ```
 .venv/bin/pip install -e ".[dev]"
 .venv/bin/pytest                                              # tests; those that need plant data are skipped
-.venv/bin/pyinstaller --noconfirm packaging/regenesis.spec    # makes dist/ReGenesis.app on a Mac
+.venv/bin/pyinstaller --noconfirm packaging/regenesis.spec    # makes dist/ReGenesis.app on a Mac, without plant data
 ```
 
 - `SPEC.md` says what the app does, in detail. `mockups/index.html` shows how it was meant to look.
