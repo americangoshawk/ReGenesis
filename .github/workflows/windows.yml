@@ -58,7 +58,7 @@ jobs:
         run: |
           cp -r dist/ReGenesis "$RUNNER_TEMP/a folder"
           python packaging/report.py Self-test "$RUNNER_TEMP/a folder/ReGenesis.exe" --self-test
-          python packaging/report.py Libraries python -c "from pathlib import Path; f = [p for p in Path('dist/ReGenesis').rglob('*') if p.is_file()]; print(sum(p.stat().st_size for p in f) // 10**6, 'MB', *sorted(p.name for p in f if p.suffix in ('.dll', '.pyd')))"
+          python packaging/report.py Libraries python -c "from pathlib import Path; f = [p for p in Path('dist/ReGenesis').rglob('*') if p.is_file()]; print(sum(p.stat().st_size for p in f) // 10**6, 'MB', *sorted(p.name for p in f if p.suffix in ('.dll', '.pyd', '.txt')))"
       - uses: actions/upload-artifact@v7
         with:
           name: ReGenesis-windows

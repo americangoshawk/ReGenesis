@@ -26,6 +26,8 @@ if folder := os.environ.get("REGENESIS_PACK"):
     datas += [(str(plants / f"{name}.json"), "databases")
               for name in ("plant_properties", "sources", "jurisdictions", "county_boundaries")]
     datas += [(str(plants / "plant_locations" / "*.json"), "databases/plant_locations")]
+if sys.platform == "win32":     # also covers what is only in Python for Windows, such as Microsoft's runtime files
+    datas.append((str(Path(sys.base_prefix) / "LICENSE.txt"), "python-license"))
 a = Analysis(
     [str(ROOT / "regenesis" / "__main__.py")],
     pathex=[str(ROOT)],
@@ -33,6 +35,8 @@ a = Analysis(
     # ssl and _hashlib would bring in OpenSSL. ReGenesis does not need it, and the license of version 1.1 conflicts with the GPL.
     excludes=["PySide6.QtQml", "PySide6.QtQuick", "PySide6.QtNetwork", "tkinter", "ssl", "_ssl", "_hashlib"],
 )
+# A spare graphics driver, which ReGenesis does not use, and files that Windows 10 and later have themselves
+a.binaries = [b for b in a.binaries if not Path(b[0]).name.lower().startswith(("opengl32sw", "api-ms-win-", "ucrtbase"))]
 exe = EXE(PYZ(a.pure), a.scripts, exclude_binaries=True, name="ReGenesis", console=False,
           icon=str(ROOT / "packaging" / ("icon.icns" if sys.platform == "darwin" else "icon.ico")))
 files = COLLECT(exe, a.binaries, a.datas, name="ReGenesis")

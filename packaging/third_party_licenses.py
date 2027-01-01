@@ -69,6 +69,8 @@ The packaged app also has the software below, by others, unchanged and under its
 2. Python {number}
    Copyright (c) Python Software Foundation. Python Software Foundation License.
    Source code: https://www.python.org/downloads/source/
+   On Windows the app has a later Python 3.11. Its license, with those of the parts that only Windows has, such as Microsoft's
+   runtime files, is in the folder python-license.
 3. The PyInstaller {version('pyinstaller')} bootloader and run-time hooks
    Copyright (c) PyInstaller Development Team. GNU General Public License, version 2 or later, with an exception that
    allows packing them into any program; the hooks are under the Apache License 2.0.

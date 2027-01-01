@@ -26,6 +26,8 @@ def prepare(app: QApplication) -> None:
     app.setApplicationVersion(__version__)
     app.styleHints().setColorScheme(Qt.ColorScheme.Light)       # the design has no dark version
     app.styleHints().setShowShortcutsInContextMenus(True)       # off by default on a Mac
+    if sys.platform != "darwin":
+        app.setStyle("Fusion")      # the check marks of the Windows 11 style are hard to see here
     app.setStyleSheet(stylesheet())
     if not (sys.platform == "darwin" and getattr(sys, "frozen", False)):       # a Mac app has its own, with a margin
         app.setWindowIcon(QIcon(str(ICON)))

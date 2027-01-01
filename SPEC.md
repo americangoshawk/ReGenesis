@@ -122,7 +122,7 @@ If a lock file exists and the lock is active: present an access dialog. Title: "
 ## Stale Lock Detection
 Primary (Unix/macOS/Linux): Send signal 0 to the stored PID. If the process does not exist, the lock is stale. If it started after the lock was made, the number belongs to another program and the lock is also stale (2026-12-26).
 Fallback — different hostname: Use the timestamp; if the lock is older than 24 hours it is considered stale.
-Fallback — Windows: OpenProcess and GetExitCodeProcess. Written 2026-12-26 but not yet tried on Windows.
+Windows: OpenProcess, GetExitCodeProcess and GetProcessTimes do the same, including when the program started (tested on Windows 2026-12-31).
 Where a lock file cannot be written, such as in a read-only folder, the project opens without one.
 
 ## Recovery Copies
@@ -913,6 +913,9 @@ Agreed 2026-12-31: a free download for people without Python, not registered wit
 - **Make it from the public copy:** `REGENESIS_PACK=databases .venv/bin/pyinstaller --noconfirm packaging/regenesis.spec`, then zip it with `ditto -c -k --norsrc --noextattr --keepParent dist/ReGenesis.app <file>`.
 - **Name:** `ReGenesis-<version>-mac-apple-silicon.zip`. It is offered as a release on GitHub, not kept in the repository.
 - **Needs** an Apple chip and macOS 14.4, the oldest that this version of Qt supports.
+
+## Windows Build
+Since 2026-12-31 GitHub Actions tests ReGenesis on Windows and makes `ReGenesis.exe`, with the starter database inside (`.github/workflows/windows.yml`). It runs for every upload to the branch `windows`, or when started by hand. `packaging/report.py` puts the results on the page of the run, and `packaging/take_pictures.py` takes pictures of the app there. Nothing is released by itself: first someone must try it on a real Windows computer, and `THIRD-PARTY-LICENSES.txt` must cover the parts that only Windows has. Python's own license for Windows, which is packed in too, covers them. On Windows and Linux ReGenesis uses Qt's Fusion style, because the check marks of the Windows 11 style are hard to see.
 
 ## Open Starter Database
 A plant database for the 50 states, made only from sources that may be shared, for people who have no other (built 2026-12-28, better bloom months 2026-12-29). It has 1,544 native plants. `databases/build/build_open_database.py` makes it.
