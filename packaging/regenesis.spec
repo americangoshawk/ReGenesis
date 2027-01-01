@@ -1,6 +1,9 @@
 # PyInstaller recipe. From the repo folder:
 #   .venv/bin/pyinstaller --noconfirm packaging/regenesis.spec
 # Result: dist/ReGenesis.app on a Mac, dist/ReGenesis/ elsewhere.
+# For a download, put the starter database inside: REGENESIS_PACK=<its folder> before the command.
+import json
+import os
 import sys
 from pathlib import Path
 
@@ -8,8 +11,21 @@ ROOT = Path(SPECPATH).parent
 sys.path.insert(0, str(ROOT))
 from regenesis import __version__
 
+# The sources of the starter database. Any other plant data stays out of a download.
+MAY_BE_SHARED = {"USDA PLANTS Database", "PhenoVision, by Phenobase", "World Checklist of Vascular Plants, Royal Botanic Gardens, Kew",
+                 "U.S. Census Bureau"}
+
 datas = [(str(ROOT / "regenesis" / "data"), "regenesis/data"), (str(ROOT / "LICENSE"), "."),
          (str(ROOT / "THIRD-PARTY-LICENSES.txt"), ".")]
+if folder := os.environ.get("REGENESIS_PACK"):
+    # For a download: a Mac may run it from a temporary place, where it could not find a folder beside it
+    plants = (ROOT / folder).resolve()
+    names = {s["name"] for s in json.loads((plants / "sources.json").read_text(encoding="utf-8"))["sources"]}
+    if not names or names - MAY_BE_SHARED:
+        sys.exit(f"{plants} cannot be packed. Not known to be free to share: {', '.join(names - MAY_BE_SHARED) or 'it names no sources'}")
+    datas += [(str(plants / f"{name}.json"), "databases")
+              for name in ("plant_properties", "sources", "jurisdictions", "county_boundaries")]
+    datas += [(str(plants / "plant_locations" / "*.json"), "databases/plant_locations")]
 a = Analysis(
     [str(ROOT / "regenesis" / "__main__.py")],
     pathex=[str(ROOT)],
@@ -32,4 +48,4 @@ if sys.platform == "darwin":
             "LSItemContentTypes": ["org.regenesis.project"]}]}
     app = BUNDLE(files, name="ReGenesis.app", bundle_identifier="org.regenesis.app",
                  icon=str(ROOT / "packaging" / "icon.icns"),
-                 version=__version__, info_plist={"NSHighResolutionCapable": True, **projects})
+                 version=__version__, info_plist={"NSHighResolutionCapable": True, "LSMinimumSystemVersion": "14.4", **projects})

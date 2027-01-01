@@ -454,7 +454,8 @@ On a Mac, choose ReGenesis > Preferences. On Windows and Linux, choose Help > Pr
 
 | What you see | Why, and what to do |
 |---|---|
-| "No plant database was found" | ReGenesis needs a folder with plant data. Keep the app in the folder it came in, or select the project and choose the `databases` folder with Browse... |
+| "No plant database was found" | ReGenesis needs a folder with plant data. The Mac download has it inside. Otherwise, keep the app in the folder it came in, or select the project and choose the `databases` folder with Browse... |
+| The Mac says "ReGenesis" was not opened | ReGenesis is not registered with Apple, so a Mac stops it the first time. Click Done. Then open System Settings > Privacy & Security, scroll down and click Open Anyway |
 | "Enter the project's latitude and longitude to see its native plants" | Select the project and enter them |
 | "No county found for this location" | The starter database covers the 50 states. Check the minus sign of the longitude |
 | "Select a node in the Project Tree" | Click a design in the Projects panel |

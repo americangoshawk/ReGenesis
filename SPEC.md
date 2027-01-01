@@ -206,7 +206,7 @@ North Angle (2026-12-27): TB, blank by default. Where north is on the canvas, in
 Locality Units: Radio button pair (Miles / Km). Controls the unit used when displaying distances in reports and distance-related UI labels. Does not affect plant filtering calculations. TT: "Sets the distance unit used in reports and labels."
 Locality Pref.: CB with options: same county, adjacent county, 100 mi./160 km. TT: "Selects allowable distance to include plants from property location."
 Defaults for this project (decided 2026-12-25): a group heading over the five shared properties (Soil Moisture, Soil Type, Sun, Min Height, Max Height) and Spacing, with the same options as in the Region panel but no Inherit checkboxes. They start as copies of the Preferences values. Regions and designs directly under the project inherit from them, so a change here reaches every node that inherits.
-Finding the database (decided 2026-12-25): the app looks for a folder named "databases" beside it or in the folders above it. If there is none, the first folder the user chooses becomes the default for all projects. The plant data is not packed inside the app while permission to share it is unsettled.
+Finding the database (decided 2026-12-25): the app looks for a folder named "databases" beside it or in the folders above it. If there is none, the first folder the user chooses becomes the default for all projects. The app we build for ourselves has no plant data inside. A copy for download has the starter database inside, because a Mac may run a downloaded app from a temporary place, where it could not find a folder beside it; the build refuses databases that may not be shared (2026-12-31).
 Browse (Database): PB that opens QFileDialog to choose a folder, not a file: a plant database is a folder. It opens where the current database folder can be seen and picked. TT: "Choose the folder that holds the plant database."
 Details (Database): PB that opens a popup with the database's folder, numbers of plants, families, plants with a known range, states and counties covered, its data credits, and a list of the plants without a known range (2026-12-26). TT: "Show database details."
 Use default: CK, checked by default. When checked, uses the database defined in Preferences. TT: "Select to use default database (as defined in preferences)."
@@ -906,6 +906,13 @@ decided 2026-12-29: **ReGenesis is under the GNU General Public License, version
 - **Plant data is not covered by this license.** It has the terms of its sources; see Data Credits.
 - **OpenSSL is left out of the packaged app.** ReGenesis does not use it, and the license of the version that comes with our Python conflicts with the GPL.
 - **New software in the app** needs a license that fits GPL version 3, and an entry in `THIRD-PARTY-LICENSES.txt`.
+
+## Mac Download
+Agreed 2026-12-31: a free download for people without Python, not registered with Apple, so a Mac blocks it until the user clicks Open Anyway. Register ($99 a year) only if enough people use it.
+
+- **Make it from the public copy:** `REGENESIS_PACK=databases .venv/bin/pyinstaller --noconfirm packaging/regenesis.spec`, then zip it with `ditto -c -k --norsrc --noextattr --keepParent dist/ReGenesis.app <file>`.
+- **Name:** `ReGenesis-<version>-mac-apple-silicon.zip`. It is offered as a release on GitHub, not kept in the repository.
+- **Needs** an Apple chip and macOS 14.4, the oldest that this version of Qt supports.
 
 ## Open Starter Database
 A plant database for the 50 states, made only from sources that may be shared, for people who have no other (built 2026-12-28, better bloom months 2026-12-29). It has 1,544 native plants. `databases/build/build_open_database.py` makes it.
