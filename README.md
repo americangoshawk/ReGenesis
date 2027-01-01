@@ -39,7 +39,8 @@ For a Mac with an Apple chip (M1 or later) and macOS 14.4 or later. To check you
 The plants are included, and ReGenesis works without the internet. If you'd rather not skip Apple's check, run it with Python instead.
 
 ## Run it with Python
-This should work on any Mac with macOS 14 or later, and on Windows and Linux, where nobody has tried it yet.
+This should work on any Mac with macOS 14 or later, and on Windows and Linux. On Windows it passes its tests, but nobody has
+used it there yet. On Linux it has not been tried at all.
 
 1. **Install [Python](https://www.python.org/downloads/)** 3.11 or later.
 2. **Download ReGenesis:** click the green **Code** button at the top of this page, then **Download ZIP**. Unzip it, and put the
@@ -56,7 +57,7 @@ python3 -m venv .venv
 .venv/bin/python -m regenesis
 ```
 
-**Windows** (not tried yet)
+**Windows**
 ```
 py -m venv .venv
 .venv\Scripts\pip install -e .
