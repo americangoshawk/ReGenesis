@@ -100,16 +100,20 @@ def release(path: Path, window_id: str) -> None:
 def _running(pid: int, since: float) -> bool:
     """Whether the program that had this number then is still running."""
     if sys.platform == "win32":
-        return _running_on_windows(pid)
-    try:
-        os.kill(pid, 0)
-    except ProcessLookupError:
-        return False
-    except OSError:
-        pass            # it runs, but belongs to someone else
+        running, started = _look_up_on_windows(pid)
+        if not running:
+            return False
+    else:
+        try:
+            os.kill(pid, 0)
+        except ProcessLookupError:
+            return False
+        except OSError:
+            pass            # it runs, but belongs to someone else
+        age = _age(pid)
+        started = None if age is None else time.time() - age
     # After a restart another program can have the same number
-    age = _age(pid)
-    return age is None or time.time() - age <= since + 5
+    return started is None or started <= since + 5
 
 
 def _age(pid: int) -> float | None:
@@ -125,13 +129,27 @@ def _age(pid: int) -> float | None:
     return ((days * 24 + hours) * 60 + minutes) * 60 + seconds
 
 
-def _running_on_windows(pid: int) -> bool:
+def _look_up_on_windows(pid: int) -> tuple[bool, float | None]:
+    """Whether a program is running, and when it started, if that can be found out."""
     import ctypes
-    kernel, still_active = ctypes.windll.kernel32, 259
+    from ctypes import wintypes
+    kernel, access_denied, still_active = ctypes.WinDLL("kernel32", use_last_error=True), 5, 259
+    kernel.OpenProcess.restype = wintypes.HANDLE
+    kernel.OpenProcess.argtypes = wintypes.DWORD, wintypes.BOOL, wintypes.DWORD
+    kernel.GetExitCodeProcess.argtypes = wintypes.HANDLE, wintypes.LPDWORD
+    kernel.GetProcessTimes.argtypes = wintypes.HANDLE, *[ctypes.POINTER(wintypes.FILETIME)] * 4
+    kernel.CloseHandle.argtypes = wintypes.HANDLE,
     handle = kernel.OpenProcess(0x1000, False, pid)     # may only ask about it
     if not handle:
-        return kernel.GetLastError() == 5               # access denied: it runs
-    code = ctypes.c_ulong()
-    known = kernel.GetExitCodeProcess(handle, ctypes.byref(code))
-    kernel.CloseHandle(handle)
-    return not known or code.value == still_active
+        return ctypes.get_last_error() == access_denied, None
+    try:
+        code = wintypes.DWORD()
+        if kernel.GetExitCodeProcess(handle, ctypes.byref(code)) and code.value != still_active:
+            return False, None
+        times = [wintypes.FILETIME() for _ in range(4)]
+        if not kernel.GetProcessTimes(handle, *map(ctypes.byref, times)):
+            return True, None
+        # Windows counts in steps of 100 nanoseconds from the year 1601
+        return True, ((times[0].dwHighDateTime << 32) + times[0].dwLowDateTime) / 1e7 - 11_644_473_600
+    finally:
+        kernel.CloseHandle(handle)

@@ -152,6 +152,6 @@ def test_pdf_is_up_to_date_and_help_opens_it(window, monkeypatch):
     data = MANUAL.read_bytes()
     assert mark.encode() in data or mark.encode("utf-16-be") in data, "Run packaging/make_manual.py"
     opened = []
-    monkeypatch.setattr("regenesis.ui.main_window.QDesktopServices.openUrl", lambda url: opened.append(url.toLocalFile()) or True)
+    monkeypatch.setattr("regenesis.ui.main_window.QDesktopServices.openUrl", lambda url: opened.append(Path(url.toLocalFile())) or True)
     window.actions_by_name["help"].trigger()
-    assert opened == [str(MANUAL)]
+    assert opened == [MANUAL]

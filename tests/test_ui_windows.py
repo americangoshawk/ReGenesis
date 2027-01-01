@@ -2,6 +2,7 @@
 import json
 import subprocess
 import sys
+from pathlib import Path
 
 import pytest
 from PySide6.QtCore import QPoint, Qt
@@ -264,7 +265,7 @@ def test_canceling_quit_keeps_everything(user):
 
 def reopened(user):
     entries = json.loads((user.window.storage.folder / "session.json").read_text())
-    return [[p.rsplit("/", 1)[-1] for p in e["projects"]] for e in entries]
+    return [[Path(p).name for p in e["projects"]] for e in entries]
 
 
 def test_what_is_remembered_when_windows_close(user):

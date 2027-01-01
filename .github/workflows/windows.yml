@@ -1,5 +1,5 @@
 # Tests ReGenesis on Windows, and makes ReGenesis.exe with the starter database inside.
-# The result is under Artifacts on the page of the run. It is not a release.
+# The results are under Artifacts on the page of the run. They are not a release.
 name: Windows
 on:
   push:
@@ -10,37 +10,68 @@ permissions:
 concurrency:
   group: windows-${{ github.ref }}
   cancel-in-progress: true
+env:
+  PYTHONUTF8: 1
+  QT_QPA_FONTDIR: C:\Windows\Fonts
 jobs:
-  windows:
+  test:
     runs-on: windows-latest
-    timeout-minutes: 30
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [core, ui-a-m, ui-o-z]
+        include:
+          - part: core
+            files: tests/test_[!u]*.py
+          - part: ui-a-m
+            files: tests/test_ui_[a-m]*.py
+          - part: ui-o-z
+            files: tests/test_ui_[n-z]*.py
     env:
-      PYTHONUTF8: 1
       QT_QPA_PLATFORM: offscreen
-      QT_QPA_FONTDIR: C:\Windows\Fonts
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
         with:
           python-version: "3.11"
-      - name: Install
-        run: python -m pip install --quiet -e ".[dev]" pytest-xdist
-      - name: Test
-        run: python packaging/report.py Tests python -m pytest -q -n auto --tb=short -p no:cacheprovider
+      - run: python -m pip install --quiet -e ".[dev]" pytest-xdist
+      - shell: bash
+        run: python packaging/report.py Tests python -m pytest -q -n auto --color=no --tb=short -p no:cacheprovider ${{ matrix.files }}
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+      - run: python -m pip install --quiet -e ".[dev]"
       - name: Build
-        if: success() || failure()
         env:
           REGENESIS_PACK: databases
         run: python packaging/report.py Build python -m PyInstaller --noconfirm packaging/regenesis.spec
-      - name: Self-test of the program
-        if: success() || failure()
+      - name: Self-test, away from this folder
+        shell: bash
         env:
           REGENESIS_HOME: ${{ runner.temp }}\home
-          QT_QPA_PLATFORM: windows
-        run: python packaging/report.py Self-test dist/ReGenesis/ReGenesis.exe --self-test
+        run: |
+          cp -r dist/ReGenesis "$RUNNER_TEMP/a folder"
+          python packaging/report.py Self-test "$RUNNER_TEMP/a folder/ReGenesis.exe" --self-test
+          python packaging/report.py Libraries python -c "from pathlib import Path; f = [p for p in Path('dist/ReGenesis').rglob('*') if p.is_file()]; print(sum(p.stat().st_size for p in f) // 10**6, 'MB', *sorted(p.name for p in f if p.suffix in ('.dll', '.pyd')))"
       - uses: actions/upload-artifact@v7
-        if: success() || failure()
         with:
           name: ReGenesis-windows
           path: dist/ReGenesis
+          retention-days: 14
+      - name: Pictures
+        run: |
+          python packaging/report.py Pictures python packaging/take_pictures.py databases pictures
+          $env:QT_SCALE_FACTOR = "1.5"
+          python packaging/report.py Pictures-150 python packaging/take_pictures.py databases pictures/150
+      - uses: actions/upload-artifact@v7
+        if: success() || failure()
+        with:
+          name: Pictures
+          path: pictures
           retention-days: 14

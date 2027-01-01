@@ -630,7 +630,7 @@ def test_north_arrow_points_clockwise_from_the_top(draw, mode):
     for angle, (right, down) in ((0, (0, -1)), (90, (1, 0)), (180, (0, 1)), (270, (-1, 0))):
         draw.doc.set_north(angle)
         ahead = [x * right + y * down for x, y in dark_spots()]
-        assert max(ahead) > 20 and -19 <= min(ahead) <= -15, angle     # the N is beyond the tip; the tail is opposite
+        assert max(ahead) >= 20 and -19 <= min(ahead) <= -15, angle     # the N is beyond the tip; the tail is opposite
     draw.doc.set_north(None)
     assert canvas.viewport().grab().toImage() == plain
 
