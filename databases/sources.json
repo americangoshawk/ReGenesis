@@ -22,6 +22,12 @@
    "citation": "Govaerts R (ed.). 2026. WCVP: World Checklist of Vascular Plants, version 15. Facilitated by the Royal Botanic Gardens, Kew. Accessed 06 Jan 2026."
   },
   {
+   "name": "Flower color and height corrections",
+   "gives": "Colors and heights where USDA's are wrong or too coarse",
+   "terms": "Facts only, gathered by ReGenesis from Wikipedia, university extensions and native plant organizations",
+   "link": "https://en.wikipedia.org"
+  },
+  {
    "name": "U.S. Census Bureau",
    "gives": "Counties, their neighbors and outlines",
    "terms": "Public domain",

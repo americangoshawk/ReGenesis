@@ -1,0 +1,662 @@
+{
+ "Acalypha virginica": [
+  1.6,
+  1.6,
+  "Wikipedia"
+ ],
+ "Agoseris aurantiaca": [
+  2.0,
+  2.0,
+  "Wikipedia"
+ ],
+ "Alisma subcordatum": [
+  3.0,
+  3.0,
+  "Wikipedia"
+ ],
+ "Allium douglasii": [
+  1.3,
+  1.3,
+  "Wikipedia"
+ ],
+ "Amelanchier obovalis": [
+  3.0,
+  5.0,
+  "Wikipedia"
+ ],
+ "Amelanchier utahensis": [
+  10.5,
+  10.5,
+  "Wikipedia"
+ ],
+ "Antennaria corymbosa": [
+  0.5,
+  0.5,
+  "Wikipedia"
+ ],
+ "Antennaria luzuloides": [
+  0.8,
+  0.8,
+  "Wikipedia"
+ ],
+ "Arctostaphylos manzanita": [
+  15.0,
+  15.0,
+  "Wikipedia"
+ ],
+ "Artemisia frigida": [
+  1.3,
+  1.3,
+  "Wikipedia"
+ ],
+ "Artemisia tripartita": [
+  6.6,
+  6.6,
+  "Wikipedia"
+ ],
+ "Asclepias speciosa": [
+  3.9,
+  3.9,
+  "Wikipedia"
+ ],
+ "Astragalus canadensis": [
+  3.9,
+  3.9,
+  "Wikipedia"
+ ],
+ "Balsamorhiza macrophylla": [
+  3.3,
+  3.3,
+  "Wikipedia"
+ ],
+ "Berlandiera lyrata": [
+  1.0,
+  2.0,
+  "Wikipedia"
+ ],
+ "Bidens connata": [
+  6.6,
+  6.6,
+  "Wikipedia"
+ ],
+ "Boltonia asteroides": [
+  1.3,
+  6.5,
+  "Wikipedia"
+ ],
+ "Calliandra eriophylla": [
+  0.7,
+  1.6,
+  "Wikipedia"
+ ],
+ "Callicarpa americana": [
+  9.8,
+  9.8,
+  "Wikipedia"
+ ],
+ "Castilleja angustifolia": [
+  0.8,
+  1.3,
+  "Wikipedia"
+ ],
+ "Ceanothus cordulatus": [
+  4.9,
+  4.9,
+  "Wikipedia"
+ ],
+ "Cirsium foliosum": [
+  2.3,
+  2.3,
+  "Wikipedia"
+ ],
+ "Clethra alnifolia": [
+  4.9,
+  9.8,
+  "Wikipedia"
+ ],
+ "Cornus foemina": [
+  25.0,
+  25.0,
+  "Wikipedia"
+ ],
+ "Corydalis caseana": [
+  3.3,
+  4.9,
+  "Wikipedia"
+ ],
+ "Crepis occidentalis": [
+  1.3,
+  1.3,
+  "Wikipedia"
+ ],
+ "Crepis runcinata": [
+  2.6,
+  2.6,
+  "Wikipedia"
+ ],
+ "Dalea candida var. candida": [
+  3.3,
+  3.3,
+  "Wikipedia"
+ ],
+ "Dodecatheon pulchellum": [
+  0.3,
+  1.3,
+  "Wikipedia"
+ ],
+ "Dracopis amplexicaulis": [
+  3.3,
+  3.3,
+  "Wikipedia"
+ ],
+ "Echinacea pallida": [
+  1.5,
+  3.0,
+  "Wikipedia"
+ ],
+ "Echinacea purpurea": [
+  3.0,
+  4.0,
+  "NC State Extension"
+ ],
+ "Elephantopus carolinianus": [
+  3.9,
+  3.9,
+  "Wikipedia"
+ ],
+ "Erigeron filifolius": [
+  1.6,
+  1.6,
+  "Wikipedia"
+ ],
+ "Erigeron linearis": [
+  0.7,
+  0.7,
+  "Wikipedia"
+ ],
+ "Eriodictyon californicum": [
+  3.0,
+  4.0,
+  "Wikipedia"
+ ],
+ "Eriogonum elatum": [
+  1.6,
+  4.9,
+  "Wikipedia"
+ ],
+ "Eriogonum strictum": [
+  0.3,
+  1.2,
+  "Wikipedia"
+ ],
+ "Eriophorum angustifolium": [
+  3.3,
+  3.3,
+  "Wikipedia"
+ ],
+ "Galium boreale": [
+  0.7,
+  1.6,
+  "Wikipedia"
+ ],
+ "Gaylussacia dumosa": [
+  2.5,
+  2.5,
+  "Wikipedia"
+ ],
+ "Helianthella uniflora": [
+  3.9,
+  3.9,
+  "Wikipedia"
+ ],
+ "Helianthus debilis": [
+  6.6,
+  6.6,
+  "Wikipedia"
+ ],
+ "Heuchera cylindrica": [
+  2.9,
+  2.9,
+  "Wikipedia"
+ ],
+ "Hypericum galioides": [
+  4.9,
+  4.9,
+  "Wikipedia"
+ ],
+ "Hypericum gentianoides": [
+  0.3,
+  1.3,
+  "Wikipedia"
+ ],
+ "Juncus effusus": [
+  3.9,
+  3.9,
+  "Wikipedia"
+ ],
+ "Kalmia microphylla": [
+  2.0,
+  2.0,
+  "Wikipedia"
+ ],
+ "Kalmia polifolia": [
+  2.0,
+  2.0,
+  "Wikipedia"
+ ],
+ "Lespedeza capitata": [
+  4.9,
+  4.9,
+  "Wikipedia"
+ ],
+ "Lespedeza hirta": [
+  3.0,
+  3.0,
+  "Wikipedia"
+ ],
+ "Lobelia cardinalis": [
+  3.9,
+  3.9,
+  "Wikipedia"
+ ],
+ "Lomatium dissectum": [
+  3.9,
+  3.9,
+  "Wikipedia"
+ ],
+ "Lupinus caudatus": [
+  0.7,
+  2.6,
+  "Wikipedia"
+ ],
+ "Lupinus covillei": [
+  3.0,
+  3.0,
+  "Wikipedia"
+ ],
+ "Lupinus elmeri": [
+  3.0,
+  3.0,
+  "Wikipedia"
+ ],
+ "Lupinus havardii": [
+  4.0,
+  4.0,
+  "Wikipedia"
+ ],
+ "Lupinus latifolius": [
+  1.0,
+  6.6,
+  "Wikipedia"
+ ],
+ "Lupinus lepidus": [
+  0.3,
+  2.0,
+  "Wikipedia"
+ ],
+ "Lupinus luteolus": [
+  1.0,
+  4.9,
+  "Wikipedia"
+ ],
+ "Lupinus sericeus": [
+  1.6,
+  1.6,
+  "Wikipedia"
+ ],
+ "Lupinus sulphureus": [
+  1.3,
+  2.6,
+  "Wikipedia"
+ ],
+ "Lyonia ligustrina": [
+  13.1,
+  13.1,
+  "Wikipedia"
+ ],
+ "Machaeranthera bigelovii var. bigelovii": [
+  1.0,
+  3.0,
+  "Wikipedia"
+ ],
+ "Machaeranthera tanacetifolia": [
+  0.3,
+  1.3,
+  "Wikipedia"
+ ],
+ "Mimulus alatus": [
+  0.5,
+  3.0,
+  "Wikipedia"
+ ],
+ "Mimulus nanus": [
+  0.3,
+  0.3,
+  "Wikipedia"
+ ],
+ "Mimulus suksdorfii": [
+  0.1,
+  0.3,
+  "Wikipedia"
+ ],
+ "Monarda fistulosa": [
+  3.0,
+  3.0,
+  "Wikipedia"
+ ],
+ "Monolepis nuttalliana": [
+  1.3,
+  1.3,
+  "Wikipedia"
+ ],
+ "Muhlenbergia racemosa": [
+  4.3,
+  4.3,
+  "Wikipedia"
+ ],
+ "Nassella viridula": [
+  3.9,
+  3.9,
+  "Wikipedia"
+ ],
+ "Oemleria cerasiformis": [
+  23.0,
+  23.0,
+  "Wikipedia"
+ ],
+ "Oenothera flava": [
+  0.7,
+  0.7,
+  "Wikipedia"
+ ],
+ "Opuntia polyacantha": [
+  0.3,
+  1.0,
+  "Wikipedia"
+ ],
+ "Penstemon angustifolius": [
+  0.5,
+  1.5,
+  "Wikipedia"
+ ],
+ "Penstemon fruticosus": [
+  0.4,
+  1.3,
+  "Wikipedia"
+ ],
+ "Penstemon heterophyllus subsp. purdyi": [
+  3.3,
+  3.3,
+  "Wikipedia"
+ ],
+ "Penstemon whippleanus": [
+  0.7,
+  2.1,
+  "Wikipedia"
+ ],
+ "Philadelphus microphyllus": [
+  6.6,
+  6.6,
+  "Wikipedia"
+ ],
+ "Phlox divaricata": [
+  0.8,
+  1.6,
+  "Wikipedia"
+ ],
+ "Physocarpus malvaceus": [
+  6.9,
+  6.9,
+  "Wikipedia"
+ ],
+ "Polygonum amphibium": [
+  3.0,
+  3.0,
+  "Native Plant Society of New Mexico"
+ ],
+ "Polygonum sagittatum": [
+  6.6,
+  6.6,
+  "Wikipedia"
+ ],
+ "Polygonum viviparum": [
+  0.2,
+  0.5,
+  "Wikipedia"
+ ],
+ "Prunella vulgaris": [
+  0.2,
+  1.0,
+  "Wikipedia"
+ ],
+ "Prunus maritima": [
+  3.3,
+  6.6,
+  "Wikipedia"
+ ],
+ "Purshia glandulosa": [
+  14.8,
+  14.8,
+  "Wikipedia"
+ ],
+ "Ranunculus abortivus": [
+  0.3,
+  2.0,
+  "Wikipedia"
+ ],
+ "Rhododendron arborescens": [
+  7.9,
+  9.8,
+  "Wikipedia"
+ ],
+ "Rhododendron canadense": [
+  1.6,
+  3.9,
+  "Wikipedia"
+ ],
+ "Rhododendron occidentale": [
+  16.4,
+  16.4,
+  "Wikipedia"
+ ],
+ "Rhododendron viscosum": [
+  8.2,
+  8.2,
+  "Wikipedia"
+ ],
+ "Rhus copallinum": [
+  11.5,
+  18.0,
+  "Wikipedia"
+ ],
+ "Ribes cereum": [
+  0.7,
+  6.6,
+  "Wikipedia"
+ ],
+ "Ribes erythrocarpum": [
+  0.7,
+  0.7,
+  "Wikipedia"
+ ],
+ "Rosa californica": [
+  6.0,
+  6.0,
+  "Wikipedia"
+ ],
+ "Rosa carolina": [
+  1.6,
+  3.3,
+  "Wikipedia"
+ ],
+ "Rosa gymnocarpa": [
+  6.6,
+  6.6,
+  "Wikipedia"
+ ],
+ "Rosa pisocarpa": [
+  8.2,
+  8.2,
+  "Wikipedia"
+ ],
+ "Rosa woodsii": [
+  9.8,
+  9.8,
+  "Wikipedia"
+ ],
+ "Rubus hispidus": [
+  0.7,
+  0.7,
+  "Wikipedia"
+ ],
+ "Rubus leucodermis": [
+  1.6,
+  8.2,
+  "Wikipedia"
+ ],
+ "Rubus odoratus": [
+  9.8,
+  9.8,
+  "Wikipedia"
+ ],
+ "Rubus parviflorus": [
+  8.2,
+  8.2,
+  "Wikipedia"
+ ],
+ "Rudbeckia hirta": [
+  3.3,
+  3.3,
+  "Wikipedia"
+ ],
+ "Ruellia humilis": [
+  1.0,
+  2.0,
+  "Wikipedia"
+ ],
+ "Sagittaria platyphylla": [
+  4.9,
+  4.9,
+  "Wikipedia"
+ ],
+ "Sambucus racemosa var. racemosa": [
+  6.6,
+  13.1,
+  "Wikipedia"
+ ],
+ "Schoenoplectus tabernaemontani": [
+  3.3,
+  4.9,
+  "Wikipedia"
+ ],
+ "Senecio hydrophiloides": [
+  3.3,
+  3.3,
+  "Wikipedia"
+ ],
+ "Solidago nemoralis": [
+  0.7,
+  3.3,
+  "Wikipedia"
+ ],
+ "Solidago rugosa": [
+  6.6,
+  6.6,
+  "Wikipedia"
+ ],
+ "Solidago uliginosa var. uliginosa": [
+  6.7,
+  6.7,
+  "Wikipedia"
+ ],
+ "Sphaeralcea ambigua": [
+  3.0,
+  3.0,
+  "Wikipedia"
+ ],
+ "Sphaeralcea coccinea": [
+  0.3,
+  1.0,
+  "Wikipedia"
+ ],
+ "Sphaeralcea grossulariifolia": [
+  3.0,
+  3.0,
+  "Wikipedia"
+ ],
+ "Symphoricarpos orbiculatus": [
+  3.0,
+  6.0,
+  "Wikipedia"
+ ],
+ "Symphoricarpos oreophilus": [
+  1.0,
+  4.9,
+  "Wikipedia"
+ ],
+ "Symphyotrichum pilosum var. pilosum": [
+  0.7,
+  3.9,
+  "Wikipedia"
+ ],
+ "Symphyotrichum subspicatum var. subspicatum": [
+  1.3,
+  3.9,
+  "Wikipedia"
+ ],
+ "Tetradymia canescens": [
+  0.3,
+  2.6,
+  "Wikipedia"
+ ],
+ "Tetradymia glabrata": [
+  3.3,
+  3.3,
+  "Wikipedia"
+ ],
+ "Tradescantia virginiana": [
+  1.5,
+  3.0,
+  "Wikipedia"
+ ],
+ "Vaccinium arboreum": [
+  9.8,
+  16.4,
+  "Wikipedia"
+ ],
+ "Vaccinium stamineum": [
+  4.9,
+  4.9,
+  "Wikipedia"
+ ],
+ "Verbesina encelioides": [
+  4.9,
+  4.9,
+  "Wikipedia"
+ ],
+ "Vernonia noveboracensis": [
+  4.0,
+  9.0,
+  "Wikipedia"
+ ],
+ "Viburnum edule": [
+  8.2,
+  8.2,
+  "Wikipedia"
+ ],
+ "Viburnum opulus var. americanum": [
+  13.1,
+  13.1,
+  "Wikipedia"
+ ],
+ "Wyethia amplexicaulis": [
+  0.8,
+  1.6,
+  "Wikipedia"
+ ],
+ "Wyethia mollis": [
+  1.0,
+  1.3,
+  "Wikipedia"
+ ]
+}

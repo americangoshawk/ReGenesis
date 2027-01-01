@@ -162,7 +162,7 @@ def test_a_long_pdf_has_more_pages(user):
 
 def test_sizes():
     assert size_range(None, None, False) == "" and size_range(.5, 2, False) == "0.5–2 ft" and size_range(1, 1, True) == "30 cm"
-    assert size_range(.83, 1.42, False) == "10–17 in" and size_range(None, 3, False) == "3 ft"
+    assert size_range(.83, 1.42, False) == "0.8–1.4 ft" and size_range(None, 3, False) == "3 ft"
 
 
 def test_dates(user):

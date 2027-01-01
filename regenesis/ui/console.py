@@ -114,6 +114,7 @@ class ConsolePanel(QWidget):
             self._unseen.clear()
         kinds = {m.kind for _, m in self._unseen}
         set_look(self.tabs, "alert", "error" if "error" in kinds else "warning" if kinds else "")
+        self.tabs.updateGeometry()      # the open tab is bold and the Log may have a number; without this the last name is cut off
 
     def _go_to(self, item: QListWidgetItem) -> None:
         self.workspace.select(self.workspace.document, item.data(Qt.ItemDataRole.UserRole))

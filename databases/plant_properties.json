@@ -379,17 +379,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 1.6,
+  "height_max_ft": 1.6,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "September",
   "bloom_color": [
-   "Red"
+   "Green"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Green",
   "bloom_form_base": "umbel",
   "bloom_form_variant": "open",
   "usda_symbol": "ACVI",
@@ -398,7 +398,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "acer_circinatum": {
@@ -1491,9 +1493,9 @@
   "bloom_start": null,
   "bloom_end": null,
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "spike",
   "bloom_form_variant": "bilateral",
   "usda_symbol": "AGPA2",
@@ -1501,7 +1503,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "agastache_urticifolia": {
@@ -1532,9 +1535,9 @@
   "bloom_start": "July",
   "bloom_end": "August",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "spike",
   "bloom_form_variant": "bilateral",
   "usda_symbol": "AGUR",
@@ -1543,7 +1546,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "agave_americana": {
@@ -1649,8 +1653,8 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 1.0,
-  "height_max_ft": 1.0,
+  "height_min_ft": 2.0,
+  "height_max_ft": 2.0,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -1668,7 +1672,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "agoseris_glauca": {
@@ -2235,10 +2240,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 0.5,
-  "height_max_ft": 0.5,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.0,
+  "height_max_ft": 3.0,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": "July",
   "bloom_end": "August",
@@ -2254,7 +2259,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   },
   "water_depths": [
    "Shoreline"
@@ -2321,8 +2327,8 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 0.9,
-  "height_max_ft": 0.9,
+  "height_min_ft": 1.3,
+  "height_max_ft": 1.3,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -2339,7 +2345,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "allium_textile": {
@@ -2456,9 +2463,9 @@
   "bloom_start": "July",
   "bloom_end": "August",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "umbel",
   "bloom_form_variant": "round",
   "usda_symbol": "ALVA",
@@ -2467,7 +2474,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "alnus_alnobetula_subsp_crispa": {
@@ -3202,10 +3210,10 @@
   "soil_moisture": [
    "Medium"
   ],
-  "height_min_ft": 10.0,
-  "height_max_ft": 10.0,
-  "spread_min_ft": 8.0,
-  "spread_max_ft": 8.0,
+  "height_min_ft": 3.0,
+  "height_max_ft": 5.0,
+  "spread_min_ft": 4.0,
+  "spread_max_ft": 4.0,
   "spread_estimated": true,
   "bloom_start": null,
   "bloom_end": null,
@@ -3220,7 +3228,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "amelanchier_sanguinea": {
@@ -3290,10 +3299,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 15.0,
-  "height_max_ft": 15.0,
-  "spread_min_ft": 12.0,
-  "spread_max_ft": 12.0,
+  "height_min_ft": 10.5,
+  "height_max_ft": 10.5,
+  "spread_min_ft": 8.5,
+  "spread_max_ft": 8.5,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "June",
@@ -3309,7 +3318,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "ammannia_coccinea": {
@@ -3341,9 +3351,9 @@
   "bloom_start": "July",
   "bloom_end": "October",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "AMCO",
@@ -3352,7 +3362,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "amorpha_canescens": {
@@ -3639,9 +3650,9 @@
   "bloom_start": "July",
   "bloom_end": "September",
   "bloom_color": [
-   "Yellow"
+   "White"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "White",
   "bloom_form_base": "composite",
   "bloom_form_variant": "ray",
   "usda_symbol": "ANMA",
@@ -3650,7 +3661,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "anatherum_glomeratum": {
@@ -3940,9 +3952,9 @@
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "DOLA",
@@ -3951,7 +3963,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "anemone_multifida": {
@@ -4184,8 +4197,8 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 1.0,
-  "height_max_ft": 1.0,
+  "height_min_ft": 0.5,
+  "height_max_ft": 0.5,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -4202,7 +4215,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "antennaria_dimorpha": {
@@ -4268,8 +4282,8 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
+  "height_min_ft": 0.8,
+  "height_max_ft": 0.8,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -4287,7 +4301,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "antennaria_microphylla": {
@@ -4357,9 +4372,9 @@
   "bloom_start": "April",
   "bloom_end": "May",
   "bloom_color": [
-   "Red"
+   "White"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "White",
   "bloom_form_base": "composite",
   "bloom_form_variant": "ray",
   "usda_symbol": "ANNE",
@@ -4368,7 +4383,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Native Plant Trust, Go Botany": "2026-12-31"
   }
  },
  "anthoxanthum_nitens": {
@@ -4862,10 +4878,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 8.0,
-  "height_max_ft": 8.0,
-  "spread_min_ft": 6.5,
-  "spread_max_ft": 6.5,
+  "height_min_ft": 15.0,
+  "height_max_ft": 15.0,
+  "spread_min_ft": 12.0,
+  "spread_max_ft": 12.0,
   "spread_estimated": true,
   "bloom_start": null,
   "bloom_end": null,
@@ -4880,7 +4896,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "arctostaphylos_nevadensis": {
@@ -5042,9 +5059,9 @@
   "bloom_start": "April",
   "bloom_end": "June",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "cup",
   "usda_symbol": "ARUV",
@@ -5053,7 +5070,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "arctous_alpina": {
@@ -5253,9 +5271,9 @@
   "bloom_start": "April",
   "bloom_end": "May",
   "bloom_color": [
-   "White"
+   "Green"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Green",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ARTR",
@@ -5264,7 +5282,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Missouri Department of Conservation": "2026-12-31"
   }
  },
  "aristida_arizonica": {
@@ -5460,9 +5479,9 @@
   "bloom_start": "April",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ARMA6",
@@ -5471,7 +5490,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "arnica_chamissonis": {
@@ -5917,8 +5937,8 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
+  "height_min_ft": 1.3,
+  "height_max_ft": 1.3,
   "spread_min_ft": 2.0,
   "spread_max_ft": 2.0,
   "spread_estimated": true,
@@ -5936,7 +5956,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "artemisia_ludoviciana": {
@@ -6329,10 +6350,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 4.0,
-  "height_max_ft": 4.0,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 6.6,
+  "height_max_ft": 6.6,
+  "spread_min_ft": 5.5,
+  "spread_max_ft": 5.5,
   "spread_estimated": true,
   "bloom_start": null,
   "bloom_end": null,
@@ -6347,7 +6368,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "asclepias_incarnata": {
@@ -6377,9 +6399,9 @@
   "bloom_start": "July",
   "bloom_end": "August",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "umbel",
   "bloom_form_variant": "round",
   "usda_symbol": "ASIN",
@@ -6388,7 +6410,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "asclepias_speciosa": {
@@ -6410,17 +6433,17 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 6.0,
-  "height_max_ft": 6.0,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 3.9,
+  "height_max_ft": 3.9,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "July",
   "bloom_color": [
-   "White"
+   "Pink"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "umbel",
   "bloom_form_variant": "round",
   "usda_symbol": "ASSP",
@@ -6429,7 +6452,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "asclepias_tuberosa": {
@@ -6544,9 +6569,9 @@
   "bloom_start": null,
   "bloom_end": null,
   "bloom_color": [
-   "White"
+   "Purple"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Purple",
   "bloom_form_base": "composite",
   "bloom_form_variant": "ray",
   "usda_symbol": "ASAL3",
@@ -6554,7 +6579,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "astragalus_agrestis": {
@@ -6620,10 +6646,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 0.5,
-  "height_max_ft": 0.5,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.9,
+  "height_max_ft": 3.9,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "July",
@@ -6639,7 +6665,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "astragalus_curvicarpus": {
@@ -6754,9 +6781,9 @@
   "bloom_start": "March",
   "bloom_end": "June",
   "bloom_color": [
-   "Yellow"
+   "Purple"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "Purple",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "ASLE8",
@@ -6765,7 +6792,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "astragalus_mollissimus_var_mollissimus": {
@@ -7631,10 +7659,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.3,
+  "height_max_ft": 3.3,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "June",
@@ -7650,7 +7678,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "balsamorhiza_serrata": {
@@ -7973,10 +8002,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 4.0,
-  "height_max_ft": 4.0,
-  "spread_min_ft": 2.0,
-  "spread_max_ft": 2.0,
+  "height_min_ft": 1.0,
+  "height_max_ft": 2.0,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "August",
@@ -7992,7 +8021,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "betula_alleghaniensis": {
@@ -8435,10 +8465,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 3.2,
-  "height_max_ft": 3.2,
-  "spread_min_ft": 2.0,
-  "spread_max_ft": 2.0,
+  "height_min_ft": 6.6,
+  "height_max_ft": 6.6,
+  "spread_min_ft": 3.0,
+  "spread_max_ft": 3.0,
   "spread_estimated": true,
   "bloom_start": "August",
   "bloom_end": "September",
@@ -8454,7 +8484,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "bidens_discoidea": {
@@ -8731,8 +8762,8 @@
   "soil_moisture": [
    "Medium-Wet"
   ],
-  "height_min_ft": 1.0,
-  "height_max_ft": 1.0,
+  "height_min_ft": 0.2,
+  "height_max_ft": 0.5,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -8750,7 +8781,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "blitum_nuttallianum": {
@@ -8774,8 +8806,8 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 0.8,
-  "height_max_ft": 0.8,
+  "height_min_ft": 1.3,
+  "height_max_ft": 1.3,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -8793,7 +8825,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "boechera_angustifolia": {
@@ -8901,8 +8934,8 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 8.0,
-  "height_max_ft": 8.0,
+  "height_min_ft": 1.3,
+  "height_max_ft": 6.5,
   "spread_min_ft": 3.0,
   "spread_max_ft": 3.0,
   "spread_estimated": true,
@@ -8920,7 +8953,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "borrichia_frutescens": {
@@ -9904,17 +9938,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 2.5,
-  "spread_max_ft": 2.5,
+  "height_min_ft": 0.7,
+  "height_max_ft": 1.6,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "February",
   "bloom_end": "April",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "CAER",
@@ -9923,7 +9957,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "callicarpa_americana": {
@@ -9947,10 +9983,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 6.0,
-  "height_max_ft": 6.0,
-  "spread_min_ft": 5.0,
-  "spread_max_ft": 5.0,
+  "height_min_ft": 9.8,
+  "height_max_ft": 9.8,
+  "spread_min_ft": 8.0,
+  "spread_max_ft": 8.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
@@ -9966,7 +10002,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "callirhoe_involucrata": {
@@ -9996,9 +10033,9 @@
   "bloom_start": "March",
   "bloom_end": "June",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "CAIN2",
@@ -10007,7 +10044,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Lady Bird Johnson Wildflower Center": "2026-12-31"
   }
  },
  "callitriche_palustris": {
@@ -15092,10 +15130,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 2.5,
-  "height_max_ft": 2.5,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 0.8,
+  "height_max_ft": 1.3,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "June",
@@ -15111,7 +15149,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "castilleja_applegatei": {
@@ -15437,9 +15476,9 @@
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Blue"
+   "White"
   ],
-  "bloom_color_main": "Blue",
+  "bloom_color_main": "White",
   "bloom_form_base": "umbel",
   "bloom_form_variant": "tight",
   "usda_symbol": "CEAM",
@@ -15448,7 +15487,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "ceanothus_cordulatus": {
@@ -15471,10 +15511,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 8.0,
-  "height_max_ft": 8.0,
-  "spread_min_ft": 6.5,
-  "spread_max_ft": 6.5,
+  "height_min_ft": 4.9,
+  "height_max_ft": 4.9,
+  "spread_min_ft": 4.0,
+  "spread_max_ft": 4.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "August",
@@ -15490,7 +15530,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "ceanothus_cuneatus": {
@@ -15732,9 +15773,9 @@
   "bloom_start": "March",
   "bloom_end": "May",
   "bloom_color": [
-   "Blue"
+   "White"
   ],
-  "bloom_color_main": "Blue",
+  "bloom_color_main": "White",
   "bloom_form_base": "umbel",
   "bloom_form_variant": "tight",
   "usda_symbol": "CEGR",
@@ -15743,7 +15784,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "ceanothus_prostratus": {
@@ -16122,9 +16164,9 @@
   "bloom_start": "March",
   "bloom_end": "May",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "CECA4",
@@ -16133,7 +16175,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "cercis_canadensis_subsp_texensis": {
@@ -16166,9 +16209,9 @@
   "bloom_start": "February",
   "bloom_end": "March",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "CECAT",
@@ -16177,7 +16220,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "cercocarpus_ledifolius": {
@@ -17183,10 +17227,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 4.0,
-  "height_max_ft": 4.0,
-  "spread_min_ft": 2.0,
-  "spread_max_ft": 2.0,
+  "height_min_ft": 2.3,
+  "height_max_ft": 2.3,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": null,
   "bloom_end": null,
@@ -17201,7 +17245,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "cladium_mariscus_subsp_jamaicense": {
@@ -17655,9 +17700,9 @@
   "bloom_start": "June",
   "bloom_end": "September",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "CLSE",
@@ -17666,7 +17711,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "clethra_alnifolia": {
@@ -17690,10 +17736,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 16.0,
-  "height_max_ft": 16.0,
-  "spread_min_ft": 12.0,
-  "spread_max_ft": 12.0,
+  "height_min_ft": 4.9,
+  "height_max_ft": 9.8,
+  "spread_min_ft": 8.0,
+  "spread_max_ft": 8.0,
   "spread_estimated": true,
   "bloom_start": "July",
   "bloom_end": "August",
@@ -17709,7 +17755,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "clintonia_borealis": {
@@ -18495,10 +18542,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 16.0,
-  "height_max_ft": 16.0,
-  "spread_min_ft": 8.0,
-  "spread_max_ft": 8.0,
+  "height_min_ft": 25.0,
+  "height_max_ft": 25.0,
+  "spread_min_ft": 12.5,
+  "spread_max_ft": 12.5,
   "spread_estimated": true,
   "bloom_start": "March",
   "bloom_end": "May",
@@ -18514,7 +18561,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "cornus_nuttallii": {
@@ -18545,9 +18593,9 @@
   "bloom_start": "April",
   "bloom_end": "May",
   "bloom_color": [
-   "Green"
+   "White"
   ],
-  "bloom_color_main": "Green",
+  "bloom_color_main": "White",
   "bloom_form_base": "umbel",
   "bloom_form_variant": "tight",
   "usda_symbol": "CONU4",
@@ -18556,7 +18604,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "cornus_racemosa": {
@@ -18755,10 +18804,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 3.3,
+  "height_max_ft": 4.9,
+  "spread_min_ft": 2.5,
+  "spread_max_ft": 2.5,
   "spread_estimated": true,
   "bloom_start": "July",
   "bloom_end": "August",
@@ -18774,7 +18823,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "corydalis_flavula": {
@@ -19341,8 +19391,8 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 0.9,
-  "height_max_ft": 0.9,
+  "height_min_ft": 1.3,
+  "height_max_ft": 1.3,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -19360,7 +19410,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "crepis_runcinata": {
@@ -19383,10 +19434,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 1.0,
-  "height_max_ft": 1.0,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 2.6,
+  "height_max_ft": 2.6,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "August",
@@ -19402,7 +19453,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "cressa_truxillensis": {
@@ -20049,10 +20101,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.3,
+  "height_max_ft": 3.3,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "August",
@@ -20068,7 +20120,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "dalea_formosa": {
@@ -20471,9 +20524,9 @@
   "bloom_start": "July",
   "bloom_end": "August",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "DEVE",
@@ -20482,7 +20535,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "delphinium_andersonii": {
@@ -20515,9 +20569,9 @@
   "bloom_start": "May",
   "bloom_end": "June",
   "bloom_color": [
-   "Purple"
+   "Blue"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Blue",
   "bloom_form_base": "spike",
   "bloom_form_variant": "bilateral",
   "usda_symbol": "DEAN",
@@ -20526,7 +20580,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "delphinium_glaucum": {
@@ -20557,9 +20612,9 @@
   "bloom_start": "July",
   "bloom_end": "August",
   "bloom_color": [
-   "Purple"
+   "Blue"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Blue",
   "bloom_form_base": "spike",
   "bloom_form_variant": "bilateral",
   "usda_symbol": "DEGL3",
@@ -20568,7 +20623,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "dermatophyllum_secundiflorum": {
@@ -20981,9 +21037,9 @@
   "bloom_start": "April",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_4",
   "usda_symbol": "DIFO",
@@ -20992,7 +21048,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "dichanthelium_aciculare": {
@@ -21315,9 +21372,9 @@
   "bloom_start": "June",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "Yellow"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Yellow",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "tubular",
   "usda_symbol": "DILO",
@@ -21326,7 +21383,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "dieteria_bigelovii": {
@@ -21349,10 +21407,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 4.0,
-  "height_max_ft": 4.0,
-  "spread_min_ft": 2.0,
-  "spread_max_ft": 2.0,
+  "height_min_ft": 1.0,
+  "height_max_ft": 3.0,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": "July",
   "bloom_end": "September",
@@ -21368,7 +21426,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "digitaria_californica": {
@@ -21516,17 +21575,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 0.5,
-  "height_max_ft": 0.5,
+  "height_min_ft": 0.3,
+  "height_max_ft": 0.3,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Red"
+   "Purple"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Purple",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "MINA",
@@ -21535,7 +21594,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "disakisperma_dubium": {
@@ -21822,9 +21883,9 @@
   "bloom_start": "June",
   "bloom_end": "July",
   "bloom_color": [
-   "Yellow"
+   "White"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "White",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "POAR7",
@@ -21833,7 +21894,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "drymocallis_glandulosa": {
@@ -21978,17 +22040,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 1.2,
-  "height_max_ft": 1.2,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 1.5,
+  "height_max_ft": 3.0,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "White"
+   "Pink"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "composite",
   "bloom_form_variant": "reflexed",
   "usda_symbol": "ECPA",
@@ -21997,7 +22059,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "echinacea_purpurea": {
@@ -22018,10 +22082,10 @@
   "soil_moisture": [
    "Medium"
   ],
-  "height_min_ft": 1.2,
-  "height_max_ft": 1.2,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.0,
+  "height_max_ft": 4.0,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "September",
@@ -22037,7 +22101,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: NC State Extension": "2027-01-01"
   }
  },
  "echinochloa_walteri": {
@@ -22604,10 +22669,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.7,
-  "height_max_ft": 2.7,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 3.9,
+  "height_max_ft": 3.9,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "August",
   "bloom_end": "September",
@@ -22623,7 +22688,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "elymus_canadensis": {
@@ -23298,9 +23364,9 @@
   "bloom_start": "July",
   "bloom_end": "August",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_4",
   "usda_symbol": "CHANA2",
@@ -23309,7 +23375,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "epilobium_coloratum": {
@@ -23341,9 +23408,9 @@
   "bloom_start": "August",
   "bloom_end": "September",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_4",
   "usda_symbol": "EPCO",
@@ -23352,7 +23419,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "epilobium_glaberrimum": {
@@ -23425,9 +23493,9 @@
   "bloom_start": "July",
   "bloom_end": "September",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_4",
   "usda_symbol": "EPLE2",
@@ -23436,7 +23504,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "equisetum_arvense": {
@@ -24123,8 +24192,8 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 1.0,
-  "height_max_ft": 1.0,
+  "height_min_ft": 1.6,
+  "height_max_ft": 1.6,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -24142,7 +24211,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "erigeron_linearis": {
@@ -24165,17 +24235,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 1.0,
-  "height_max_ft": 1.0,
+  "height_min_ft": 0.7,
+  "height_max_ft": 0.7,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "June",
   "bloom_color": [
-   "White"
+   "Yellow"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Yellow",
   "bloom_form_base": "composite",
   "bloom_form_variant": "ray",
   "usda_symbol": "ERLI",
@@ -24184,7 +24254,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "erigeron_peregrinus": {
@@ -24259,9 +24331,9 @@
   "bloom_start": null,
   "bloom_end": null,
   "bloom_color": [
-   "White"
+   "Yellow"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Yellow",
   "bloom_form_base": "composite",
   "bloom_form_variant": "ray",
   "usda_symbol": "ERPE5",
@@ -24269,7 +24341,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "erigeron_philadelphicus": {
@@ -24666,10 +24739,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 8.0,
-  "height_max_ft": 8.0,
-  "spread_min_ft": 6.5,
-  "spread_max_ft": 6.5,
+  "height_min_ft": 3.0,
+  "height_max_ft": 4.0,
+  "spread_min_ft": 3.0,
+  "spread_max_ft": 3.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
@@ -24685,7 +24758,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "eriogonum_capistratum": {
@@ -24749,10 +24823,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 1.6,
+  "height_max_ft": 4.9,
+  "spread_min_ft": 2.5,
+  "spread_max_ft": 2.5,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "September",
@@ -24768,7 +24842,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "eriogonum_fasciculatum": {
@@ -24961,8 +25036,8 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.2,
-  "height_max_ft": 2.2,
+  "height_min_ft": 0.3,
+  "height_max_ft": 1.2,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -24980,7 +25055,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "eriogonum_thymoides": {
@@ -25129,10 +25205,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 3.3,
+  "height_max_ft": 3.3,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "August",
@@ -25148,7 +25224,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "eriophorum_gracile": {
@@ -25431,9 +25508,9 @@
   "bloom_start": "June",
   "bloom_end": "August",
   "bloom_color": [
-   "Red"
+   "Yellow"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Yellow",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "MIPR",
@@ -25442,7 +25519,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "erythranthe_suksdorfii": {
@@ -25466,8 +25544,8 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 0.6,
-  "height_max_ft": 0.6,
+  "height_min_ft": 0.1,
+  "height_max_ft": 0.3,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -25485,7 +25563,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "erythrina_sandwicensis": {
@@ -25942,9 +26021,9 @@
   "bloom_start": "April",
   "bloom_end": "October",
   "bloom_color": [
-   "Purple"
+   "White"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "White",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "FAPA",
@@ -25953,7 +26032,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "fendlera_rupicola": {
@@ -27288,9 +27368,9 @@
   "bloom_start": "April",
   "bloom_end": "July",
   "bloom_color": [
-   "Yellow"
+   "Red"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "Red",
   "bloom_form_base": "composite",
   "bloom_form_variant": "ray",
   "usda_symbol": "GAPU",
@@ -27299,7 +27379,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "galium_asprellum": {
@@ -27366,10 +27447,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 0.7,
+  "height_max_ft": 1.6,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "July",
@@ -27385,7 +27466,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "galium_obtusum": {
@@ -27795,8 +27877,8 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 1.4,
-  "height_max_ft": 1.4,
+  "height_min_ft": 2.5,
+  "height_max_ft": 2.5,
   "spread_min_ft": 2.0,
   "spread_max_ft": 2.0,
   "spread_estimated": true,
@@ -27814,7 +27896,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "gaylussacia_frondosa": {
@@ -27890,9 +27973,9 @@
   "bloom_start": "August",
   "bloom_end": "September",
   "bloom_color": [
-   "Purple"
+   "Blue"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Blue",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "tubular",
   "usda_symbol": "GEAN",
@@ -27901,7 +27984,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "gentiana_calycosa": {
@@ -27975,9 +28059,9 @@
   "bloom_start": "September",
   "bloom_end": "September",
   "bloom_color": [
-   "Purple"
+   "Blue"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Blue",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "tubular",
   "usda_symbol": "GECL",
@@ -27986,7 +28070,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "geranium_erianthum": {
@@ -28395,9 +28480,9 @@
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "GETR",
@@ -28406,7 +28491,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "geum_vernum": {
@@ -29323,9 +29409,9 @@
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "HEBO",
@@ -29334,7 +29420,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "hedysarum_boreale_subsp_boreale": {
@@ -29366,9 +29453,9 @@
   "bloom_start": "May",
   "bloom_end": "September",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "HEBOB2",
@@ -29377,7 +29464,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "hedysarum_sulphurescens": {
@@ -29526,10 +29614,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.9,
+  "height_max_ft": 3.9,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "July",
@@ -29545,7 +29633,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "helianthus_angustifolius": {
@@ -29652,10 +29741,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 0.5,
-  "height_max_ft": 0.5,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 6.6,
+  "height_max_ft": 6.6,
+  "spread_min_ft": 3.0,
+  "spread_max_ft": 3.0,
   "spread_estimated": true,
   "bloom_start": "January",
   "bloom_end": "December",
@@ -29671,7 +29760,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "helianthus_grosseserratus": {
@@ -30073,10 +30163,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 6.0,
-  "height_max_ft": 6.0,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 2.9,
+  "height_max_ft": 2.9,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
@@ -30092,7 +30182,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "heuchera_sanguinea": {
@@ -30165,9 +30256,9 @@
   "bloom_start": "June",
   "bloom_end": "September",
   "bloom_color": [
-   "White"
+   "Cream"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Cream",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "HIAC",
@@ -30176,7 +30267,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "hibiscus_laevis": {
@@ -30208,9 +30300,9 @@
   "bloom_start": "June",
   "bloom_end": "October",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "HILA2",
@@ -30219,7 +30311,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   },
   "water_depths": [
    "Shoreline"
@@ -30337,9 +30430,9 @@
   "bloom_start": "June",
   "bloom_end": "August",
   "bloom_color": [
-   "Orange"
+   "Yellow"
   ],
-  "bloom_color_main": "Orange",
+  "bloom_color_main": "Yellow",
   "bloom_form_base": "composite",
   "bloom_form_variant": "ray",
   "usda_symbol": "HISC2",
@@ -30348,7 +30441,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "hilaria_belangeri": {
@@ -31425,10 +31519,10 @@
   "soil_moisture": [
    "Medium-Wet"
   ],
-  "height_min_ft": 2.5,
-  "height_max_ft": 2.5,
-  "spread_min_ft": 2.0,
-  "spread_max_ft": 2.0,
+  "height_min_ft": 4.9,
+  "height_max_ft": 4.9,
+  "spread_min_ft": 4.0,
+  "spread_max_ft": 4.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
@@ -31444,7 +31538,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "hypericum_gentianoides": {
@@ -31467,8 +31562,8 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
+  "height_min_ft": 0.3,
+  "height_max_ft": 1.3,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -31486,7 +31581,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "hypericum_mutilum": {
@@ -31733,9 +31829,9 @@
   "bloom_start": "March",
   "bloom_end": "May",
   "bloom_color": [
-   "Yellow"
+   "White"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "White",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ILCA",
@@ -31744,7 +31840,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "ilex_coriacea": {
@@ -31821,9 +31918,9 @@
   "bloom_start": "March",
   "bloom_end": "April",
   "bloom_color": [
-   "Yellow"
+   "White"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "White",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ILDE",
@@ -31832,7 +31929,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "ilex_glabra": {
@@ -31907,9 +32005,9 @@
   "bloom_start": "April",
   "bloom_end": "May",
   "bloom_color": [
-   "Yellow"
+   "White"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "White",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ILOP",
@@ -31918,7 +32016,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "ilex_verticillata": {
@@ -32035,9 +32134,9 @@
   "bloom_start": "June",
   "bloom_end": "August",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ILRI",
@@ -32046,7 +32145,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "impatiens_capensis": {
@@ -32077,9 +32177,9 @@
   "bloom_start": "July",
   "bloom_end": "September",
   "bloom_color": [
-   "Yellow"
+   "Orange"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "Orange",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "irregular",
   "usda_symbol": "IMCA",
@@ -32088,7 +32188,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "impatiens_pallida": {
@@ -32161,9 +32262,9 @@
   "bloom_start": "April",
   "bloom_end": "November",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "tubular",
   "usda_symbol": "IPPE",
@@ -32172,7 +32273,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "ipomopsis_aggregata_subsp_aggregata": {
@@ -32334,9 +32436,9 @@
   "bloom_start": "May",
   "bloom_end": "June",
   "bloom_color": [
-   "Purple"
+   "Blue"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Blue",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_3",
   "usda_symbol": "IRMI",
@@ -32345,7 +32447,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "iris_tenax": {
@@ -33330,10 +33433,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 6.6,
-  "height_max_ft": 6.6,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 3.9,
+  "height_max_ft": 3.9,
+  "spread_min_ft": 2.5,
+  "spread_max_ft": 2.5,
   "spread_estimated": true,
   "bloom_start": "March",
   "bloom_end": "June",
@@ -33347,7 +33450,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "juncus_ensifolius": {
@@ -34453,9 +34557,9 @@
   "bloom_start": "April",
   "bloom_end": "June",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "cup",
   "usda_symbol": "KALA",
@@ -34464,7 +34568,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "kalmia_microphylla": {
@@ -34488,17 +34593,17 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 1.0,
-  "height_max_ft": 1.0,
+  "height_min_ft": 2.0,
+  "height_max_ft": 2.0,
   "spread_min_ft": 2.0,
   "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "cup",
   "usda_symbol": "KAMI",
@@ -34507,7 +34612,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "kalmia_polifolia": {
@@ -34531,17 +34638,17 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 1.0,
-  "height_max_ft": 1.0,
+  "height_min_ft": 2.0,
+  "height_max_ft": 2.0,
   "spread_min_ft": 2.0,
   "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "June",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "cup",
   "usda_symbol": "KAPO",
@@ -34550,7 +34657,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "koeleria_macrantha": {
@@ -34711,9 +34820,9 @@
   "bloom_start": "April",
   "bloom_end": "May",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "KRER",
@@ -34722,7 +34831,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "krascheninnikovia_lanata": {
@@ -35041,9 +35151,9 @@
   "bloom_start": "April",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "LALI2",
@@ -35052,7 +35162,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "lathyrus_polyphyllus": {
@@ -35083,9 +35194,9 @@
   "bloom_start": "May",
   "bloom_end": "June",
   "bloom_color": [
-   "Red"
+   "Purple"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Purple",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "LAPO3",
@@ -35094,7 +35205,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "leersia_lenticularis": {
@@ -35365,10 +35477,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.6,
-  "height_max_ft": 2.6,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 4.9,
+  "height_max_ft": 4.9,
+  "spread_min_ft": 2.5,
+  "spread_max_ft": 2.5,
   "spread_estimated": true,
   "bloom_start": "August",
   "bloom_end": "August",
@@ -35384,7 +35496,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "lespedeza_hirta": {
@@ -35406,10 +35519,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 6.0,
-  "height_max_ft": 6.0,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 3.0,
+  "height_max_ft": 3.0,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": "August",
   "bloom_end": "September",
@@ -35425,7 +35538,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "leucaena_retusa": {
@@ -35970,9 +36084,9 @@
   "bloom_start": "March",
   "bloom_end": "April",
   "bloom_color": [
-   "White"
+   "Yellow"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Yellow",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "LIBE3",
@@ -35981,7 +36095,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "linum_lewisii": {
@@ -36213,10 +36328,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 5.9,
-  "height_max_ft": 5.9,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 3.9,
+  "height_max_ft": 3.9,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "July",
   "bloom_end": "September",
@@ -36232,7 +36347,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "lomatium_canbyi": {
@@ -36340,10 +36456,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 1.2,
-  "height_max_ft": 1.2,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.9,
+  "height_max_ft": 3.9,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "May",
@@ -36359,7 +36475,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "lomatium_macrocarpum": {
@@ -36837,10 +36954,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 5.0,
-  "height_max_ft": 5.0,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 0.7,
+  "height_max_ft": 2.6,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "September",
@@ -36856,7 +36973,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "lupinus_covillei": {
@@ -36878,10 +36996,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 10.0,
-  "height_max_ft": 10.0,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 3.0,
+  "height_max_ft": 3.0,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": null,
   "bloom_end": null,
@@ -36896,7 +37014,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "lupinus_elmeri": {
@@ -36918,17 +37037,17 @@
   "soil_moisture": [
    "Medium"
   ],
-  "height_min_ft": 1.5,
-  "height_max_ft": 1.5,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.0,
+  "height_max_ft": 3.0,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": null,
   "bloom_end": null,
   "bloom_color": [
-   "Purple"
+   "Yellow"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Yellow",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "LUEL2",
@@ -36936,7 +37055,9 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "lupinus_havardii": {
@@ -36960,10 +37081,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 1.7,
-  "height_max_ft": 1.7,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 4.0,
+  "height_max_ft": 4.0,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "February",
   "bloom_end": "April",
@@ -36979,7 +37100,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "lupinus_latifolius": {
@@ -37002,10 +37124,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 2.1,
-  "height_max_ft": 2.1,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 1.0,
+  "height_max_ft": 6.6,
+  "spread_min_ft": 3.0,
+  "spread_max_ft": 3.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "August",
@@ -37021,7 +37143,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "lupinus_lepidus": {
@@ -37044,10 +37167,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 6.0,
-  "height_max_ft": 6.0,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 0.3,
+  "height_max_ft": 2.0,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "August",
@@ -37063,7 +37186,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "lupinus_luteolus": {
@@ -37087,10 +37211,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.9,
-  "height_max_ft": 2.9,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 1.0,
+  "height_max_ft": 4.9,
+  "spread_min_ft": 2.5,
+  "spread_max_ft": 2.5,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "August",
@@ -37106,7 +37230,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "lupinus_nevadensis": {
@@ -37213,10 +37338,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 6.0,
-  "height_max_ft": 6.0,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 1.6,
+  "height_max_ft": 1.6,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
@@ -37232,7 +37357,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "lupinus_sulphureus": {
@@ -37255,10 +37381,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 10.0,
-  "height_max_ft": 10.0,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 1.3,
+  "height_max_ft": 2.6,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "June",
@@ -37274,7 +37400,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "luzula_parviflora": {
@@ -37721,10 +37848,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 9.0,
-  "height_max_ft": 9.0,
-  "spread_min_ft": 7.0,
-  "spread_max_ft": 7.0,
+  "height_min_ft": 13.1,
+  "height_max_ft": 13.1,
+  "spread_min_ft": 10.5,
+  "spread_max_ft": 10.5,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "July",
@@ -37740,7 +37867,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "lyonia_lucida": {
@@ -37772,9 +37900,9 @@
   "bloom_start": "January",
   "bloom_end": "April",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "cup",
   "usda_symbol": "LYLU3",
@@ -37783,7 +37911,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "lysimachia_lanceolata": {
@@ -37932,8 +38061,8 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
+  "height_min_ft": 0.3,
+  "height_max_ft": 1.3,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -37951,7 +38080,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "maclura_pomifera": {
@@ -38933,8 +39063,8 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 2.3,
-  "height_max_ft": 2.3,
+  "height_min_ft": 0.5,
+  "height_max_ft": 3.0,
   "spread_min_ft": 1.5,
   "spread_max_ft": 1.5,
   "spread_estimated": true,
@@ -38952,7 +39082,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "mirabilis_multiflora": {
@@ -38983,9 +39114,9 @@
   "bloom_start": "April",
   "bloom_end": "September",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "MIMU",
@@ -38994,7 +39125,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "monarda_fistulosa": {
@@ -39019,17 +39151,17 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 4.9,
-  "height_max_ft": 4.9,
-  "spread_min_ft": 2.5,
-  "spread_max_ft": 2.5,
+  "height_min_ft": 3.0,
+  "height_max_ft": 3.0,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": "July",
   "bloom_end": "August",
   "bloom_color": [
-   "Red"
+   "Purple"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Purple",
   "bloom_form_base": "umbel",
   "bloom_form_variant": "round",
   "usda_symbol": "MOFI",
@@ -39038,7 +39170,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "morisonia_cynophallophora": {
@@ -39567,10 +39701,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 2.0,
-  "spread_max_ft": 2.0,
+  "height_min_ft": 4.3,
+  "height_max_ft": 4.3,
+  "spread_min_ft": 3.0,
+  "spread_max_ft": 3.0,
   "spread_estimated": true,
   "bloom_start": null,
   "bloom_end": null,
@@ -39585,7 +39719,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "muhlenbergia_repens": {
@@ -40397,10 +40532,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 3.9,
+  "height_max_ft": 3.9,
+  "spread_min_ft": 2.5,
+  "spread_max_ft": 2.5,
   "spread_estimated": true,
   "bloom_start": null,
   "bloom_end": null,
@@ -40415,7 +40550,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "neltuma_glandulosa": {
@@ -40899,10 +41035,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 5.0,
-  "height_max_ft": 5.0,
-  "spread_min_ft": 4.0,
-  "spread_max_ft": 4.0,
+  "height_min_ft": 23.0,
+  "height_max_ft": 23.0,
+  "spread_min_ft": 11.5,
+  "spread_max_ft": 11.5,
   "spread_estimated": true,
   "bloom_start": "February",
   "bloom_end": "April",
@@ -40918,7 +41054,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "oenothera_biennis": {
@@ -41066,10 +41203,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 2.5,
-  "height_max_ft": 2.5,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 0.7,
+  "height_max_ft": 0.7,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "August",
@@ -41085,7 +41222,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "oenothera_fruticosa": {
@@ -41200,9 +41338,9 @@
   "bloom_start": "June",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "Yellow"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Yellow",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_4",
   "usda_symbol": "OEPI2",
@@ -41211,7 +41349,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "olneya_tesota": {
@@ -41317,8 +41456,8 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
+  "height_min_ft": 0.3,
+  "height_max_ft": 1.0,
   "spread_min_ft": 2.0,
   "spread_max_ft": 2.0,
   "spread_estimated": true,
@@ -41336,7 +41475,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "oreomecon_gorodkovii": {
@@ -41913,9 +42053,9 @@
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Red"
+   "Purple"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Purple",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "OXLA3",
@@ -41924,7 +42064,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "oxytropis_splendens": {
@@ -42959,9 +43100,9 @@
   "bloom_start": "April",
   "bloom_end": "September",
   "bloom_color": [
-   "Yellow"
+   "Green"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "Green",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "PEVI",
@@ -42970,7 +43111,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   },
   "water_depths": [
    "Shoreline",
@@ -43080,17 +43222,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 0.5,
+  "height_max_ft": 1.5,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "June",
   "bloom_color": [
-   "White"
+   "Blue"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Blue",
   "bloom_form_base": "spike",
   "bloom_form_variant": "bilateral",
   "usda_symbol": "PEAN4",
@@ -43099,7 +43241,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "penstemon_confertus": {
@@ -43212,9 +43356,9 @@
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Yellow"
+   "Cream"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "Cream",
   "bloom_form_base": "spike",
   "bloom_form_variant": "bilateral",
   "usda_symbol": "PEDE4",
@@ -43223,7 +43367,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "penstemon_digitalis": {
@@ -43258,9 +43403,9 @@
   "bloom_start": "May",
   "bloom_end": "June",
   "bloom_color": [
-   "Purple"
+   "White"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "White",
   "bloom_form_base": "spike",
   "bloom_form_variant": "bilateral",
   "usda_symbol": "PEDI",
@@ -43269,7 +43414,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "penstemon_eatonii": {
@@ -43334,17 +43480,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
+  "height_min_ft": 0.4,
+  "height_max_ft": 1.3,
   "spread_min_ft": 2.0,
   "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Blue"
+   "Purple"
   ],
-  "bloom_color_main": "Blue",
+  "bloom_color_main": "Purple",
   "bloom_form_base": "spike",
   "bloom_form_variant": "bilateral",
   "usda_symbol": "PEFR3",
@@ -43353,7 +43499,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "penstemon_gairdneri": {
@@ -43458,10 +43606,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.3,
+  "height_max_ft": 3.3,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": null,
   "bloom_end": null,
@@ -43476,7 +43624,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "penstemon_laetus": {
@@ -43592,9 +43741,9 @@
   "bloom_start": "June",
   "bloom_end": "August",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "spike",
   "bloom_form_variant": "bilateral",
   "usda_symbol": "PENE3",
@@ -43603,7 +43752,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "penstemon_rydbergii": {
@@ -43715,9 +43865,9 @@
   "bloom_start": "June",
   "bloom_end": "August",
   "bloom_color": [
-   "Purple"
+   "Blue"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Blue",
   "bloom_form_base": "spike",
   "bloom_form_variant": "bilateral",
   "usda_symbol": "PEST2",
@@ -43726,7 +43876,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "penstemon_venustus": {
@@ -43791,10 +43942,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 0.7,
+  "height_max_ft": 2.1,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "July",
   "bloom_end": "August",
@@ -43810,7 +43961,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "penstemon_wilcoxii": {
@@ -43884,9 +44036,9 @@
   "bloom_start": "July",
   "bloom_end": "August",
   "bloom_color": [
-   "Yellow"
+   "White"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "White",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "PESE6",
@@ -43895,7 +44047,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "perideridia_gairdneri": {
@@ -44000,17 +44153,17 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 0.1,
-  "height_max_ft": 0.1,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.0,
+  "height_max_ft": 3.0,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": "July",
   "bloom_end": "September",
   "bloom_color": [
-   "Yellow"
+   "Pink"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "spike",
   "bloom_form_variant": "dense",
   "usda_symbol": "POAM8",
@@ -44019,7 +44172,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Native Plant Society of New Mexico": "2027-01-01"
   },
   "water_depths": [
    "Shoreline",
@@ -44056,9 +44211,9 @@
   "bloom_start": "August",
   "bloom_end": "October",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "spike",
   "bloom_form_variant": "dense",
   "usda_symbol": "POPE2",
@@ -44067,7 +44222,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "persicaria_sagittata": {
@@ -44089,17 +44245,17 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 1.0,
-  "height_max_ft": 1.0,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 6.6,
+  "height_max_ft": 6.6,
+  "spread_min_ft": 3.0,
+  "spread_max_ft": 3.0,
   "spread_estimated": true,
   "bloom_start": "August",
   "bloom_end": "September",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "spike",
   "bloom_form_variant": "dense",
   "usda_symbol": "POSA5",
@@ -44108,7 +44264,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "phacelia_hastata": {
@@ -44303,10 +44461,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 15.0,
-  "height_max_ft": 15.0,
-  "spread_min_ft": 12.0,
-  "spread_max_ft": 12.0,
+  "height_min_ft": 6.6,
+  "height_max_ft": 6.6,
+  "spread_min_ft": 5.5,
+  "spread_max_ft": 5.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "August",
@@ -44322,7 +44480,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "phleum_alpinum": {
@@ -44431,17 +44590,17 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 0.8,
+  "height_max_ft": 1.6,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "May",
   "bloom_color": [
-   "Purple"
+   "Blue"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Blue",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "PHDI5",
@@ -44450,7 +44609,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "phlox_glaberrima": {
@@ -44484,9 +44645,9 @@
   "bloom_start": "May",
   "bloom_end": "August",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "PHGL4",
@@ -44495,7 +44656,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: NC State Extension": "2026-12-31"
   }
  },
  "phlox_longifolia": {
@@ -44570,9 +44732,9 @@
   "bloom_start": "June",
   "bloom_end": "August",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "PHMAM",
@@ -44581,7 +44743,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "phlox_subulata": {
@@ -44611,9 +44774,9 @@
   "bloom_start": "March",
   "bloom_end": "May",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "PHSU3",
@@ -44622,7 +44785,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "phragmites_australis": {
@@ -44814,10 +44978,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 15.0,
-  "height_max_ft": 15.0,
-  "spread_min_ft": 12.0,
-  "spread_max_ft": 12.0,
+  "height_min_ft": 6.9,
+  "height_max_ft": 6.9,
+  "spread_min_ft": 5.5,
+  "spread_max_ft": 5.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "June",
@@ -44833,7 +44997,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "physocarpus_opulifolius": {
@@ -44866,9 +45031,9 @@
   "bloom_start": "June",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "White"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "White",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "PHOP",
@@ -44877,7 +45042,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "phytolacca_americana": {
@@ -46662,9 +46828,9 @@
   "bloom_start": "August",
   "bloom_end": "October",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "composite",
   "bloom_form_variant": "ray",
   "usda_symbol": "PLODO",
@@ -46673,7 +46839,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "poa_autumnalis": {
@@ -47914,8 +48081,8 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
+  "height_min_ft": 0.3,
+  "height_max_ft": 1.3,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -47933,7 +48100,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "prunella_vulgaris": {
@@ -47956,8 +48124,8 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 1.5,
-  "height_max_ft": 1.5,
+  "height_min_ft": 0.2,
+  "height_max_ft": 1.0,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
@@ -47975,7 +48143,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "prunus_americana": {
@@ -48208,10 +48377,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 12.0,
-  "height_max_ft": 12.0,
-  "spread_min_ft": 9.5,
-  "spread_max_ft": 9.5,
+  "height_min_ft": 3.3,
+  "height_max_ft": 6.6,
+  "spread_min_ft": 5.5,
+  "spread_max_ft": 5.5,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "May",
@@ -48227,7 +48396,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "prunus_nigra": {
@@ -48256,9 +48426,9 @@
   "bloom_start": "May",
   "bloom_end": "May",
   "bloom_color": [
-   "Red"
+   "White"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "White",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "PRNI",
@@ -48267,7 +48437,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "prunus_pensylvanica": {
@@ -48915,10 +49086,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 5.0,
-  "height_max_ft": 5.0,
-  "spread_min_ft": 4.0,
-  "spread_max_ft": 4.0,
+  "height_min_ft": 14.8,
+  "height_max_ft": 14.8,
+  "spread_min_ft": 12.0,
+  "spread_max_ft": 12.0,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "May",
@@ -48934,7 +49105,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "purshia_tridentata": {
@@ -50338,10 +50510,10 @@
   "soil_moisture": [
    "Medium"
   ],
-  "height_min_ft": 2.8,
-  "height_max_ft": 2.8,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 0.3,
+  "height_max_ft": 2.0,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "May",
@@ -50357,7 +50529,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "ranunculus_alismifolius": {
@@ -51137,10 +51310,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 18.0,
-  "height_max_ft": 18.0,
-  "spread_min_ft": 12.0,
-  "spread_max_ft": 12.0,
+  "height_min_ft": 7.9,
+  "height_max_ft": 9.8,
+  "spread_min_ft": 8.0,
+  "spread_max_ft": 8.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
@@ -51156,7 +51329,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rhododendron_atlanticum": {
@@ -51189,9 +51363,9 @@
   "bloom_start": "April",
   "bloom_end": "May",
   "bloom_color": [
-   "Purple"
+   "White"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "White",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "cup",
   "usda_symbol": "RHAT",
@@ -51200,7 +51374,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "rhododendron_canadense": {
@@ -51222,10 +51397,10 @@
   "soil_moisture": [
    "Medium"
   ],
-  "height_min_ft": 18.0,
-  "height_max_ft": 18.0,
-  "spread_min_ft": 12.0,
-  "spread_max_ft": 12.0,
+  "height_min_ft": 1.6,
+  "height_max_ft": 3.9,
+  "spread_min_ft": 3.0,
+  "spread_max_ft": 3.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "June",
@@ -51241,7 +51416,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rhododendron_canescens": {
@@ -51273,9 +51449,9 @@
   "bloom_start": "March",
   "bloom_end": "April",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "cup",
   "usda_symbol": "RHCA7",
@@ -51284,7 +51460,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "rhododendron_groenlandicum": {
@@ -51404,9 +51581,9 @@
   "bloom_start": "June",
   "bloom_end": "July",
   "bloom_color": [
-   "Red"
+   "White"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "White",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "cup",
   "usda_symbol": "RHMA4",
@@ -51415,7 +51592,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "rhododendron_neoglandulosum": {
@@ -51479,10 +51657,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 10.0,
-  "height_max_ft": 10.0,
-  "spread_min_ft": 8.0,
-  "spread_max_ft": 8.0,
+  "height_min_ft": 16.4,
+  "height_max_ft": 16.4,
+  "spread_min_ft": 12.0,
+  "spread_max_ft": 12.0,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "July",
@@ -51498,7 +51676,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rhododendron_periclymenoides": {
@@ -51532,9 +51711,9 @@
   "bloom_start": "April",
   "bloom_end": "May",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "cup",
   "usda_symbol": "RHPE4",
@@ -51543,7 +51722,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "rhododendron_viscosum": {
@@ -51569,17 +51749,17 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 16.0,
-  "height_max_ft": 16.0,
-  "spread_min_ft": 12.0,
-  "spread_max_ft": 12.0,
+  "height_min_ft": 8.2,
+  "height_max_ft": 8.2,
+  "spread_min_ft": 6.5,
+  "spread_max_ft": 6.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Red"
+   "White"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "White",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "cup",
   "usda_symbol": "RHVI2",
@@ -51588,7 +51768,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rhus_aromatica_var_aromatica": {
@@ -51655,10 +51837,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 8.0,
-  "height_max_ft": 8.0,
-  "spread_min_ft": 6.5,
-  "spread_max_ft": 6.5,
+  "height_min_ft": 11.5,
+  "height_max_ft": 18.0,
+  "spread_min_ft": 9.0,
+  "spread_max_ft": 9.0,
   "spread_estimated": true,
   "bloom_start": "July",
   "bloom_end": "August",
@@ -51674,7 +51856,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rhus_glabra": {
@@ -51908,10 +52091,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 2.5,
-  "spread_max_ft": 2.5,
+  "height_min_ft": 0.7,
+  "height_max_ft": 6.6,
+  "spread_min_ft": 5.5,
+  "spread_max_ft": 5.5,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "June",
@@ -51927,7 +52110,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "ribes_erythrocarpum": {
@@ -51951,10 +52135,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 6.0,
-  "height_max_ft": 6.0,
-  "spread_min_ft": 5.0,
-  "spread_max_ft": 5.0,
+  "height_min_ft": 0.7,
+  "height_max_ft": 0.7,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "July",
@@ -51970,7 +52154,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "ribes_hudsonianum": {
@@ -52217,9 +52402,9 @@
   "bloom_start": "March",
   "bloom_end": "May",
   "bloom_color": [
-   "White"
+   "Red"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Red",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "RIRO",
@@ -52228,7 +52413,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "ribes_sanguineum": {
@@ -52344,9 +52530,9 @@
   "bloom_start": "January",
   "bloom_end": "March",
   "bloom_color": [
-   "Purple"
+   "Red"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Red",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "RIVI",
@@ -52355,7 +52541,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "ribes_viscosissimum": {
@@ -52428,9 +52615,9 @@
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "RONE",
@@ -52439,7 +52626,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "robinia_pseudoacacia": {
@@ -52638,9 +52826,9 @@
   "bloom_start": "June",
   "bloom_end": "July",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ROAC",
@@ -52649,7 +52837,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "rosa_californica": {
@@ -52672,17 +52861,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 10.0,
-  "height_max_ft": 10.0,
-  "spread_min_ft": 8.0,
-  "spread_max_ft": 8.0,
+  "height_min_ft": 6.0,
+  "height_max_ft": 6.0,
+  "spread_min_ft": 5.0,
+  "spread_max_ft": 5.0,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "July",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ROCA2",
@@ -52691,7 +52880,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rosa_carolina": {
@@ -52715,17 +52906,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 5.0,
-  "height_max_ft": 5.0,
-  "spread_min_ft": 4.0,
-  "spread_max_ft": 4.0,
+  "height_min_ft": 1.6,
+  "height_max_ft": 3.3,
+  "spread_min_ft": 2.5,
+  "spread_max_ft": 2.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "June",
   "bloom_color": [
-   "White"
+   "Pink"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ROCA4",
@@ -52734,7 +52925,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rosa_gymnocarpa": {
@@ -52758,17 +52951,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 2.5,
-  "spread_max_ft": 2.5,
+  "height_min_ft": 6.6,
+  "height_max_ft": 6.6,
+  "spread_min_ft": 5.5,
+  "spread_max_ft": 5.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ROGY",
@@ -52777,7 +52970,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rosa_nutkana": {
@@ -52808,9 +53003,9 @@
   "bloom_start": "May",
   "bloom_end": "June",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "RONU",
@@ -52819,7 +53014,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Virginia Tech Dendrology": "2026-12-31"
   }
  },
  "rosa_palustris": {
@@ -52851,9 +53047,9 @@
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ROPA",
@@ -52862,7 +53058,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "rosa_pisocarpa": {
@@ -52886,17 +53083,17 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 2.5,
-  "spread_max_ft": 2.5,
+  "height_min_ft": 8.2,
+  "height_max_ft": 8.2,
+  "spread_min_ft": 6.5,
+  "spread_max_ft": 6.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ROPI2",
@@ -52905,7 +53102,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rosa_setigera": {
@@ -52936,9 +53135,9 @@
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "White"
+   "Pink"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ROSE2",
@@ -52947,7 +53146,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "rosa_virginiana": {
@@ -52978,9 +53178,9 @@
   "bloom_start": "June",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ROVI2",
@@ -52989,7 +53189,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "rosa_woodsii": {
@@ -53012,17 +53213,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 2.5,
-  "spread_max_ft": 2.5,
+  "height_min_ft": 9.8,
+  "height_max_ft": 9.8,
+  "spread_min_ft": 8.0,
+  "spread_max_ft": 8.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "ROWO",
@@ -53031,7 +53232,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rottboellia_campestris": {
@@ -53236,9 +53439,9 @@
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "RUAR",
@@ -53247,7 +53450,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "rubus_argutus": {
@@ -53439,8 +53643,8 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
+  "height_min_ft": 0.7,
+  "height_max_ft": 0.7,
   "spread_min_ft": 2.0,
   "spread_max_ft": 2.0,
   "spread_estimated": true,
@@ -53458,7 +53662,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rubus_idaeus": {
@@ -53567,10 +53772,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 1.0,
-  "height_max_ft": 1.0,
-  "spread_min_ft": 2.0,
-  "spread_max_ft": 2.0,
+  "height_min_ft": 1.6,
+  "height_max_ft": 8.2,
+  "spread_min_ft": 6.5,
+  "spread_max_ft": 6.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
@@ -53586,7 +53791,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rubus_occidentalis": {
@@ -53652,10 +53858,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 5.0,
-  "height_max_ft": 5.0,
-  "spread_min_ft": 4.0,
-  "spread_max_ft": 4.0,
+  "height_min_ft": 9.8,
+  "height_max_ft": 9.8,
+  "spread_min_ft": 8.0,
+  "spread_max_ft": 8.0,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "August",
@@ -53671,7 +53877,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rubus_parviflorus": {
@@ -53695,10 +53902,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 4.0,
-  "height_max_ft": 4.0,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 8.2,
+  "height_max_ft": 8.2,
+  "spread_min_ft": 6.5,
+  "spread_max_ft": 6.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
@@ -53714,7 +53921,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rubus_spectabilis": {
@@ -53748,9 +53956,9 @@
   "bloom_start": "March",
   "bloom_end": "May",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "RUSP",
@@ -53759,7 +53967,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "rubus_ursinus": {
@@ -53824,10 +54033,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.3,
+  "height_max_ft": 3.3,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "June",
@@ -53843,7 +54052,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rudbeckia_hirta": {
@@ -53865,17 +54075,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 1.0,
-  "height_max_ft": 1.0,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.3,
+  "height_max_ft": 3.3,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "August",
   "bloom_color": [
-   "Orange"
+   "Yellow"
   ],
-  "bloom_color_main": "Orange",
+  "bloom_color_main": "Yellow",
   "bloom_form_base": "composite",
   "bloom_form_variant": "ray",
   "usda_symbol": "RUHI2",
@@ -53884,7 +54094,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "rudbeckia_laciniata": {
@@ -53994,10 +54206,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.6,
-  "height_max_ft": 2.6,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 1.0,
+  "height_max_ft": 2.0,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "September",
@@ -54013,7 +54225,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "ruellia_strepens": {
@@ -54336,9 +54549,9 @@
   "bloom_start": "July",
   "bloom_end": "August",
   "bloom_color": [
-   "Yellow"
+   "White"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "White",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_3",
   "usda_symbol": "SACU",
@@ -54347,7 +54560,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   },
   "water_depths": [
    "Shoreline",
@@ -54381,9 +54595,9 @@
   "bloom_start": "July",
   "bloom_end": "September",
   "bloom_color": [
-   "Yellow"
+   "White"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "White",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_3",
   "usda_symbol": "SALA2",
@@ -54392,7 +54606,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   },
   "water_depths": [
    "Shoreline",
@@ -54418,10 +54633,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 4.9,
+  "height_max_ft": 4.9,
+  "spread_min_ft": 2.5,
+  "spread_max_ft": 2.5,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "November",
@@ -54437,7 +54652,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "salicornia_rubra": {
@@ -55687,9 +55903,9 @@
   "bloom_start": "April",
   "bloom_end": "June",
   "bloom_color": [
-   "Blue"
+   "Purple"
   ],
-  "bloom_color_main": "Blue",
+  "bloom_color_main": "Purple",
   "bloom_form_base": "spike",
   "bloom_form_variant": "bilateral",
   "usda_symbol": "SADO4",
@@ -55698,7 +55914,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "sambucus_canadensis": {
@@ -55810,10 +56027,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 18.0,
-  "height_max_ft": 18.0,
-  "spread_min_ft": 9.0,
-  "spread_max_ft": 9.0,
+  "height_min_ft": 6.6,
+  "height_max_ft": 13.1,
+  "spread_min_ft": 10.5,
+  "spread_max_ft": 10.5,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "June",
@@ -55829,7 +56046,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "sapindus_drummondii": {
@@ -56279,8 +56497,8 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 9.0,
-  "height_max_ft": 9.0,
+  "height_min_ft": 3.3,
+  "height_max_ft": 4.9,
   "spread_min_ft": 3.0,
   "spread_max_ft": 3.0,
   "spread_estimated": true,
@@ -56298,7 +56516,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   },
   "water_depths": [
    "Shoreline",
@@ -56657,10 +56876,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 0.8,
-  "height_max_ft": 0.8,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.3,
+  "height_max_ft": 3.3,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": null,
   "bloom_end": null,
@@ -56675,7 +56894,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "senecio_integerrimus": {
@@ -56960,9 +57180,9 @@
   "bloom_start": "October",
   "bloom_end": "May",
   "bloom_color": [
-   "Red"
+   "Orange"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Orange",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "SETO3",
@@ -56971,7 +57191,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "setaria_vulpiseta": {
@@ -57130,9 +57351,9 @@
   "bloom_start": "June",
   "bloom_end": "August",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "SINE3",
@@ -57141,7 +57362,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "sidalcea_oregana": {
@@ -57172,9 +57394,9 @@
   "bloom_start": "June",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "SIOR",
@@ -57183,7 +57405,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "sideroxylon_lycioides": {
@@ -57976,10 +58199,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 0.7,
+  "height_max_ft": 3.3,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "August",
   "bloom_end": "September",
@@ -57995,7 +58218,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "solidago_patula": {
@@ -58107,10 +58331,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 3.3,
-  "height_max_ft": 3.3,
-  "spread_min_ft": 2.0,
-  "spread_max_ft": 2.0,
+  "height_min_ft": 6.6,
+  "height_max_ft": 6.6,
+  "spread_min_ft": 3.0,
+  "spread_max_ft": 3.0,
   "spread_estimated": true,
   "bloom_start": "August",
   "bloom_end": "October",
@@ -58126,7 +58350,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "solidago_sempervirens": {
@@ -58192,10 +58417,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 2.5,
-  "height_max_ft": 2.5,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 6.7,
+  "height_max_ft": 6.7,
+  "spread_min_ft": 3.0,
+  "spread_max_ft": 3.0,
   "spread_estimated": true,
   "bloom_start": "August",
   "bloom_end": "September",
@@ -58211,7 +58436,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "sophora_chrysophylla": {
@@ -58575,10 +58801,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 5.0,
-  "height_max_ft": 5.0,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 3.0,
+  "height_max_ft": 3.0,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": "March",
   "bloom_end": "June",
@@ -58594,7 +58820,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "sphaeralcea_coccinea": {
@@ -58617,17 +58844,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 1.5,
-  "height_max_ft": 1.5,
+  "height_min_ft": 0.3,
+  "height_max_ft": 1.0,
   "spread_min_ft": 1.0,
   "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
   "bloom_color": [
-   "Red"
+   "Orange"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Orange",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "SPCO",
@@ -58636,7 +58863,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "sphaeralcea_grossulariifolia": {
@@ -58659,17 +58888,17 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 3.0,
+  "height_max_ft": 3.0,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "June",
   "bloom_color": [
-   "Red"
+   "Orange"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Orange",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "rounded_5",
   "usda_symbol": "SPGR2",
@@ -58678,7 +58907,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "sphaeralcea_munroana": {
@@ -58837,9 +59068,9 @@
   "bloom_start": "June",
   "bloom_end": "August",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "spike",
   "bloom_form_variant": "dense",
   "usda_symbol": "SPDO",
@@ -58848,7 +59079,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "spiraea_tomentosa": {
@@ -58879,9 +59111,9 @@
   "bloom_start": "July",
   "bloom_end": "August",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "spike",
   "bloom_form_variant": "dense",
   "usda_symbol": "SPTO2",
@@ -58890,7 +59122,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "spiranthes_cernua": {
@@ -60096,9 +60329,9 @@
   "bloom_start": "May",
   "bloom_end": "August",
   "bloom_color": [
-   "White"
+   "Pink"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "tubular",
   "usda_symbol": "SYAL",
@@ -60107,7 +60340,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "symphoricarpos_occidentalis": {
@@ -60139,9 +60373,9 @@
   "bloom_start": "June",
   "bloom_end": "August",
   "bloom_color": [
-   "White"
+   "Pink"
   ],
-  "bloom_color_main": "White",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "tubular",
   "usda_symbol": "SYOC",
@@ -60150,7 +60384,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "symphoricarpos_orbiculatus": {
@@ -60173,10 +60408,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
-  "spread_min_ft": 2.0,
-  "spread_max_ft": 2.0,
+  "height_min_ft": 3.0,
+  "height_max_ft": 6.0,
+  "spread_min_ft": 5.0,
+  "spread_max_ft": 5.0,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "September",
@@ -60192,7 +60427,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "symphoricarpos_oreophilus": {
@@ -60216,8 +60452,8 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 5.0,
-  "height_max_ft": 5.0,
+  "height_min_ft": 1.0,
+  "height_max_ft": 4.9,
   "spread_min_ft": 4.0,
   "spread_max_ft": 4.0,
   "spread_estimated": true,
@@ -60234,7 +60470,8 @@
   "schema_version": "0.4",
   "data_sources": {
    "USDA_PLANTS": "2026-12",
-   "Kew_WCVP": "2026-01"
+   "Kew_WCVP": "2026-01",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "symphyotrichum_chilense": {
@@ -60309,9 +60546,9 @@
   "bloom_start": "September",
   "bloom_end": "October",
   "bloom_color": [
-   "Purple"
+   "Blue"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Blue",
   "bloom_form_base": "composite",
   "bloom_form_variant": "ray",
   "usda_symbol": "SYCO4",
@@ -60320,7 +60557,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "symphyotrichum_foliaceum_var_foliaceum": {
@@ -60433,9 +60671,9 @@
   "bloom_start": "August",
   "bloom_end": "December",
   "bloom_color": [
-   "Yellow"
+   "White"
   ],
-  "bloom_color_main": "Yellow",
+  "bloom_color_main": "White",
   "bloom_form_base": "composite",
   "bloom_form_variant": "ray",
   "usda_symbol": "SYLAH6",
@@ -60444,7 +60682,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "symphyotrichum_lateriflorum": {
@@ -60596,17 +60835,17 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 3.0,
-  "height_max_ft": 3.0,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 0.7,
+  "height_max_ft": 3.9,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "September",
   "bloom_end": "October",
   "bloom_color": [
-   "Purple"
+   "White"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "White",
   "bloom_form_base": "composite",
   "bloom_form_variant": "ray",
   "usda_symbol": "SYPIP3",
@@ -60615,7 +60854,9 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "symphyotrichum_prenanthoides": {
@@ -60723,10 +60964,10 @@
    "Medium-Wet",
    "Wet"
   ],
-  "height_min_ft": 0.3,
-  "height_max_ft": 0.3,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 1.3,
+  "height_max_ft": 3.9,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "July",
   "bloom_end": "October",
@@ -60742,7 +60983,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "symphyotrichum_subulatum": {
@@ -60773,9 +61015,9 @@
   "bloom_start": "August",
   "bloom_end": "October",
   "bloom_color": [
-   "Blue"
+   "White"
   ],
-  "bloom_color_main": "Blue",
+  "bloom_color_main": "White",
   "bloom_form_base": "composite",
   "bloom_form_variant": "ray",
   "usda_symbol": "SYSU5",
@@ -60784,7 +61026,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "symplocarpus_foetidus": {
@@ -61182,10 +61425,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 4.0,
-  "height_max_ft": 4.0,
-  "spread_min_ft": 3.0,
-  "spread_max_ft": 3.0,
+  "height_min_ft": 0.3,
+  "height_max_ft": 2.6,
+  "spread_min_ft": 2.0,
+  "spread_max_ft": 2.0,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "July",
@@ -61201,7 +61444,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "tetradymia_glabrata": {
@@ -61224,10 +61468,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 12.0,
-  "height_max_ft": 12.0,
-  "spread_min_ft": 9.5,
-  "spread_max_ft": 9.5,
+  "height_min_ft": 3.3,
+  "height_max_ft": 3.3,
+  "spread_min_ft": 2.5,
+  "spread_max_ft": 2.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "June",
@@ -61243,7 +61487,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "tetradymia_spinosa": {
@@ -61683,10 +61928,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 1.1,
-  "height_max_ft": 1.1,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 1.5,
+  "height_max_ft": 3.0,
+  "spread_min_ft": 1.5,
+  "spread_max_ft": 1.5,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "June",
@@ -61702,7 +61947,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "tridens_flavus": {
@@ -61864,9 +62110,9 @@
   "bloom_start": "April",
   "bloom_end": "June",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "TRMA3",
@@ -61875,7 +62121,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "trifolium_wormskioldii": {
@@ -61907,9 +62154,9 @@
   "bloom_start": "May",
   "bloom_end": "September",
   "bloom_color": [
-   "Red"
+   "Pink"
   ],
-  "bloom_color_main": "Red",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "pea",
   "bloom_form_variant": "clustered",
   "usda_symbol": "TRWO",
@@ -61918,7 +62165,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "triglochin_scilloides": {
@@ -62814,10 +63062,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 28.0,
-  "height_max_ft": 28.0,
-  "spread_min_ft": 14.0,
-  "spread_max_ft": 14.0,
+  "height_min_ft": 9.8,
+  "height_max_ft": 16.4,
+  "spread_min_ft": 8.0,
+  "spread_max_ft": 8.0,
   "spread_estimated": true,
   "bloom_start": "March",
   "bloom_end": "May",
@@ -62833,7 +63081,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "vaccinium_corymbosum": {
@@ -62991,9 +63240,9 @@
   "bloom_start": "March",
   "bloom_end": "June",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "cup",
   "usda_symbol": "VAOV",
@@ -63002,7 +63251,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "vaccinium_ovatum": {
@@ -63157,10 +63407,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 16.0,
-  "height_max_ft": 16.0,
-  "spread_min_ft": 12.0,
-  "spread_max_ft": 12.0,
+  "height_min_ft": 4.9,
+  "height_max_ft": 4.9,
+  "spread_min_ft": 4.0,
+  "spread_max_ft": 4.0,
   "spread_estimated": true,
   "bloom_start": "March",
   "bloom_end": "May",
@@ -63176,7 +63426,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "vaccinium_uliginosum": {
@@ -63206,9 +63457,9 @@
   "bloom_start": "June",
   "bloom_end": "July",
   "bloom_color": [
-   "Purple"
+   "Pink"
   ],
-  "bloom_color_main": "Purple",
+  "bloom_color_main": "Pink",
   "bloom_form_base": "solitary",
   "bloom_form_variant": "cup",
   "usda_symbol": "VAUL",
@@ -63217,7 +63468,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Flower color: Wikipedia": "2026-12-31"
   }
  },
  "vaccinium_vitis-idaea": {
@@ -63403,10 +63655,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
-  "spread_min_ft": 1.0,
-  "spread_max_ft": 1.0,
+  "height_min_ft": 4.9,
+  "height_max_ft": 4.9,
+  "spread_min_ft": 2.5,
+  "spread_max_ft": 2.5,
   "spread_estimated": true,
   "bloom_start": "April",
   "bloom_end": "November",
@@ -63422,7 +63674,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "vernonia_missurica": {
@@ -63487,8 +63740,8 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 6.6,
-  "height_max_ft": 6.6,
+  "height_min_ft": 4.0,
+  "height_max_ft": 9.0,
   "spread_min_ft": 3.0,
   "spread_max_ft": 3.0,
   "spread_estimated": true,
@@ -63506,7 +63759,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "veronica_americana": {
@@ -63741,10 +63995,10 @@
    "Medium",
    "Medium-Wet"
   ],
-  "height_min_ft": 2.0,
-  "height_max_ft": 2.0,
-  "spread_min_ft": 2.0,
-  "spread_max_ft": 2.0,
+  "height_min_ft": 8.2,
+  "height_max_ft": 8.2,
+  "spread_min_ft": 6.5,
+  "spread_max_ft": 6.5,
   "spread_estimated": true,
   "bloom_start": "June",
   "bloom_end": "June",
@@ -63760,7 +64014,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "viburnum_lantanoides": {
@@ -63956,10 +64211,10 @@
   "soil_moisture": [
    "Medium-Wet"
   ],
-  "height_min_ft": 6.0,
-  "height_max_ft": 6.0,
-  "spread_min_ft": 5.0,
-  "spread_max_ft": 5.0,
+  "height_min_ft": 13.1,
+  "height_max_ft": 13.1,
+  "spread_min_ft": 10.5,
+  "spread_max_ft": 10.5,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "June",
@@ -63975,7 +64230,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "vicia_americana": {
@@ -64474,10 +64730,10 @@
   "soil_moisture": [
    "Medium"
   ],
-  "height_min_ft": 2.5,
-  "height_max_ft": 2.5,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 0.8,
+  "height_max_ft": 1.6,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
@@ -64493,7 +64749,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "wyethia_mollis": {
@@ -64518,10 +64775,10 @@
    "Medium-Dry",
    "Medium"
   ],
-  "height_min_ft": 2.5,
-  "height_max_ft": 2.5,
-  "spread_min_ft": 1.5,
-  "spread_max_ft": 1.5,
+  "height_min_ft": 1.0,
+  "height_max_ft": 1.3,
+  "spread_min_ft": 1.0,
+  "spread_max_ft": 1.0,
   "spread_estimated": true,
   "bloom_start": "May",
   "bloom_end": "July",
@@ -64537,7 +64794,8 @@
   "data_sources": {
    "USDA_PLANTS": "2026-12",
    "Kew_WCVP": "2026-01",
-   "PhenoVision": "2025-04"
+   "PhenoVision": "2025-04",
+   "Height: Wikipedia": "2027-01-01"
   }
  },
  "wyethia_sagittata": {

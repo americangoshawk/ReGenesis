@@ -62,3 +62,10 @@ def test_counting_flowers():
         row("2023-07-31", 44.02, -92.47, "flower", "b"), row("2023-07-04", 44.02, -92.47, "fruit", "c"),
         row("2023-07-04", 51.5, 0, "flower", "d"), row("unknown", 44.02, -92.47, "flower", "e")])
     assert rows == 6 and found == {"Exampla una|44,-96|24": 1, "Exampla una|44,-96|27": 1}
+
+
+def test_a_download_may_have_every_source():
+    """The build for a download stops at a source that is not on its list of those that may be shared."""
+    spec = (Path(__file__).resolve().parent.parent / "packaging" / "regenesis.spec").read_text(encoding="utf-8")
+    allowed = spec.split("MAY_BE_SHARED = {")[1].split("}")[0]
+    assert [c["name"] for c in build.CREDITS if f'"{c["name"]}"' not in allowed] == []

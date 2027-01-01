@@ -5,7 +5,7 @@ import pytest
 from PySide6.QtCore import QPoint, Qt
 from PySide6.QtGui import QTextCharFormat, QTextCursor
 from PySide6.QtTest import QTest
-from PySide6.QtWidgets import QMessageBox
+from PySide6.QtWidgets import QApplication, QMessageBox
 from test_ui_main_window import do
 from test_ui_properties import wait_for
 from test_ui_selector import User as SelectorUser
@@ -205,6 +205,20 @@ def test_an_error_is_shown_until_it_is_solved(user):
     user.doc.set_macro(user.bed, "count una 3")
     user.pause()
     assert user.messages() == [] and user.log.tabs.tabText(1) == "Log"
+
+
+def test_names_of_the_console_tabs_are_not_cut_off(user):
+    tabs, pond = user.log.tabs, user.doc.add_design(user.doc.project.id)
+    user.doc.set_design_type(pond, "water")
+    user.doc.set_corners(pond, ((-5, -5), (5, -5), (5, 5), (-5, 5)))
+    for macro, name in (("", "Log"), ("count una 2", "Log (1)")):       # plants in a bed that overlaps the pond
+        user.doc.set_macro(user.bed, macro)
+        user.pause()
+        assert tabs.tabText(1) == name
+        for i in (0, 1, 2):
+            tabs.setCurrentIndex(i)
+            QApplication.processEvents()
+            assert tabs.width() >= tabs.sizeHint().width(), (name, i)
 
 
 def test_overlap_warning_colors_the_log_tab_until_it_is_opened(user):

@@ -34,6 +34,8 @@ databases/OpenStarter/sources/*
 !databases/build/
 databases/build/*
 !databases/build/*.py
+!databases/build/flower_colors.json
+!databases/build/plant_heights.json
 !databases/build/jurisdictions/
 databases/build/jurisdictions/*
 !databases/build/jurisdictions/*.py

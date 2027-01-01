@@ -35,6 +35,13 @@ WCVP = DATABASES / "POWO_wcvp"
 MAIN = DATABASES / "plant_properties.json"
 USDA_DATE, WCVP_DATE, BLOOM_DATE = "2026-12", "2026-01", "2025-04"
 
+# USDA's flower colors have no pink or cream, and some are wrong. These, by USDA's name, were corrected one by one from
+# what the source beside each says: [color, source].
+FLOWER_COLORS = json.loads((Path(__file__).parent / "flower_colors.json").read_text(encoding="utf-8"))
+COLORS_DATE = "2026-12-31"
+# Likewise heights in feet: [from, to, source]. USDA has one height for a plant, and some are far off.
+HEIGHTS = json.loads((Path(__file__).parent / "plant_heights.json").read_text(encoding="utf-8"))
+HEIGHTS_DATE = "2027-01-01"
 COLORS = {"Yellow", "White", "Green", "Purple", "Red", "Blue", "Orange"}       # brown is left out
 # USDA's service gives shade tolerance the wrong way round, so this turns it back. read_traits() checks that it is still so.
 SHADE = {"High": "low", "Medium": "medium", "Low": "high"}
@@ -213,6 +220,10 @@ def usda_height(info):
 
 
 def height_ft(info):
+    return HEIGHTS[info["name"]][1] if info["name"] in HEIGHTS else usda_feet(info)
+
+
+def usda_feet(info):
     """Some wildflowers are said to be 20 ft tall or so: those are inches."""
     height, habits = usda_height(info), set(info["habits"])
     return round(height / 12 if 12 < height <= 60 and habits <= {"Forb/herb", "Subshrub"} else height, 1)
@@ -230,24 +241,27 @@ def title(name):
 
 
 def entry(plant_id, symbol, info, profile, accepted, family, other, bloom):
-    height = height_ft(info)
+    height, (low, _, measured) = height_ft(info), HEIGHTS.get(info["name"], (None, None, None))
     part, least, most = SPREADS[kind(info)]
     spread = round(min(most, max(least, height * part)) * 2) / 2
     genus = accepted.split()[0]
     form = "none none" if family in NO_FLOWERS else GENERA.get(genus) or FORMS.get(family, "solitary rounded_5")
     base, variant = form.split()
-    colors = [c for c in [info.get("Flower Color")] if c in COLORS]
+    corrected, source = FLOWER_COLORS.get(info["name"], (None, None))
+    colors = [corrected] if corrected else [c for c in [info.get("Flower Color")] if c in COLORS]
     names = [title(n) for n in dict.fromkeys(filter(None, [profile.get("CommonName"), *(profile.get("OtherCommonNames") or ())]))]
     life = next((x for x in ("perennial", "biennial", "annual") if x.title() in info["life"]), "")
     return {"plant_id": plant_id, "scientific_name": info["name"], "accepted_name": accepted, "accepted_genus": genus,
             "synonyms": sorted({n for n in other if n not in (info["name"], accepted)}), "common_names": names, "genus": genus,
-            "family": family, "life_cycle": life, "sun": sun(info), "soil_moisture": moisture(info), "height_min_ft": height,
+            "family": family, "life_cycle": life, "sun": sun(info), "soil_moisture": moisture(info), "height_min_ft": low or height,
             "height_max_ft": height, "spread_min_ft": spread, "spread_max_ft": spread, "spread_estimated": True,
             "bloom_start": bloom[0], "bloom_end": bloom[1],
             "bloom_color": colors, "bloom_color_main": colors[0] if colors and base not in ("grass", "none") else None,
             "bloom_form_base": base, "bloom_form_variant": variant, "usda_symbol": symbol,
             "web_page": f"https://plants.usda.gov/plant-profile/{symbol}", "schema_version": "0.4",
-            "data_sources": {"USDA_PLANTS": USDA_DATE, "Kew_WCVP": WCVP_DATE, **({"PhenoVision": BLOOM_DATE} if bloom[0] else {})}}
+            "data_sources": {"USDA_PLANTS": USDA_DATE, "Kew_WCVP": WCVP_DATE, **({"PhenoVision": BLOOM_DATE} if bloom[0] else {}),
+                             **({f"Flower color: {source}": COLORS_DATE} if corrected else {}),
+                             **({f"Height: {measured}": HEIGHTS_DATE} if low else {})}}
 
 
 # What sources.json says, which the app shows. A new source must be added here before its data is used.
@@ -265,6 +279,9 @@ CREDITS = [
      "link": "https://doi.org/10.34885/rvc3-4d77",
      "citation": "Govaerts R (ed.). 2026. WCVP: World Checklist of Vascular Plants, version 15. Facilitated by the Royal Botanic "
                  "Gardens, Kew. Accessed 06 Jan 2026."},
+    {"name": "Flower color and height corrections", "gives": "Colors and heights where USDA's are wrong or too coarse",
+     "terms": "Facts only, gathered by ReGenesis from Wikipedia, university extensions and native plant organizations",
+     "link": "https://en.wikipedia.org"},
     {"name": "U.S. Census Bureau", "gives": "Counties, their neighbors and outlines", "terms": "Public domain",
      "link": "https://www.census.gov/geographies/mapping-files.html"}]
 
@@ -327,7 +344,7 @@ def main():
         plant = entry(plant_id, symbol, traits[symbol], usda[symbol], name, family, other, bloom_months(blooms[kew]))
         if old and old.get("water_depths"):
             plant["water_depths"] = old["water_depths"]        # set by assign_water_depths.py from published guides
-        if height_ft(traits[symbol]) * 6 < usda_height(traits[symbol]):
+        if usda_feet(traits[symbol]) * 6 < usda_height(traits[symbol]):
             print(f"  height of {plant['common_names'][0]} read as inches: {usda_height(traits[symbol]):g}")
         plants[name.lower().replace(" ", "_").replace(".", "")] = plant
         for state, keys in found.items():
@@ -337,6 +354,8 @@ def main():
 
     print(f"{len(traits)} plants with full growing info, {len(plants)} in the database; left out: {dict(skipped)}")
     print(f"{sum(p['plant_id'].startswith('RG-') for p in plants.values())} are also in our main database")
+    if unused := {*FLOWER_COLORS, *HEIGHTS} - {p["scientific_name"] for p in plants.values()}:
+        raise SystemExit(f"The corrections have names that are not in the database: {sorted(unused)}")
     print("without months of bloom:", sum(not p["bloom_start"] for p in plants.values()))
     print("without a common name:", sum(not p["common_names"] for p in plants.values()))
     print("left out for lack of a county, plants by state:", unplaced.most_common(12))

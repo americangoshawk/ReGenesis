@@ -86,11 +86,9 @@ def length(feet: float | None, metric: bool) -> str:
 
 
 def size_range(low: float | None, high: float | None, metric: bool) -> str:
-    """Such as "2–4 ft", or "10–17 in" if feet would need odd fractions. Empty if it is not known."""
-    known = [s for s in (low, high) if s is not None]
-    inches = not metric and any(s * 2 % 1 for s in known)
-    ends = dict.fromkeys(f"{s * 12:.0f}" if inches else length(s, metric) for s in known)
-    return f"{'–'.join(ends)} {'cm' if metric else 'in' if inches else 'ft'}" if ends else ""
+    """Such as "2–4 ft" or "0.8–1.4 ft". Empty if it is not known."""
+    ends = dict.fromkeys(length(s if metric else round(s, 1), metric) for s in (low, high) if s is not None)
+    return f"{'–'.join(ends)} {'cm' if metric else 'ft'}" if ends else ""
 
 
 def bloom_color(plant: Plant) -> str:

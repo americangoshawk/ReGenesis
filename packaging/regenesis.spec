@@ -13,7 +13,7 @@ from regenesis import __version__
 
 # The sources of the starter database. Any other plant data stays out of a download.
 MAY_BE_SHARED = {"USDA PLANTS Database", "PhenoVision, by Phenobase", "World Checklist of Vascular Plants, Royal Botanic Gardens, Kew",
-                 "U.S. Census Bureau"}
+                 "U.S. Census Bureau", "Flower color and height corrections"}
 
 datas = [(str(ROOT / "regenesis" / "data"), "regenesis/data"), (str(ROOT / "LICENSE"), "."),
          (str(ROOT / "THIRD-PARTY-LICENSES.txt"), ".")]

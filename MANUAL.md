@@ -44,7 +44,7 @@ You will plan a sunny bed of 16 x 8 ft near Madison, Wisconsin. Use your own loc
 
 **4. Shape it.** Drag the small circles at the corners until the bed is 16 ft wide and 8 ft deep. The size is shown at the bottom right of the window, and the corners snap to the grid.
 
-**5. Describe it.** With Sunny Bed selected, the Properties panel shows full sun, Medium moisture and loam. That is right for this bed. Set Max Ht. to `4'/122cm`, so that nothing grows too tall. The Plant Macro Language panel now says "162 plants matched".
+**5. Describe it.** With Sunny Bed selected, the Properties panel shows full sun, Medium moisture and loam. That is right for this bed. Set Max Ht. to `4'/122cm`, so that nothing grows too tall. The Plant Macro Language panel now says "163 plants matched".
 
 ![The bed's properties, with a maximum height of 4 feet](docs/manual/design.png)
 
@@ -475,7 +475,7 @@ On a Mac, choose ReGenesis > Preferences. On Windows and Linux, choose Help > Pr
 **The plants**
 - The starter database has 1,544 native plants of the United States. Many are missing. A plant that isn't listed may still be native and right for you.
 - "Native" means recorded in the county. Records have gaps and mistakes.
-- Spreads in the starter database are estimates from height and kind of plant. Bloom months are for the whole country, and about 340 plants have none. Flower colors are rough.
+- Spreads in the starter database are estimates from height and kind of plant. Bloom months are for the whole country, and about 340 plants have none. Flower colors come from the USDA, which has no pink or cream. The best-known plants were checked and 126 corrected; others may still be rough. 132 heights were corrected in the same way.
 - It doesn't say which plants spread aggressively, are poisonous, are protected or are for sale.
 - It doesn't say which insects or birds use a plant, except for notes that a database may have.
 

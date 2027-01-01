@@ -87,7 +87,8 @@ ReGenesis selected, combined and counted these data. `databases/sources.json` ha
 
 - **Months of bloom are for the whole country,** so they can be longer than in your garden. Where too few flowers were seen, they are
   empty.
-- **Flower colors are rough.** Swamp milkweed, for example, is listed as red.
+- **Flower colors and heights can be rough.** The best-known plants were checked, and 126 colors and 132 heights corrected, mostly from
+  Wikipedia. Others may still be off.
 - **You can correct any plant,** or add your own, in the app.
 
 ## Help

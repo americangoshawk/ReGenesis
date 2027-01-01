@@ -840,7 +840,7 @@ Contents decided 2026-12-26.
 - **Plants:** one row per plant with a place, sorted and named as in the Plant Selector. A plant that is on but got no place is left out.
 - **Both formats:** quantity, common name, scientific name, official name, bloom months and color, height, spread, sun and moisture. Sizes are in the project's units. A spread that is not in the database is left blank.
 - **CSV only:** a column for each design that has plants. Designs with the same name also show their region. Lowest and highest sizes have their own columns, because spreadsheet programs turn "2-4" into a date. A name that starts with =, +, - or @ gets an apostrophe in front, so that it isn't taken for a formula.
-- **PDF only:** the project's name, the selected node, the date, the number of species and plants, and a drawing of the beds with their plants. Each plant in the table has a dot in the color it has in the drawing. Sizes are in inches where feet would need odd fractions. Letter or A4 paper, landscape, by the computer's region.
+- **PDF only:** the project's name, the selected node, the date, the number of species and plants, and a drawing of the beds with their plants. Each plant in the table has a dot in the color it has in the drawing. Sizes are always in feet, or centimeters in a metric project, so that they can be compared (2026-12-31). Letter or A4 paper, landscape, by the computer's region.
 - **Not everything fits:** if not all count plants fit in a design, the app names the design and asks before exporting a shorter list.
 
 ### How Plants Are Turned On
@@ -924,6 +924,7 @@ A plant database for the 50 states, made only from sources that may be shared, f
 - **Months of bloom** come from PhenoVision (CC BY 4.0): flowers that a computer found in dated photos from iNaturalist, in and near the United States. A plant is in bloom in its best month and in the months next to it with at least a fifth as many observations. With fewer than 10 observations the months stay empty. USDA's own bloom seasons are not used, because many are wrong.
 - **One range for the whole country,** so a plant that blooms early in the south and late in the north has a longer range than in any one place. The counts are kept by area, so months by region are possible later.
 - **Kew's World Checklist** gives the accepted names, families and native states, and the U.S. Census Bureau the counties.
+- **Corrections:** USDA has no pink or cream flowers and one height for each plant, and some are far off. `flower_colors.json` (126 plants, 2026-12-31) and `plant_heights.json` (132 plants, 2027-01-01), beside the script, have corrected values, each with its source. The script stops if one names a plant that is not in the database. Spread is estimated from the corrected height.
 
 ## The Three Global Databases
 
