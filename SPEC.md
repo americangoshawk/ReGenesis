@@ -902,7 +902,7 @@ decided 2026-12-29: **ReGenesis is under the GNU General Public License, version
 
 - **Files:** `LICENSE` has the official text. `THIRD-PARTY-LICENSES.txt` has the licenses of the software packed into the app (Qt and Qt for Python under the LGPL version 3, Python, PyInstaller, and what is inside them) and where to get its source. Both are in the packaged app.
 - **When PySide6 or Python changes version,** run `packaging/third_party_licenses.py` again. A test fails if the file names another version of PySide6.
-- **About ReGenesis** shows the copyright, the license and that there is no warranty. Its buttons **License** and **Other Software** show the two files.
+- **About ReGenesis** shows the copyright, the license, that there is no warranty, and a link to the source code on GitHub (2026-12-31). Its buttons **License** and **Other Software** show the two files.
 - **Plant data is not covered by this license.** It has the terms of its sources; see Data Credits.
 - **OpenSSL is left out of the packaged app.** ReGenesis does not use it, and the license of the version that comes with our Python conflicts with the GPL.
 - **New software in the app** needs a license that fits GPL version 3, and an entry in `THIRD-PARTY-LICENSES.txt`.

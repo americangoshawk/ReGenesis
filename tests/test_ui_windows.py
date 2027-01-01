@@ -461,6 +461,7 @@ def test_about_shows_the_licenses(app, monkeypatch):
     window = AboutWindow(None)
     said = " ".join(label.text() for label in window.findChildren(QLabel))
     assert "GNU General Public License, version 3" in said and "no warranty" in said and "©" in said
+    assert 'href="https://github.com/americangoshawk/ReGenesis"' in window.source.text() and window.source.openExternalLinks()
     window.license.click()
     window.others.click()
     (ours, gpl), (theirs, others) = shown

@@ -22,7 +22,7 @@ from regenesis.core.project_file import ProjectFileError
 from regenesis.core.recovery import Copy, left_behind, remove
 from regenesis.core.settings import DATE_FORMATS, FONT_SIZES
 from regenesis.core.storage import Storage
-from regenesis.ui.about import AboutWindow
+from regenesis.ui.about import SOURCE_PAGE, AboutWindow
 from regenesis.ui.canvas_panel import CanvasPanel
 from regenesis.ui.console import ConsolePanel
 from regenesis.ui.macro import MacroPanel, file_name
@@ -47,8 +47,8 @@ TYPING = ("undo", "redo", "cut", "copy", "paste", "select_all", "delete")     # 
 
 LEFT, MIDDLE = 236, 360     # widths of the first two columns, in the mockup
 COPY_MS = 20_000        # between copies of unsaved work
-BUG_PAGE = "https://github.com/americangoshawk/ReGenesis/issues/new"
-MANUAL_PAGE = "https://github.com/americangoshawk/ReGenesis/blob/main/MANUAL.md"
+BUG_PAGE = f"{SOURCE_PAGE}/issues/new"
+MANUAL_PAGE = f"{SOURCE_PAGE}/blob/main/MANUAL.md"
 MANUAL = Path(__file__).resolve().parents[1] / "data" / "manual.pdf"      # made from MANUAL.md by packaging/make_manual.py
 # Menu items that change a project, so not for one that is read-only
 CHANGES = ("save", "rename_project", "new_region", "new_design", "rename", "duplicate", "delete", "clear", "include")

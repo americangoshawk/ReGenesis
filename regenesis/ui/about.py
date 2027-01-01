@@ -17,6 +17,7 @@ from regenesis.ui.splash import TAGLINE
 
 # Beside the regenesis folder, both in the source and in the packaged app
 LICENSE, OTHER_LICENSES = (Path(__file__).resolve().parents[2] / name for name in ("LICENSE", "THIRD-PARTY-LICENSES.txt"))
+SOURCE_PAGE = "https://github.com/americangoshawk/ReGenesis"
 RIGHTS = ("Copyright © 2026 Michael Degerstrom. ReGenesis is free software: you may use, share and change it under the "
           "GNU General Public License, version 3. It comes with no warranty.")
 
@@ -96,10 +97,14 @@ class AboutWindow(QDialog):
             button.setAutoDefault(False)
         rights = QLabel(RIGHTS, objectName="subLabel")
         rights.setWordWrap(True)
+        self.source = QLabel(f'Source code: <a href="{SOURCE_PAGE}">{SOURCE_PAGE}</a>')
+        self.source.setOpenExternalLinks(True)
+        self.source.setTextInteractionFlags(Qt.TextInteractionFlag.TextBrowserInteraction)      # so that it can be copied too
         column = QVBoxLayout(self)
         column.setContentsMargins(16, 14, 16, 12)
         column.setSpacing(10)
         column.addLayout(top)
         column.addWidget(rights)
+        column.addWidget(self.source)
         column.addWidget(self.credits, 1)
         column.addWidget(close)

@@ -27,7 +27,13 @@ Not yet for everyone. This is an early version, and so far it has been used only
 The numbers are advice, not a promise. Real beds have their own ideas.
 
 ## Run it
-You need [Python](https://www.python.org/downloads/) 3.11 or later. In a terminal, in this folder:
+1. **Install [Python](https://www.python.org/downloads/)** 3.11 or later.
+2. **Download ReGenesis:** click the green **Code** button at the top of this page, then **Download ZIP**. Unzip it, and put the
+   folder `ReGenesis-main` where you want to keep it.
+3. **Open a terminal in that folder.**
+   - **Mac:** open the Terminal app, type `cd` and a space, drag the folder into the window, and press Return.
+   - **Windows:** right-click the folder and choose **Open in Terminal**.
+4. **Copy these lines into the terminal,** and press Return. The second one downloads what ReGenesis needs, so it takes a while.
 
 **Mac or Linux**
 ```
@@ -42,6 +48,8 @@ py -m venv .venv
 .venv\Scripts\pip install -e .
 .venv\Scripts\python -m regenesis
 ```
+
+ReGenesis opens. The next time, you need only step 3 and the last line of step 4.
 
 ## Learn it
 The [manual](MANUAL.md) starts with a first garden that takes about 15 minutes. In the app, choose Help > ReGenesis Help for the same
