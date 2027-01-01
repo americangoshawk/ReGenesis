@@ -14,7 +14,6 @@ Not yet for everyone. This is an early version, and so far it has been used only
 - **There is no installer.** You need Python, and a few lines typed in a terminal: see below.
 - **The plant data is a start.** It has 1,544 native plants of the United States, but many are missing, and some details are rough:
   see [Plant data](#plant-data).
-- **There is no user manual.** Most buttons explain themselves when you point at them.
 
 ## What it does
 - **Plants native to your county,** or also to the counties around it, filtered by sun, moisture, soil and height
@@ -43,6 +42,13 @@ py -m venv .venv
 .venv\Scripts\pip install -e .
 .venv\Scripts\python -m regenesis
 ```
+
+## Learn it
+The [manual](MANUAL.md) starts with a first garden that takes about 15 minutes. In the app, choose Help > ReGenesis Help for the same
+manual as a PDF.
+
+**Prefer to ask an AI?** Give it `MANUAL.md` and ask your question, or ask it to write plant commands for you. Check plant advice with
+a local source, because an AI can be wrong.
 
 ## Plant data
 The starter database in `databases` covers all 50 states by county, and is made only from sources that may be shared:
@@ -86,7 +92,8 @@ ReGenesis was designed by Michael Degerstrom and programmed with the help of Cla
 ReGenesis is copyright (C) 2026 Michael Degerstrom. You don't need to ask permission to use it: it is free software, and the
 license below says what you may do.
 
-You can use it, share it and change it under the terms of the GNU General Public License, version 3 (`LICENSE`). If you share a changed version, you must share its source code under the same license.
+You can use it, share it and change it under the terms of the GNU General Public License, version 3 (`LICENSE`). If you share a
+changed version, you must share its source code under the same license.
 It comes with no warranty.
 
 - The packaged app contains software by others, such as Qt and Python: see `THIRD-PARTY-LICENSES.txt`.

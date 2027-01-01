@@ -21,7 +21,7 @@ packages = ["regenesis", "regenesis.core", "regenesis.ui"]
 version = { attr = "regenesis.__version__" }
 
 [tool.setuptools.package-data]
-regenesis = ["data/*.json", "data/*.png", "data/*.jpg"]
+regenesis = ["data/*.json", "data/*.png", "data/*.jpg", "data/*.pdf"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

@@ -48,6 +48,8 @@ TYPING = ("undo", "redo", "cut", "copy", "paste", "select_all", "delete")     # 
 LEFT, MIDDLE = 236, 360     # widths of the first two columns, in the mockup
 COPY_MS = 20_000        # between copies of unsaved work
 BUG_PAGE = "https://github.com/americangoshawk/ReGenesis/issues/new"
+MANUAL_PAGE = "https://github.com/americangoshawk/ReGenesis/blob/main/MANUAL.md"
+MANUAL = Path(__file__).resolve().parents[1] / "data" / "manual.pdf"      # made from MANUAL.md by packaging/make_manual.py
 # Menu items that change a project, so not for one that is read-only
 CHANGES = ("save", "rename_project", "new_region", "new_design", "rename", "duplicate", "delete", "clear", "include")
 BUSY_MS = 5000          # how long Auto-save waits if the user is in the middle of something
@@ -316,7 +318,7 @@ class MainWindow(QMainWindow):
              a("zoom", "Zoom", lambda: self.showNormal() if self.isMaximized() else self.showMaximized()),
              None, a("to_front", "Bring All to Front", lambda: [w.raise_() for w in self._windows()]))
         menu("Help",
-             a("help", "ReGenesis Help", keys="Ctrl+Shift+?"), a("report", "Report a Bug", self.report_bug),
+             a("help", "ReGenesis Help", self.show_manual, "Ctrl+Shift+?"), a("report", "Report a Bug", self.report_bug),
              a("about", "About ReGenesis", self.show_about, role=roles.AboutRole),
              a("settings", "Preferences...", self.show_settings, "Ctrl+,", roles.PreferencesRole),
              a("quit", "Quit ReGenesis", self.quit, KEYS.Quit, roles.QuitRole))
@@ -923,6 +925,11 @@ class MainWindow(QMainWindow):
         node = self.workspace.node
         if isinstance(node, (Region, Design)):
             self.workspace.document.set_included(node.id, not node.included)
+
+    def show_manual(self) -> None:
+        """Opens in the program that the computer uses for PDF files."""
+        if not MANUAL.is_file() or not QDesktopServices.openUrl(QUrl.fromLocalFile(str(MANUAL))):
+            QMessageBox.warning(self, "ReGenesis Help", f"The manual could not be opened. It is also on the web: {MANUAL_PAGE}")
 
     def report_bug(self) -> None:
         """Opens a page in the web browser. Nothing is sent until the user submits it there."""

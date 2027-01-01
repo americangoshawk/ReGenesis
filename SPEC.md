@@ -551,7 +551,7 @@ Ctrl+Shift+Z. Reapplies the last undone edit.
 Light blue background. Ctrl+Shift+V. Runs full parse, reports errors and warnings, displays resolved plant count. Does not modify the macro or execute design changes.
 
 ### Templates
-Opens a dropdown menu of pre-built command examples. Sections: Exclude (exclude *, exclude *milkweed, exclude Monarda fistulosa), Include (include genus=Eryngium, include family=Liliaceae), Introduce (introduce wild petunia), Allow (allow wild ginger), Weight (weight little bluestem 2.5x, weight * 0.5x), Count (count *blueflag 15), Spacing (spacing little bluestem 1.2x). Selecting an item inserts the command on the cursor's line if that is empty, or on a new line below it (2026-12-26).
+Opens a dropdown menu of pre-built command examples. Sections: Exclude (exclude *, exclude *milkweed, exclude Monarda fistulosa), Include (include genus=Liatris, include family=Liliaceae), Introduce (introduce wild petunia), Allow (allow swamp milkweed), Weight (weight little bluestem 2.5x, weight * 0.5x), Count (count prairie blazing star 5), Spacing (spacing little bluestem 1.2x). The examples must find plants in both the starter and our main database (2026-12-31). Selecting an item inserts the command on the cursor's line if that is empty, or on a new line below it (2026-12-26).
 
 ### Import Macro
 Ctrl+Shift+O. Opens file dialog to select a .rgmacro file. Contents inserted at cursor position or replace current selection, on lines of their own.
@@ -619,14 +619,14 @@ Mode 2: Hybrid Search. No qualifier and no wildcards. Tries structured scientifi
 Mode 3: Wildcard Search. Specifier contains * or ?. Wildcard pattern matching across genus, species, and common names. * = zero or more characters; ? = exactly one character.
 
 ## Normalization
-All text is normalized before matching: convert to lowercase and remove everything but letters. Spaces and hyphens separate words, and apostrophes do not, so "jacobs ladder", "jacob ladder" and "Jacob's ladder" all match, as do "black eyed" and "blackeyed". Wildcard patterns are compared with the whole name with its spaces removed, so `*blueflag` matches Southern Blue Flag.
+All text is normalized before matching: convert to lowercase and remove everything but letters. Spaces and hyphens separate words, and apostrophes do not, so "jacobs ladder", "jacob ladder" and "Jacob's ladder" all match, as do "black eyed" and "blackeyed". If nothing matches the words as typed, two neighboring words are also tried as one, so "black-eyed susan" finds "Blackeyed Susan" and "cardinal flower" finds "Cardinalflower"; the Find field of the Plant Selector does the same (2026-12-31). Wildcard patterns are compared with the whole name with its spaces removed, so `*blueflag` matches Southern Blue Flag.
 
 ## Token-Based Matching
 For common names and unqualified scientific name searches: all user tokens must match the start of a word in the same name of a plant (decided 2026-12-25; matching inside words was dropped because "aster" also matched "Rattlesnake Master"). For a match anywhere in a name, use a wildcard, e.g. `*aster*`. Order-independent. Example: "flag blue" matches Southern Blue Flag. Plurals work when the word as typed matches nothing: "goldenrods", "daisies" and "grasses" find the same plants as the singular (decided 2026-12-25). Names are checked one at a time, so "wild mint" does not match wild bergamot, whose other names include Horsemint and Mint-leaf Bee-balm.
 Older scientific names (`synonyms`) are left out of this matching, and out of wildcard searches. They match only as a full two-word name: `exclude aster` does not remove showy goldenrod, but `Aster speciosus` still finds it (decided 2026-12-25). The shown name, the WCVP accepted name and all common names match on single words as usual.
 
 ## Special Keywords
-all — Matches all plants in the database. Example: exclude all produces an empty list.
+all, or a lone * (2026-12-31) — Matches all plants in the database. Example: exclude all produces an empty list.
 
 ## Auto-completion and Suggestions
 Show suggestions after 2+ characters typed. Format: "Genus species (Common Name 1, Common Name 2)." Arrow keys navigate; Tab accepts the chosen or first suggestion; Enter accepts only one chosen with the arrow keys, and otherwise starts a new line, so that finishing a line never changes it; Esc dismisses. Accepting inserts the common name that was being typed, or the scientific name if that common name fits several plants. Plants in the design's list come first (2026-12-26).
@@ -742,7 +742,7 @@ Column assignments: Column 1 = Project Tree and Properties. Column 2 = Plant Fil
 Minimize (Cmd+M); Zoom; individual window entries; Bring All to Front.
 
 ## Help Menu
-Search (Cmd+?); ReGenesis Help (Shift+Cmd+?, opens installed PDF); Report a Bug (opens a new GitHub issue in the web browser; the user submits it there).
+Search (Cmd+?); ReGenesis Help (Shift+Cmd+?, opens the manual, a PDF that is part of the app; see User Manual); Report a Bug (opens a new GitHub issue in the web browser; the user submits it there).
 
 ## Windows/Linux Key Equivalents
 All Cmd references map to Ctrl on Windows and Linux. Option maps to Alt. See Appendix-1 for full cross-platform modifier key table.
@@ -888,6 +888,14 @@ Decided 2026-12-29. **Rule: no data from an outside source ships, in the app or 
 - **Where they are shown:** About ReGenesis lists the credits of the app's data and of the database in use. Database Details lists those of that database. Links open in the web browser.
 - **Export DB** writes the credits into the new database, so they stay with the data.
 - A credit is not permission: a database whose sources have not agreed to it is not to be shared.
+
+## User Manual
+decided 2026-12-31. `MANUAL.md` is the only manual, for people and for AI assistants alike; it replaces the planned `user_kb/`. People can read it on GitHub or give it to an AI.
+
+- **Words carry everything.** Pictures (`docs/manual/`) only help. Each section stands on its own and uses the exact names of buttons and menus.
+- **The PDF** that Help > ReGenesis Help opens, `regenesis/data/manual.pdf`, is made from it with `packaging/make_manual.py`, which needs only Qt. Run it after every change.
+- **`tests/test_manual.py` keeps it true:** its commands, messages, menus, shortcuts, links and the numbers of "Your first garden" are checked against the app and the starter database, and the PDF must be up to date.
+- It uses the starter database and a garden in Madison, Wisconsin.
 
 ## License
 decided 2026-12-29: **ReGenesis is under the GNU General Public License, version 3.** Anyone may use, share and change it, and whoever shares a changed version must share its source code on the same terms.
@@ -1328,7 +1336,7 @@ Items keep their original numbers, so resolved ones are missing. New items start
 
 4. **[Post-MVP]** Color picker per node for individual boundary color overrides deferred to a future specification iteration.
 5. **[Post-MVP]** Console sel command for node selection by tag deferred to post-MVP.
-16. **[Open]** Write a user manual, and beside it `user_kb/`: short question-and-task files for people who would rather learn the app by asking an AI assistant.
+16. **[Done 2026-12-31]** The user manual. It also serves AI assistants, so the separate `user_kb/` is dropped. See User Manual.
 26. **[Post-MVP]** Plant preference filters: Deer resistant, Rabbit resistant, Only natives, Exclude invasives. Removed from Preferences for MVP on 2026-12-25. Deer and rabbit resistance need a data source, since the plant database has none. Only natives and Exclude invasives matter only if non-native plants are ever offered; the MVP lists natives only.
 27. **[Post-MVP]** Locality settings of 200 mi/320 km and 300 mi/480 km. Deferred 2026-12-25 because the database covers only Minnesota and Wisconsin plants, so wider distances add little. Revisit when more states are added.
 28. **[Done 2026-12-28]** Add Plant and Modify Plant. See "My Plants".

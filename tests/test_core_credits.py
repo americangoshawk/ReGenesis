@@ -25,7 +25,7 @@ def say(db, *sources):
 
 def test_every_data_file_in_the_app_has_a_credit():
     """If this fails, a data file was added. Say in IN_THE_APP where it comes from, or None if it is our own work."""
-    assert {p.name for p in DATA.glob("*") if p.suffix not in (".png", ".jpg")} == set(IN_THE_APP)
+    assert {p.name for p in DATA.glob("*") if p.suffix not in (".png", ".jpg", ".pdf")} == set(IN_THE_APP)
     for file, credits in IN_THE_APP.items():
         named = json.loads((DATA / file).read_text(encoding="utf-8")).get("sources", {})
         assert len(named) == len(credits or ())

@@ -1,8 +1,10 @@
 """The rows of the Plant Selector."""
 
+import re
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass
 
+from regenesis.core.names import letters
 from regenesis.core.pipeline import BedPlan
 from regenesis.core.planner import Planner
 from regenesis.core.plants import Plant
@@ -28,7 +30,8 @@ class PlantRow:
     def matches(self, text: str) -> bool:
         """Whether one of the plant's names contains the text. An older scientific name must be typed in full."""
         text = " ".join(text.casefold().split())
-        return (any(text in name.casefold() for name in self.plant.all_names)
+        joined = letters(text) if re.search(r"[\s\-]", text) else ""       # "black-eyed" also finds "Blackeyed"
+        return (any(text in name.casefold() or joined and joined in letters(name) for name in self.plant.all_names)
                 or text in (name.casefold() for name in self.plant.synonyms))
 
 

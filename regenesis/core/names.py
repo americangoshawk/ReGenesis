@@ -21,6 +21,11 @@ def words(text: str) -> list[str]:
     return [w for w in map(letters, re.split(r"[\s\-‐‑–—/]+", text)) if w]
 
 
+def is_all(noun: str) -> bool:
+    """Whether the noun means every plant."""
+    return noun.strip().lower() in ("all", "*")
+
+
 def edit_distance(a: str, b: str) -> int:
     """Levenshtein distance: single-letter changes needed to turn a into b."""
     row = list(range(len(b) + 1))
@@ -87,7 +92,7 @@ class NameIndex:
                 return _union(ids for v, ids in fields.items() if pattern.fullmatch(letters(v)))
             start = letters(value)
             return _union(ids for v, ids in fields.items() if start and letters(v).startswith(start))
-        if noun.strip().lower() == "all":
+        if is_all(noun):
             return frozenset(self.ids)
         if "*" in noun or "?" in noun:
             pattern = _pattern(noun)
@@ -100,7 +105,10 @@ class NameIndex:
         # A one-word noun is never a full scientific name
         if len(typed) > 1 and (exact := self._scientific.get(letters(noun))):
             return frozenset(exact)
-        return self._with_words([(t,) for t in typed]) or self._with_words([_singulars(t) for t in typed])
+        # "black-eyed susan" also finds "Blackeyed Susan", if nothing is written the way it was typed
+        joined = [[*typed[:i], typed[i] + typed[i + 1], *typed[i + 2:]] for i in range(len(typed) - 1)]
+        return (self._with_words([(t,) for t in typed]) or self._with_words([_singulars(t) for t in typed])
+                or _union(self._with_words([_singulars(t) for t in some]) for some in joined))
 
     def _with_words(self, typed: list[tuple[str, ...]]) -> frozenset[str]:
         """Plants with a name containing every typed word, or the start of it, in any of its forms."""

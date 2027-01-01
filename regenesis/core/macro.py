@@ -11,7 +11,7 @@ from collections.abc import Mapping
 from dataclasses import dataclass, field
 from enum import Enum, IntEnum
 
-from regenesis.core.names import QUALIFIERS, NameIndex, edit_distance, letters
+from regenesis.core.names import QUALIFIERS, NameIndex, edit_distance, is_all, letters
 
 VERBS = {   # as typed -> command
     "include": "include", "add": "include",
@@ -237,6 +237,8 @@ def _read_line(number: int, line: str, names: NameIndex) -> tuple[Command | None
 
 
 def _check_noun(noun: str) -> tuple[Problem, str] | None:
+    if is_all(noun):
+        return None
     qualifier, equals, name = noun.partition("=")
     if equals:
         if qualifier.strip().lower() not in QUALIFIERS:

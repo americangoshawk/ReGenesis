@@ -299,10 +299,10 @@ class MacroEdit(QPlainTextEdit):
 
 MACRO_FILES = "ReGenesis macros (*.rgmacro)"
 TEMPLATES = {"Exclude": ("exclude *", "exclude *milkweed", "exclude Monarda fistulosa"),
-             "Include": ("include genus=Eryngium", "include family=Liliaceae"),
-             "Introduce": ("introduce wild petunia",), "Allow": ("allow wild ginger",),
+             "Include": ("include genus=Liatris", "include family=Liliaceae"),
+             "Introduce": ("introduce wild petunia",), "Allow": ("allow swamp milkweed",),
              "Weight": ("weight little bluestem 2.5x", "weight * 0.5x"),
-             "Count": ("count *blueflag 15",),
+             "Count": ("count prairie blazing star 5",),
              "Spacing": ("spacing little bluestem 1.2x",)}
 
 

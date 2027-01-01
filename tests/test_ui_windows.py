@@ -329,8 +329,8 @@ def test_templates(user):
     edit = user.window.macro.edit
     actions = {a.text(): a for a in user.window.macro.templates_menu().actions()}
     actions["exclude *"].trigger()
-    actions["count *blueflag 15"].trigger()
-    assert user.design.macro == "exclude *\ncount *blueflag 15" == edit.toPlainText()
+    actions["count prairie blazing star 5"].trigger()
+    assert user.design.macro == "exclude *\ncount prairie blazing star 5" == edit.toPlainText()
     do(user.window, "undo")
     assert user.design.macro == "exclude *"
 
